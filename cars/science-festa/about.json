@@ -1,0 +1,62 @@
+{
+ "kind": "car",
+ "name": "사이언스 페스타",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {"what": "치수", "from": "기아 4세대 카니발 카탈로그(2023-07): 길이 5155, 폭 1995, 높이 1775(루프랙 포함), 축거 3090, 윤거 1741 mm(19인치), 타이어 235/55 R19, 디젤 2151 cc 194 PS, 45.0 kgf·m, 8단 자동, 공차중량", "url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_4thcarnival.pdf"},
+  {"what": "치수", "from": "현대자동차그룹의 소개 글: 루프랙을 뺀 높이 1740 mm", "url": "https://www.hyundaimotorgroup.com/ko/story/CONT0000000000003475"},
+  {"what": "치수", "from": "기아 호주 책자: 도는 지름 11.7 m, 148 kW와 440 Nm", "url": "https://s3-ap-southeast-2.amazonaws.com/assets.i-motor.com.au/kia/vehicleImage/new-carnival/specification/kia-carnival-brochure.pdf"},
+  {"what": "치수", "from": "호주 제원 목록: 앞 내민 길이 935, 뒤 1130 mm", "url": "https://www.carsales.com.au/research/kia/carnival/2021/platinum/"},
+  {"what": "치수", "from": "기아 미국의 제원(2022): 8단 자동의 기어비와 최종 감속비. 휘발유 차의 값이고 디젤의 최종 감속비는 확인하지 못했다", "url": "https://www.kiamedia.com/us/en/models/carnival/2022/specifications"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(19인치 휠, 마름모 격자 그릴). 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:00_Kia_Carnival_(KA4)_1.jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히(같은 차). 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:00_Kia_Carnival_(KA4)_2.jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LXS,_Rear_Right,_05-24-2021.jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, 공공 영역): 앞 비스듬히. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_%2722.jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 옆과 앞. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_V6_EX_2021.jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 2.0): 바로 앞. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_V6_Limited_2021_(54460318959).jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 옆과 앞. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_KA4_red_diplomatic_(1).jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞의 등(하이리무진, 등만 보았다). 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:Kia_carnival_ka4_hi_limousine_white_(1).jpg"},
+  {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤의 등(하이리무진, 등만 보았다). 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:Kia_carnival_ka4_hi_limousine_white_(2).jpg"},
+  {"what": "도구", "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 판을 오리고 합치는 스크립트의 짜임은 cars/yeoul과 cars/dotori를, 엔진 소리의 짜임은 cars/daon을 본떴다. cars/yeoul과 cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다"}
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 143,
+   "torqueNm": 441,
+   "redline": 4500,
+   "idle": 750,
+   "gears": [4.808, 2.901, 1.864, 1.424, 1.219, 1, 0.799, 0.648],
+   "reverse": 3.425,
+   "final": 3.51,
+   "drag": 0.33,
+   "frontShare": 0.57
+  },
+  "sounds": {
+   "engine-750-off.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 750 1/min, 뗄 때, 엔진"},
+   "engine-750-on.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 750 1/min, 밟을 때, 엔진"},
+   "engine-1300-off.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 1300 1/min, 뗄 때, 엔진"},
+   "engine-1300-on.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 1300 1/min, 밟을 때, 엔진"},
+   "engine-1950-off.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 1950 1/min, 뗄 때, 엔진"},
+   "engine-1950-on.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 1950 1/min, 밟을 때, 엔진"},
+   "engine-2750-off.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 2750 1/min, 뗄 때, 엔진"},
+   "engine-2750-on.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 2750 1/min, 밟을 때, 엔진"},
+   "engine-3600-off.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 3600 1/min, 뗄 때, 엔진"},
+   "engine-3600-on.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 3600 1/min, 밟을 때, 엔진"},
+   "engine-4400-off.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 4400 1/min, 뗄 때, 엔진"},
+   "engine-4400-on.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 4400 1/min, 밟을 때, 엔진"},
+   "exhaust-750.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 750 1/min, 밟을 때, 배기"},
+   "exhaust-1500.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 1500 1/min, 밟을 때, 배기"},
+   "exhaust-2600.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 2600 1/min, 밟을 때, 배기"},
+   "exhaust-4100.ogg": {"from": "직접", "how": "녹음이 아니라 make/sounds.py가 크랭크 각도를 따라 셈해 만든 2.2 디젤 직렬 넷의 소리. 4100 1/min, 밟을 때, 배기"}
+  }
+ }
+}
