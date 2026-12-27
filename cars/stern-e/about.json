@@ -1,0 +1,188 @@
+{
+ "kind": "car",
+ "name": "슈테른 series E",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "Python",
+   "NumPy",
+   "SciPy",
+   "Shapely",
+   "bpy",
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "벤츠 E클래스(W213) 부분변경 뒤 E 200 아방가르드 2021. 전장 4935, 전폭 1852, 전고 1460, 축간거리 2939 mm, 타이어 245/45R18. 겉은 국내판 E 250과 같다",
+   "url": "https://paultan.org/research/mercedes-benz/e-class/w213-facelift/e-200-avantgarde-2021/"
+  },
+  {
+   "what": "치수",
+   "from": "같은 차의 다른 표. 윤거 1604 / 1608 mm, 앞뒤 내민 길이 853 / 1143 mm, 회전 지름 11.6 m, 공차중량 1625 kg(E 200)",
+   "url": "https://www.auto-data.net/en/mercedes-benz-e-class-w213-facelift-2020-e-200-197hp-eq-boost-9g-tronic-40979"
+  },
+  {
+   "what": "치수",
+   "from": "국내판 E 250의 출력 211마력, 토크 35.7 kgf·m(1300~4000 rpm)",
+   "url": "https://www.autoview.co.kr/ko-kr/articles/73614"
+  },
+  {
+   "what": "치수",
+   "from": "9단 자동변속기(725.0)의 변속비와 후진비",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_9G-Tronic_transmission"
+  },
+  {
+   "what": "치수",
+   "from": "어림: 무게 1690 kg(E 200의 1625 kg에 국내 사양의 장비를 더한 것), 종감속비 3.07, 공기저항 0.24, 앞 무게 배분 0.52, 엔진이 가장 빨리 도는 수와 아이들, 앞바퀴가 꺾이는 각(회전 지름에서 셈)"
+  },
+  {
+   "what": "모양",
+   "from": "앞 왼쪽, 아방가르드. 자리를 재는 데 썼다. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E_300_e_Avantgarde_(W_213,_Facelift)_%E2%80%93_f_13072025.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 왼쪽, 아방가르드. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E_300_e_Avantgarde_(W_213,_Facelift)_%E2%80%93_h_13072025.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞 왼쪽, 아방가르드와 18인치 두 색 휠. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-Benz_E_200_front.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 왼쪽, 같은 차. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-Benz_E_200_rear.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "국내에서 찍은 앞 오른쪽, 아방가르드와 같은 휠. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_FL_E_350_4matic_Obsidian_Black_Metallic_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "국내에서 찍은 뒤 오른쪽, 같은 차. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_FL_E_350_4matic_Obsidian_Black_Metallic_(3).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "옆. 자리를 재는 데 썼다. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2022_Mercedes-Benz_E350_white_side.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "국내판 E 250 익스클루시브의 앞. 폭과 앞등의 자리만 쟀고, 이 차에만 있는 그릴과 범퍼의 장식은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_FL_E_250_EXCLUSIVE_Granite_Grey_Metallic_(6).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "국내에서 찍은 아방가르드의 앞. 휠과 그릴을 견주었다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_E-Class_Avantgarde_black_(1).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/modern-cantata/make에서 가져왔고(psb0623, CC BY 4.0), 그것은 cars/yeoul/make를 본떴다. cars/yeoul과 cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 155,
+   "torqueNm": 350,
+   "redline": 6100,
+   "idle": 720,
+   "gears": [
+    5.35,
+    3.24,
+    2.25,
+    1.64,
+    1.21,
+    1,
+    0.865,
+    0.717,
+    0.601
+   ],
+   "reverse": 4.8,
+   "final": 3.07,
+   "drag": 0.24,
+   "frontShare": 0.52,
+   "motor": {
+    "cylinders": 4,
+    "bank": 0,
+    "litres": 2,
+    "turbo": true,
+    "pipe": 3.4,
+    "tail": 1.05,
+    "intake": 0.62
+   }
+  },
+  "sounds": {
+   "engine-720-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-720-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1220-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1220-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2060-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2060-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3450-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3450-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-5790-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-5790-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-720.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1220.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2060.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3450.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-5790.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}

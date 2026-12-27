@@ -1,0 +1,1391 @@
+{
+ "kind": "made-stern-e",
+ "size": {
+  "length": 4.96,
+  "width": 1.862,
+  "mirrors": 2.05,
+  "height": 1.459
+ },
+ "wheels": [
+  {
+   "name": "wheel_FL",
+   "at": [
+    0.802,
+    0.334,
+    1.612
+   ],
+   "radius": 0.334,
+   "width": 0.245,
+   "steer": true,
+   "drive": false,
+   "right": false,
+   "look": "wheel_FL"
+  },
+  {
+   "name": "wheel_FR",
+   "at": [
+    -0.802,
+    0.334,
+    1.612
+   ],
+   "radius": 0.334,
+   "width": 0.245,
+   "steer": true,
+   "drive": false,
+   "right": true,
+   "look": "wheel_FL"
+  },
+  {
+   "name": "wheel_RL",
+   "at": [
+    0.804,
+    0.334,
+    -1.327
+   ],
+   "radius": 0.334,
+   "width": 0.245,
+   "steer": false,
+   "drive": true,
+   "right": false,
+   "look": "wheel_RL"
+  },
+  {
+   "name": "wheel_RR",
+   "at": [
+    -0.804,
+    0.334,
+    -1.327
+   ],
+   "radius": 0.334,
+   "width": 0.245,
+   "steer": false,
+   "drive": true,
+   "right": true,
+   "look": "wheel_RL"
+  }
+ ],
+ "wheelbase": 2.939,
+ "track": [
+  1.604,
+  1.608
+ ],
+ "mass": 1690,
+ "drive": "rear",
+ "steer": 36,
+ "driving": {
+  "powerKw": 155,
+  "torqueNm": 350,
+  "redline": 6100,
+  "idle": 720,
+  "gears": [
+   5.35,
+   3.24,
+   2.25,
+   1.64,
+   1.21,
+   1,
+   0.865,
+   0.717,
+   0.601
+  ],
+  "reverse": 4.8,
+  "final": 3.07,
+  "drag": 0.24,
+  "frontShare": 0.52,
+  "motor": {
+   "cylinders": 4,
+   "bank": 0,
+   "litres": 2,
+   "turbo": true,
+   "pipe": 3.4,
+   "tail": 1.05,
+   "intake": 0.62
+  }
+ },
+ "middle": 1.6124,
+ "pieces": [
+  {
+   "name": "shell"
+  },
+  {
+   "name": "hood"
+  },
+  {
+   "name": "trunk"
+  },
+  {
+   "name": "bumper_F"
+  },
+  {
+   "name": "bumper_R"
+  },
+  {
+   "name": "fender_L"
+  },
+  {
+   "name": "fender_R"
+  },
+  {
+   "name": "door_FL"
+  },
+  {
+   "name": "door_FR"
+  },
+  {
+   "name": "door_RL"
+  },
+  {
+   "name": "door_RR"
+  },
+  {
+   "name": "glass_F"
+  },
+  {
+   "name": "glass_R"
+  },
+  {
+   "name": "glass_QL"
+  },
+  {
+   "name": "glass_QR"
+  },
+  {
+   "name": "glass_FL",
+   "on": "door_FL"
+  },
+  {
+   "name": "glass_FR",
+   "on": "door_FR"
+  },
+  {
+   "name": "glass_RL",
+   "on": "door_RL"
+  },
+  {
+   "name": "glass_RR",
+   "on": "door_RR"
+  },
+  {
+   "name": "mirror_L",
+   "on": "door_FL"
+  },
+  {
+   "name": "mirror_R",
+   "on": "door_FR"
+  },
+  {
+   "name": "lamp_FL"
+  },
+  {
+   "name": "lamp_FR"
+  },
+  {
+   "name": "lamp_RL"
+  },
+  {
+   "name": "lamp_RR"
+  },
+  {
+   "name": "lamp_TL",
+   "on": "trunk"
+  },
+  {
+   "name": "lamp_TR",
+   "on": "trunk"
+  },
+  {
+   "name": "plate_F",
+   "on": "bumper_F"
+  },
+  {
+   "name": "plate_R",
+   "on": "bumper_R"
+  },
+  {
+   "name": "wheel_FL"
+  },
+  {
+   "name": "wheel_FR"
+  },
+  {
+   "name": "wheel_RL"
+  },
+  {
+   "name": "wheel_RR"
+  }
+ ],
+ "box": {
+  "centre": [
+   0,
+   0.77,
+   0
+  ],
+  "half": [
+   1.025,
+   0.69,
+   2.48
+  ]
+ },
+ "lights": [
+  {
+   "name": "drl",
+   "colour": [
+    1,
+    0.98,
+    0.94
+   ],
+   "power": [
+    5,
+    3.2
+   ],
+   "by": [
+    {
+     "of": "day",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "of": "low",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "low",
+   "colour": [
+    1,
+    0.97,
+    0.92
+   ],
+   "power": [
+    4.6,
+    6
+   ],
+   "by": [
+    {
+     "of": "low",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "beam": "low",
+   "glare": [
+    {
+     "at": [
+      0.757,
+      0.671,
+      2.171
+     ],
+     "to": [
+      0,
+      0,
+      1
+     ],
+     "cd": 1300
+    },
+    {
+     "at": [
+      -0.757,
+      0.671,
+      2.171
+     ],
+     "to": [
+      0,
+      0,
+      1
+     ],
+     "cd": 1300
+    }
+   ]
+  },
+  {
+   "name": "high",
+   "colour": [
+    1,
+    0.97,
+    0.92
+   ],
+   "power": [
+    6.6,
+    9
+   ],
+   "by": [
+    {
+     "of": "high",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "beam": "high",
+   "glare": [
+    {
+     "at": [
+      0.681,
+      0.655,
+      2.262
+     ],
+     "to": [
+      0,
+      0,
+      1
+     ],
+     "cd": 2400
+    },
+    {
+     "at": [
+      -0.681,
+      0.655,
+      2.262
+     ],
+     "to": [
+      0,
+      0,
+      1
+     ],
+     "cd": 2400
+    }
+   ]
+  },
+  {
+   "name": "tail",
+   "colour": [
+    1,
+    0.035,
+    0.02
+   ],
+   "power": [
+    3.7,
+    4.2
+   ],
+   "by": [
+    {
+     "of": "tail",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.13
+      ]
+     ]
+    },
+    {
+     "of": "brake",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      0.679,
+      0.861,
+      -2.189
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 66
+    },
+    {
+     "at": [
+      0.463,
+      0.879,
+      -2.313
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 24
+    },
+    {
+     "at": [
+      -0.679,
+      0.861,
+      -2.189
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 66
+    },
+    {
+     "at": [
+      -0.463,
+      0.879,
+      -2.313
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 24
+    }
+   ]
+  },
+  {
+   "name": "brake",
+   "colour": [
+    1,
+    0.035,
+    0.02
+   ],
+   "power": [
+    3.7,
+    4.2
+   ],
+   "by": [
+    {
+     "of": "tail",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.1
+      ]
+     ]
+    },
+    {
+     "of": "brake",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      0.701,
+      0.903,
+      -2.165
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 15
+    },
+    {
+     "at": [
+      0.485,
+      0.869,
+      -2.306
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 25
+    },
+    {
+     "at": [
+      -0.701,
+      0.903,
+      -2.165
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 15
+    },
+    {
+     "at": [
+      -0.485,
+      0.869,
+      -2.306
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 25
+    }
+   ]
+  },
+  {
+   "name": "stop",
+   "colour": [
+    1,
+    0.035,
+    0.02
+   ],
+   "power": [
+    3.7,
+    4.2
+   ],
+   "by": [
+    {
+     "of": "brake",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      0,
+      1.326,
+      -1.322
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 25
+    }
+   ]
+  },
+  {
+   "name": "reverse",
+   "colour": [
+    1,
+    0.97,
+    0.93
+   ],
+   "power": [
+    3.5,
+    2.9
+   ],
+   "by": [
+    {
+     "of": "reverse",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      0.672,
+      0.803,
+      -2.205
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 200
+    },
+    {
+     "at": [
+      -0.672,
+      0.803,
+      -2.205
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 200
+    }
+   ]
+  },
+  {
+   "name": "front_L",
+   "colour": [
+    1,
+    0.36,
+    0.03
+   ],
+   "power": [
+    3,
+    2.4
+   ],
+   "by": [
+    {
+     "of": "blinkL",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      0.776,
+      0.731,
+      2.112
+     ],
+     "to": [
+      0,
+      0,
+      1
+     ],
+     "cd": 350
+    }
+   ]
+  },
+  {
+   "name": "rear_L",
+   "colour": [
+    1,
+    0.36,
+    0.03
+   ],
+   "power": [
+    3,
+    2.4
+   ],
+   "by": [
+    {
+     "of": "blinkL",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      0.66,
+      0.845,
+      -2.21
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 350
+    }
+   ]
+  },
+  {
+   "name": "front_R",
+   "colour": [
+    1,
+    0.36,
+    0.03
+   ],
+   "power": [
+    3,
+    2.4
+   ],
+   "by": [
+    {
+     "of": "blinkR",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      -0.776,
+      0.731,
+      2.112
+     ],
+     "to": [
+      0,
+      0,
+      1
+     ],
+     "cd": 350
+    }
+   ]
+  },
+  {
+   "name": "rear_R",
+   "colour": [
+    1,
+    0.36,
+    0.03
+   ],
+   "power": [
+    3,
+    2.4
+   ],
+   "by": [
+    {
+     "of": "blinkR",
+     "table": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "glare": [
+    {
+     "at": [
+      -0.66,
+      0.845,
+      -2.21
+     ],
+     "to": [
+      0,
+      0,
+      -1
+     ],
+     "cd": 350
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "at": [
+   0,
+   0.671,
+   2.171
+  ],
+  "half": 0.757,
+  "wide": 1,
+  "edge": -0.01,
+  "power": 1
+ },
+ "exhausts": [
+  {
+   "at": [
+    0.56,
+    0.355,
+    -2.4326
+   ],
+   "to": [
+    0,
+    -0.15,
+    -0.99
+   ],
+   "radius": 0.03
+  },
+  {
+   "at": [
+    -0.56,
+    0.355,
+    -2.4326
+   ],
+   "to": [
+    0,
+    -0.15,
+    -0.99
+   ],
+   "radius": 0.03
+  }
+ ],
+ "levels": {
+  "engine-720-off.ogg": {
+   "loud": 0.04611,
+   "seconds": 1.833,
+   "jump": 0.25,
+   "gap": 0,
+   "of": "e837c19e59a59eef"
+  },
+  "engine-720-on.ogg": {
+   "loud": 0.0958,
+   "seconds": 1.833,
+   "jump": 0.03,
+   "gap": 0,
+   "of": "6449eb4456d37f8a"
+  },
+  "engine-1220-off.ogg": {
+   "loud": 0.05732,
+   "seconds": 1.967,
+   "jump": 0.061,
+   "gap": 0,
+   "of": "49438b917a47c66e"
+  },
+  "engine-1220-on.ogg": {
+   "loud": 0.05981,
+   "seconds": 1.967,
+   "jump": 0.15,
+   "gap": 0,
+   "of": "97bc8ab6552db70c"
+  },
+  "engine-2060-off.ogg": {
+   "loud": 0.05667,
+   "seconds": 1.981,
+   "jump": 0.11,
+   "gap": 0,
+   "of": "55454f5136fc4e69"
+  },
+  "engine-2060-on.ogg": {
+   "loud": 0.05212,
+   "seconds": 1.981,
+   "jump": 0.0046,
+   "gap": 0,
+   "of": "bfb397ab1457bbd2"
+  },
+  "engine-3450-off.ogg": {
+   "loud": 0.069,
+   "seconds": 1.983,
+   "jump": 0.27,
+   "gap": 0,
+   "of": "9f97b856a750ac1f"
+  },
+  "engine-3450-on.ogg": {
+   "loud": 0.07303,
+   "seconds": 1.983,
+   "jump": 0.15,
+   "gap": 0,
+   "of": "1a0c9f4f6d2d7b8e"
+  },
+  "engine-5790-off.ogg": {
+   "loud": 0.07666,
+   "seconds": 1.969,
+   "jump": 0.25,
+   "gap": 0,
+   "of": "90afe2ef3c237dd8"
+  },
+  "engine-5790-on.ogg": {
+   "loud": 0.07648,
+   "seconds": 1.969,
+   "jump": 0.17,
+   "gap": 0,
+   "of": "581cb8d13112ea70"
+  },
+  "exhaust-720.ogg": {
+   "loud": 0.03381,
+   "seconds": 1.833,
+   "jump": 0.11,
+   "gap": 0,
+   "of": "69aa1aa2ff1acd4c"
+  },
+  "exhaust-1220.ogg": {
+   "loud": 0.03358,
+   "seconds": 1.967,
+   "jump": 0.34,
+   "gap": 0,
+   "of": "22e9171af5cda4d7"
+  },
+  "exhaust-2060.ogg": {
+   "loud": 0.03358,
+   "seconds": 1.981,
+   "jump": 0.18,
+   "gap": 0,
+   "of": "491caad434e55e36"
+  },
+  "exhaust-3450.ogg": {
+   "loud": 0.03581,
+   "seconds": 1.983,
+   "jump": 0.22,
+   "gap": 0,
+   "of": "6213a3b6c27a9f11"
+  },
+  "exhaust-5790.ogg": {
+   "loud": 0.02975,
+   "seconds": 1.969,
+   "jump": 0.02,
+   "gap": 0,
+   "of": "5ea2c9fc840e6883"
+  }
+ },
+ "doors": [
+  {
+   "name": "hood",
+   "side": "centre",
+   "row": "hood",
+   "at": [
+    0,
+    0.985,
+    1.1124
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "limits": [
+    0,
+    0.85
+   ],
+   "grips": {
+    "out": [
+     0,
+     0.79,
+     2.4124
+    ],
+    "in": [
+     0,
+     0.77,
+     2.3724
+    ]
+   }
+  },
+  {
+   "name": "trunk",
+   "side": "centre",
+   "row": "trunk",
+   "at": [
+    0,
+    1.06,
+    -1.9476
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "limits": [
+    0,
+    1.25
+   ],
+   "grips": {
+    "out": [
+     0,
+     0.65,
+     -2.4326
+    ],
+    "in": [
+     0,
+     0.64,
+     -2.3776
+    ]
+   }
+  },
+  {
+   "name": "door_FL",
+   "side": "left",
+   "row": "front",
+   "at": [
+    0.8535,
+    0.6,
+    0.9304
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "limits": [
+    0,
+    1.15
+   ],
+   "grips": {
+    "out": [
+     0.9124,
+     0.905,
+     0.0104
+    ],
+    "in": [
+     0.72,
+     0.835,
+     0.2904
+    ]
+   }
+  },
+  {
+   "name": "door_FR",
+   "side": "right",
+   "row": "front",
+   "at": [
+    -0.8535,
+    0.6,
+    0.9304
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "limits": [
+    0,
+    1.15
+   ],
+   "grips": {
+    "out": [
+     -0.9124,
+     0.905,
+     0.0104
+    ],
+    "in": [
+     -0.72,
+     0.835,
+     0.2904
+    ]
+   }
+  },
+  {
+   "name": "door_RL",
+   "side": "left",
+   "row": "rear",
+   "at": [
+    0.8527,
+    0.6,
+    -0.1876
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "limits": [
+    0,
+    1.1
+   ],
+   "grips": {
+    "out": [
+     0.9126,
+     0.91,
+     -0.9926
+    ],
+    "in": [
+     0.72,
+     0.84,
+     -0.7126
+    ]
+   }
+  },
+  {
+   "name": "door_RR",
+   "side": "right",
+   "row": "rear",
+   "at": [
+    -0.8527,
+    0.6,
+    -0.1876
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "limits": [
+    0,
+    1.1
+   ],
+   "grips": {
+    "out": [
+     -0.9126,
+     0.91,
+     -0.9926
+    ],
+    "in": [
+     -0.72,
+     0.84,
+     -0.7126
+    ]
+   }
+  }
+ ],
+ "steering": {
+  "at": [
+   0.375,
+   0.905,
+   0.4874
+  ],
+  "rest": [
+   0.20846,
+   0,
+   0,
+   0.97803
+  ],
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "radius": 0.185
+ },
+ "seats": [
+  {
+   "name": "driver",
+   "side": "left",
+   "door": "FL",
+   "hip": [
+    0.375,
+    0.55,
+    0.0624
+   ],
+   "floor": 0.27,
+   "feet": {
+    "l": [
+     0.465,
+     0.345,
+     0.6324
+    ],
+    "r": [
+     0.285,
+     0.345,
+     0.6324
+    ]
+   }
+  },
+  {
+   "name": "passenger",
+   "side": "right",
+   "door": "FR",
+   "hip": [
+    -0.375,
+    0.55,
+    0.0624
+   ],
+   "floor": 0.27,
+   "feet": {
+    "l": [
+     -0.285,
+     0.345,
+     0.5824
+    ],
+    "r": [
+     -0.465,
+     0.345,
+     0.5824
+    ]
+   }
+  },
+  {
+   "name": "rear_left",
+   "side": "left",
+   "door": "RL",
+   "hip": [
+    0.37,
+    0.55,
+    -0.8176
+   ],
+   "floor": 0.27,
+   "feet": {
+    "l": [
+     0.46,
+     0.345,
+     -0.2776
+    ],
+    "r": [
+     0.28,
+     0.345,
+     -0.2776
+    ]
+   }
+  },
+  {
+   "name": "rear_right",
+   "side": "right",
+   "door": "RR",
+   "hip": [
+    -0.37,
+    0.55,
+    -0.8176
+   ],
+   "floor": 0.27,
+   "feet": {
+    "l": [
+     -0.28,
+     0.345,
+     -0.2776
+    ],
+    "r": [
+     -0.46,
+     0.345,
+     -0.2776
+    ]
+   }
+  }
+ ],
+ "triangles": {
+  "body": [
+   20643,
+   5495,
+   1694,
+   98
+  ],
+  "wheel": [
+   1156,
+   312
+  ],
+  "lod0": 25267,
+  "lod1": 6743,
+  "lod2": 1694,
+  "lod3": 98
+ },
+ "engine": [
+  {
+   "file": "engine-720-off.ogg",
+   "rpm": 720,
+   "load": 0,
+   "from": "engine"
+  },
+  {
+   "file": "engine-720-on.ogg",
+   "rpm": 720,
+   "load": 1,
+   "from": "engine"
+  },
+  {
+   "file": "engine-1220-off.ogg",
+   "rpm": 1220,
+   "load": 0,
+   "from": "engine"
+  },
+  {
+   "file": "engine-1220-on.ogg",
+   "rpm": 1220,
+   "load": 1,
+   "from": "engine"
+  },
+  {
+   "file": "engine-2060-off.ogg",
+   "rpm": 2060,
+   "load": 0,
+   "from": "engine"
+  },
+  {
+   "file": "engine-2060-on.ogg",
+   "rpm": 2060,
+   "load": 1,
+   "from": "engine"
+  },
+  {
+   "file": "engine-3450-off.ogg",
+   "rpm": 3450,
+   "load": 0,
+   "from": "engine"
+  },
+  {
+   "file": "engine-3450-on.ogg",
+   "rpm": 3450,
+   "load": 1,
+   "from": "engine"
+  },
+  {
+   "file": "engine-5790-off.ogg",
+   "rpm": 5790,
+   "load": 0,
+   "from": "engine"
+  },
+  {
+   "file": "engine-5790-on.ogg",
+   "rpm": 5790,
+   "load": 1,
+   "from": "engine"
+  },
+  {
+   "file": "exhaust-720.ogg",
+   "rpm": 720,
+   "load": 1,
+   "from": "exhaust"
+  },
+  {
+   "file": "exhaust-1220.ogg",
+   "rpm": 1220,
+   "load": 1,
+   "from": "exhaust"
+  },
+  {
+   "file": "exhaust-2060.ogg",
+   "rpm": 2060,
+   "load": 1,
+   "from": "exhaust"
+  },
+  {
+   "file": "exhaust-3450.ogg",
+   "rpm": 3450,
+   "load": 1,
+   "from": "exhaust"
+  },
+  {
+   "file": "exhaust-5790.ogg",
+   "rpm": 5790,
+   "load": 1,
+   "from": "exhaust"
+  }
+ ]
+}
