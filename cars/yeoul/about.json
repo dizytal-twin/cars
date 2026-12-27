@@ -1,6 +1,6 @@
 {
  "kind": "car",
- "name": "여울",
+ "name": "비에른 320",
  "made": {"by": "YunhoKim21", "url": "https://github.com/YunhoKim21", "with": ["domains/vehicles/_module/pipeline/made", "Claude Code"]},
  "licence": "CC-BY-4.0",
  "source": [
@@ -14,7 +14,8 @@
   {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤와 등. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_330i_M_Sport_2.0_Rear.jpg"},
   {"what": "모양", "from": "사진(위키미디어 공용, CC BY-SA 4.0): 바로 앞. 보기만 했고 넣지 않았다", "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_330i_M_Sport_(97).jpg"},
   {"what": "모양", "from": "등이 켜지는 차례를 보여 주는 영상(하향등, 상향등, 지시등, 제동등, 후진등). 보기만 했고 넣지 않았다", "url": "https://www.youtube.com/watch?v=ae2FZwK3Oms"},
-  {"what": "도구", "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). 처음 판이 바탕으로 삼았던 남의 모델은 더 쓰지 않는다"}
+  {"what": "도구", "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). 처음 판이 바탕으로 삼았던 남의 모델은 더 쓰지 않는다"},
+  {"what": "도구", "from": "psb0623이 이름을 여울에서 비에른 320으로 바꿨다. 모양과 값은 그대로다"}
  ],
  "changed": [],
  "car": {
