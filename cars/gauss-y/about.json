@@ -1,0 +1,177 @@
+{
+ "kind": "car",
+ "name": "가우스 Y",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "테슬라 모델 Y 처음 모델(2020~2024년, 부분변경 전)의 사용 설명서: 길이 4750, 폭 1921(거울 빼고; 거울을 접으면 1978, 펴면 2129), 높이 1624, 축거 2890, 윤거 앞뒤 1636, 지상고 167 mm",
+   "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_cn/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html"
+  },
+  {
+   "what": "치수",
+   "from": "같은 설명서: 뒷바퀴 굴림의 모터(영구자석 동기), 최고 출력, 감속비 9:1, 타이어 255/45R19",
+   "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_cn/GUID-E47C4A6D-528E-419C-8C57-FD3864644C34.html"
+  },
+  {
+   "what": "치수",
+   "from": "뒷바퀴 굴림(RWD)의 국내 출시 글: 최고 속도 217 km/h, 0-100 km/h 6.9초",
+   "url": "https://www.tesla.com/ko_kr/blog/tesla-model-y-rwd-launch-south-korea"
+  },
+  {
+   "what": "치수",
+   "from": "뒷바퀴 굴림의 힘 220 kW와 350 Nm. 330 Nm라고 적은 자료도 있다. 무게는 자료마다 1905~1920 kg이라 1920으로 했다",
+   "url": "https://www.evspecifications.com/en/model/96913e1"
+  },
+  {
+   "what": "치수",
+   "from": "감속 기어의 이 31/81과 24/83(9.036:1). 뒤 구동 장치를 뜯어 본 영상의 기사",
+   "url": "https://insideevs.com/news/518692/tesla-model-3y-drive-units/"
+  },
+  {
+   "what": "치수",
+   "from": "어림: 모터의 극 수 6(널리 알려진 값이나 공식 자료에서 확인하지 못했다), 최고 회전 16000(최고 속도에서 약 14700), 천천히 갈 때 내는 음(hum), 앞뒤 무게 몫 47:53"
+  },
+  {
+   "what": "모양",
+   "from": "2020년 차 앞 비스듬히(미국 도로교통안전국). 카메라를 풀어 치수를 읽었다 (위키미디어 공용, Public domain). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y_(United_States)_front_view_NHTSA.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "2020년 차 뒤 비스듬히(미국 도로교통안전국). 카메라를 풀어 치수를 읽었다 (위키미디어 공용, Public domain). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y._(United_States)_rear_view_NHTSA.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "서울의 검은 차, 옆과 앞. 19인치 휠 덮개의 모양도 이 사진에서 읽었다 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_black_(3).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "서울의 흰 차, 앞 비스듬히 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_Pearl_White_Multi-Coat_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "서울의 흰 차, 뒤 비스듬히 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_Pearl_White_Multi-Coat_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "서울의 회색 차, 뒤 비스듬히 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_grey_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_back_view_7-19-2020.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Front_View.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞, 위에서 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_CRI_04_2021_8240.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞 비스듬히 위에서 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_CRI_04_2021_8307.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "2024년 뒷바퀴 굴림의 앞 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Model_Y_RWD_front.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "2024년 뒷바퀴 굴림의 뒤 (위키미디어 공용, CC BY-SA 4.0). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Model_Y_RWD_rear.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). panels.py, parts.py, make.py의 짜임은 cars/science-evening/make/(psb0623, CC BY 4.0)에서 가져와 이 차에 맞게 고쳤고, 그것은 cars/daon/make/(YunhoKim21, CC BY 4.0)의 짜임을 본떴다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "electric": true,
+   "powerKw": 220,
+   "torqueNm": 350,
+   "redline": 16000,
+   "idle": 1,
+   "gears": [
+    1
+   ],
+   "reverse": 1,
+   "final": 9.036,
+   "drag": 0.23,
+   "frontShare": 0.47,
+   "motor": {
+    "poles": 6,
+    "teeth": 31,
+    "hum": [
+     220,
+     277,
+     415,
+     554
+    ]
+   }
+  },
+  "sounds": {
+   "motor-700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-2000-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-2000-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-4800-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-4800-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-9120-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-9120-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-14400-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-14400-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
