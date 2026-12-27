@@ -1,6 +1,6 @@
 {
  "kind": "car",
- "name": "나래",
+ "name": "오디세우스 R5",
  "made": {
   "by": "YunhoKim21",
   "url": "https://github.com/YunhoKim21",
@@ -64,6 +64,10 @@
   {
    "what": "도구",
    "from": "이 저장소의 made/ 도구로 판을 오리고 나머지를 지었다(make/)"
+  },
+  {
+   "what": "도구",
+   "from": "psb0623이 이름을 나래에서 오디세우스 R5로 바꿨다. 모양과 값은 그대로다"
   }
  ],
  "changed": [],

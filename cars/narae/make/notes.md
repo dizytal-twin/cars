@@ -2,7 +2,7 @@
 2. **바꾸기**: 부품을 고친 뒤 File > Export > glTF 2.0(형식 glTF Binary `.glb`, Compression은 끄고)로 **같은 파일에** 덮어쓴다. 부품의 이름은 그대로 둔다.
 3. **돌리기**: 저장소 맨 위 폴더에서 `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/narae/make/make.py` 한 줄이면 모든 단계가 새로 나온다(4~6분, 붐비는 컴퓨터에서는 15분. 모양만 빨리 보려면 끝에 `shade=0`을 붙인다: 1분쯤이고 구석의 그늘이 빠진다). 이어서 `npm run check -- cars/narae`, `npm run look -- cars/narae`.
 
-# 나래를 손으로 고치기
+# 오디세우스 R5(처음 이름은 나래)를 손으로 고치기
 
 돌리면 무엇이 바뀐 것으로 읽혔는지 말해 준다. 바꾼 것이 없으면 "손으로 바꾼 것이 없다"이고 차는 그대로다. 먼저 보기만 하려면 끝에 폴더를 붙인다: `… make.py .cache/out`.
 
