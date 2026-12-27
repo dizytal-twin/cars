@@ -1,0 +1,153 @@
+{
+ "kind": "car",
+ "name": "모던 포르타토",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "현대 포터 II 초장축 슈퍼캡 카고의 제원: 길이 5100, 폭 1740, 높이 1970, 축거 2640, 짐칸 2860 x 1630 x 355, 짐칸 바닥 높이 780 mm, 공차중량 1740 kg, 2497 cc, 6단 수동, 앞바퀴 15인치와 뒷바퀴 13인치",
+   "url": "https://www.carnoon.co.kr/newcar/vehicle/10014-113453"
+  },
+  {
+   "what": "치수",
+   "from": "133마력 디젤의 힘: 98 kW, 약 260 N·m. 기어비는 찾지 못해 어림이다(make/notes.md)",
+   "url": "https://www.truck1.eu/blog/hyundai-porter-ii-2-5-crdi-133hp-tech-specs-t27416"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(2021년에 찍은 같은 차). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_3.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히(같은 차). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_4.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 앞 비스듬히(2012년 1월). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20120109_hyundai_porter2_1.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 뒤 비스듬히(같은 차). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20120109_hyundai_porter2_2.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(2012년 2월). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Porter_2_FL.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 바로 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Porter_BPA-5086_head_at_work_20240714.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 캡의 옆과 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Moscow,_Hyundai_Porter_cherrypicker,_June_2026_02.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 뒷바퀴의 복륜과 짐칸 뒤. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Porter_2_Hi-Super_rear.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 캡의 겉면만(등은 뒤의 연식이라 보지 않았다). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_003_(cropped).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 긴 짐칸의 옆모습과 강철 휠만(앞얼굴은 앞 연식이라 보지 않았다). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20111002_hyundai_porter2_01.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 긴 짐칸의 옆모습만(앞 연식). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20111002_hyundai_porter2_02.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 움직이는 짐칸을 적는 법은 cars/dump를, 겉면과 판을 나누는 짜임은 cars/daon을 보고 배웠고 줄을 베끼지는 않았다. cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다"
+  },
+  {
+   "what": "상상",
+   "from": "사진에 나오지 않는 것: 실내, 차축과 판스프링과 추진축의 자리, 연료통의 크기. 어림이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "sounds": {
+   "engine-800-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-800-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1360-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1360-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1950-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1950-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2790-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2790-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3990-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3990-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-800.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1360.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1950.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2790.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3990.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
