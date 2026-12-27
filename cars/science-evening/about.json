@@ -1,0 +1,129 @@
+{
+ "kind": "car",
+ "name": "사이언스 이브닝",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "기아 더 뉴 모닝(2023년 부분변경, 국내판) 1.0 가솔린의 공식 카탈로그: 길이 3595, 폭 1595, 높이 1485(안테나까지), 축거 2400, 윤거 앞 1394 뒤 1403 mm(16인치), 타이어 195/45R16, 무게 1010 kg, 998 cc 56 kW(76마력)와 95 Nm(9.7 kgf·m), 자동 4단",
+   "url": "https://www.Kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_morning.pdf"
+  },
+  {
+   "what": "치수",
+   "from": "뒤 돌출 520 mm(2017년 같은 차체의 해외판 기사). 앞 돌출은 길이에서 뺐다",
+   "url": "https://www.carsales.com.au/editorial/details/all-new-kia-picanto-steps-up-in-ride-and-equipment-107048"
+  },
+  {
+   "what": "치수",
+   "from": "자동 4단(A4CF0)의 기어비와 종감속비. 동호회의 글이라 참고만 했다",
+   "url": "https://m.cafe.daum.net/tmhd/ezEo/93"
+  },
+  {
+   "what": "치수",
+   "from": "회전 반지름 4.8 m, 서스펜션(해외판 제원표)",
+   "url": "https://www.kia.com/content/dam/kwcms/my/en/files/Specification/JA.pdf"
+  },
+  {
+   "what": "모양",
+   "from": "같은 카탈로그의 사진(바로 앞, 옆, 앞과 뒤 비스듬히, 위, 등과 휠의 가까운 모습, 연 문과 실내). 보기만 했고 넣지 않았다",
+   "url": "https://www.Kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_morning.pdf"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). cut.py와 alter.py는 cars/yeoul/make/에서, 소리를 합성하는 법은 cars/daon/make/sound.py에서 가져왔다. cars/yeoul과 cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 55.9,
+   "torqueNm": 95,
+   "redline": 6500,
+   "idle": 700,
+   "gears": [
+    2.919,
+    1.551,
+    1,
+    0.713
+   ],
+   "reverse": 2.48,
+   "final": 4.336,
+   "drag": 0.32,
+   "frontShare": 0.62
+  },
+  "sounds": {
+   "engine-1500-off.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-1500-on.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-2500-off.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-2500-on.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-3700-off.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-3700-on.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-5000-off.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-5000-on.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-6300-off.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-6300-on.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-700-off.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "engine-700-on.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "exhaust-1800.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "exhaust-3500.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "exhaust-5800.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   },
+   "exhaust-700.ogg": {
+    "from": "직접",
+    "how": "make/sound.py: 직렬 3기통이 240도마다 터지는 것을 크랭크 각도 위에 펼쳐 합성했다. 녹음을 쓰지 않았다"
+   }
+  }
+ }
+}
