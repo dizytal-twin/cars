@@ -1,0 +1,147 @@
+{
+ "kind": "car",
+ "name": "모던 이온 5",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "현대 아이오닉 5(NE, 부분변경 전, 2021) 롱레인지 2WD의 제원: 길이 4635, 폭 1890, 높이 1605, 축거 3000 mm, 앞뒤 내민 길이 845/790, 공차중량 1920 kg",
+   "url": "https://www.hyundai.com/kr/ko/brand/brandstory/model/ioniq-history/2021-ioniq5"
+  },
+  {
+   "what": "치수",
+   "from": "제조사의 27년형 제원표에서 19인치 윤거(1638/1647 mm)와 타이어 235/55 R19만 보았다. 그 밖의 값은 부분변경 뒤의 것이라 쓰지 않았다",
+   "url": "https://www.hyundai.com/contents/repn-car/catalog/spec/ioniq5-27my-spec.pdf"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 앞 비스듬히(19인치 휠). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Ioniq_5_Premium_EV_-_54kWh_(170PS)_Electric_-_Silver_-_02-2025,_Front.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 뒤 비스듬히(19인치 휠). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Ioniq_5_Premium_EV_-_54kWh_(170PS)_Electric_-_Silver_-_02-2025,_Rear.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히, 오른쪽. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Ioniq_5_Premium_EV_Front.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Ioniq_5_Premium_EV_Rear.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞(20인치 휠, 태국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_(TH).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 실내. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_NE_Interior_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 실내. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_NE_Interior_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 실내(일본판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 4.0): 옆(20인치 휠, 미국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:White_Hyundai_Ioniq_5_in_Somerville,_MA_September_2026.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임(부품, 휠, 실내, 합치기)은 cars/science-evening/make, 안쪽 판을 겉면 아래로 누르는 법(beneath)은 cars/modern-andante/make에서 가져와 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이다"
+  },
+  {
+   "what": "도구",
+   "from": "겉면을 조절점이 적은 곡선으로 맞추는 짜임은 cars/daon/make와 cars/yeoul/make에서 본떴다. YunhoKim21이 만들었고 CC BY 4.0이다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "electric": true,
+   "powerKw": 160,
+   "torqueNm": 350,
+   "redline": 15000,
+   "idle": 1,
+   "gears": [
+    1
+   ],
+   "reverse": 1,
+   "final": 10.65,
+   "drag": 0.288,
+   "frontShare": 0.49,
+   "motor": {
+    "poles": 6,
+    "teeth": 29,
+    "hum": [
+     174,
+     261,
+     435,
+     652
+    ]
+   }
+  },
+  "sounds": {
+   "motor-700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-2000-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-2000-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-4500-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-4500-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-8550-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-8550-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-13500-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "motor-13500-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
