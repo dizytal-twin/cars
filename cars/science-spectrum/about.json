@@ -1,0 +1,153 @@
+{
+ "kind": "car",
+ "name": "사이언스 스펙트럼",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "기아 스포티지(NQ5) 국내판 제원표. 부분변경 뒤의 표지만 차체와 축이 같다: 폭 1865, 높이 1660(루프랙 1665), 축거 2755, 윤거 앞 1615 뒤 1622 mm(19인치), 1.6 가솔린 터보 1598 cc 132 kW(180마력)와 265 Nm",
+   "url": "https://www.kia.com/kr/vehicles/sportage/specification.html"
+  },
+  {
+   "what": "치수",
+   "from": "부분변경 전의 길이 4660 mm",
+   "url": "https://www.heydealer.com/blog/kia-sportage-nq5"
+  },
+  {
+   "what": "치수",
+   "from": "부분변경 전 1.6 가솔린 터보의 변속기(건식 7단 듀얼클러치). 기어비, 종감속비, 공기저항, 앞뒤 무게 나눔, 무게는 어림이다",
+   "url": "https://www.kia.com/kw/showroom/sportage-23.html"
+  },
+  {
+   "what": "모양",
+   "from": "위키미디어의 사진: 국내판 앞과 옆 비스듬히(하이브리드, 차체가 같다). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_(10).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "바로 앞",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_(12).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤와 옆 비스듬히",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_(16).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "1.6 가솔린 터보의 앞, 19인치 휠",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_NQ5_Snow_White_Pearl_(3).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "1.6 가솔린 터보의 뒤",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_NQ5_Snow_White_Pearl_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "그릴과 앞등의 가까운 모습",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_NQ5_Snow_White_Pearl_(7).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "19인치 휠의 가까운 모습",
+   "url": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_NQ5_Snow_White_Pearl_(9).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). 짜임은 cars/science-evening/make/와 cars/science-festa/make/에서 가져왔다(둘 다 psb0623, CC BY 4.0). 그 둘은 cars/yeoul/make/와 cars/daon/make/를 본떴다(YunhoKim21, CC BY 4.0)"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 132,
+   "torqueNm": 265,
+   "redline": 6500,
+   "idle": 750,
+   "gears": [
+    3.929,
+    2.318,
+    1.589,
+    1.07,
+    0.822,
+    0.688,
+    0.561
+   ],
+   "reverse": 4.125,
+   "final": 4.643,
+   "drag": 0.33,
+   "frontShare": 0.6
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2160-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2160-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3650-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3650-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2160.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3650.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6180.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
