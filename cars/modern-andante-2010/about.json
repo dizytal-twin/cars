@@ -1,0 +1,199 @@
+{
+ "kind": "car",
+ "name": "모던 안단테 2010",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "현대자동차 헤리티지의 아반떼(MD, 2010): 길이 4530, 폭 1775, 높이 1435 mm",
+   "url": "https://www.hyundai.com/kr/ko/brand/brandstory/heritage/2010-avante-md"
+  },
+  {
+   "what": "치수",
+   "from": "1.6 GDi의 힘(140 PS, 16.9 kgf·m)과 6단 자동변속기를 확인한 중고차 제원. 축거 2700 mm와 윤거 1549/1562 mm는 같은 세대의 해외 제원표에서 읽었다. 무게, 마지막 감속비, 공기저항, 관의 길이는 어림이다",
+   "url": "https://m.bobaedream.co.kr/cyber/cview/689895"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:00_hyundai_md_001.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:00_hyundai_md_002.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:10_Hyundai_Avante_(MD)_1.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 국내판, 부분변경 전, 앞 비스듬히(은색, 나온 달의 차). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20100804_hyundai_avante_1.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 국내판, 부분변경 전, 뒤 비스듬히(은색, 나온 달의 차). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20100804_hyundai_avante_2.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 국내판, 부분변경 전, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20100918_hyundai_avante_02.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 바로 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Phantom_Black_(12).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 옆. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Phantom_Black_(14).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Phantom_Black_(18).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 바로 뒤. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Phantom_Black_(26).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤 가까이. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Phantom_Black_(27).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Phantom_Black_(5).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Tomato_Red_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 바로 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Tomato_Red_(10).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 옆과 휠. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Tomato_Red_(12).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_M16_GDi_MD_Tomato_Red_(14).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임은 cars/modern-andante/make(psb0623, CC BY 4.0)에서 베껴 고쳤고, 그것은 cars/yeoul/make와 cars/daon/make(YunhoKim21, CC BY 4.0)를 본떴다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 103,
+   "torqueNm": 167,
+   "redline": 6700,
+   "idle": 700,
+   "gears": [
+    4.4,
+    2.726,
+    1.834,
+    1.392,
+    1,
+    0.774
+   ],
+   "reverse": 3.44,
+   "final": 3.065,
+   "drag": 0.28,
+   "frontShare": 0.6,
+   "motor": {
+    "cylinders": 4,
+    "litres": 1.591,
+    "pipe": 2.6,
+    "tail": 0.9,
+    "intake": 0.66
+   }
+  },
+  "sounds": {
+   "engine-700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2080-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2080-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3640-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3640-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6370-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6370-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-700.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1190.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2080.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3640.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6370.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
