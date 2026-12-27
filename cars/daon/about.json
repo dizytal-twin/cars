@@ -1,6 +1,6 @@
 {
   "kind": "car",
-  "name": "다온",
+  "name": "엑소더스 X80",
   "made": {
     "by": "YunhoKim21",
     "url": "https://github.com/YunhoKim21",
@@ -52,6 +52,10 @@
     {
       "what": "도구",
       "from": "엔진 소리는 녹음이 아니라 직렬 4기통의 폭발 순서와 회전수에서 계산한 것(make/sound.py)"
+    },
+    {
+      "what": "도구",
+      "from": "psb0623이 이름을 다온에서 엑소더스 X80으로 바꿨다. 모양과 값은 그대로다"
     }
   ],
   "changed": [],

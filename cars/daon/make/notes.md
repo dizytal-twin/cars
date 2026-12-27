@@ -1,4 +1,4 @@
-# 다온을 손으로 고치는 법
+# 엑소더스 X80(처음 이름은 다온)을 손으로 고치는 법
 
 1. **연다**: Blender에서 File → Import → glTF 2.0로 `cars/daon/make/parts.glb`를 연다. 부품이 이름으로 나뉘어 있다.
 2. **고치고 같은 자리에 쓴다**: File → Export → glTF 2.0, 형식 glTF Binary(.glb), 같은 이름 `parts.glb`. 다른 설정은 그대로 둔다.
