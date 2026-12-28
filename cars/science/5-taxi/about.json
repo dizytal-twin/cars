@@ -1,0 +1,31 @@
+{
+ "kind": "car",
+ "maker": "사이언스",
+ "name": "5 택시",
+ "year": 2020,
+ "says": "사이언스 5로 만든 택시다. 지붕에 택시 표시등이 있고 노란 영업용 번호판을 단다.",
+ "made": {
+  "by": "dizytal-twin",
+  "url": "",
+  "with": [
+   "Claude Code",
+   "npm run vary"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "상상",
+   "from": "흰색과 은색에 지붕의 등만 단 택시. 대전의 택시는 거의 이렇게 다닌다"
+  }
+ ],
+ "car": {
+  "of": "science/5",
+  "use": "taxi",
+  "wears": [
+   {
+    "sign": "TAXI"
+   }
+  ]
+ }
+}

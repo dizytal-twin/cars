@@ -1,7 +1,7 @@
-// Pictures of a thing beside the sample, for who has no browser before him (an agent):   npm run look -- cars/<name>      npm run look -- plays/<name>
-//   -> .cache/look/<name>.png and <name>-levels.png, two sheets (the middle of each picture, as large as it is; of a play the whole picture, smaller), and each picture whole beside them.      npm run look -- cars/<name> <picture> …   only those (their names stand on the sheet)      many=3: a play with so many people
+// Pictures of a thing beside the sample, for who has no browser before him (an agent):   npm run look -- cars/<maker>/<car>      npm run look -- plays/<name>
+//   -> .cache/look/<name>.png and <name>-levels.png, two sheets (the middle of each picture, as large as it is; of a play the whole picture, smaller), and each picture whole beside them.      npm run look -- cars/<maker>/<car> <picture> …   only those (their names stand on the sheet)      many=3: a play with so many people
 // A play is photographed while it goes on and nobody steers it (its people have to be fetched: npm run people).      It opens the pages of the package in a browser without a window (browser.mjs).
-import fs from 'node:fs'; import path from 'node:path'; import { NAME, root } from './check/folder.mjs'; import { KINDS, kindOf } from './check/kinds.mjs'; import { browser, served } from './browser.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { places, root, spot } from './check/folder.mjs'; import { browser, served } from './browser.mjs';
 /** kind -> the pages it is looked at in (show/<kind>.mjs, shots): { page, pictures: [[name, what it shows, sheet, ...how]], run: (how) -> what the page is told; what comes back is said in words, whole: the picture as it is and not its middle } */
 const shots = async (kind, name, many) => (await import(`./show/${kind}.mjs`)).shots(name, many);
 /** -> { files: the sheets first, sheets: how many of them, said: what the pages told } */
@@ -19,8 +19,8 @@ export async function look(kind, name, only = [], many = null) {
   } finally { await b.close(); } });
 }
 if (process.argv[1] && import.meta.filename === fs.realpathSync(process.argv[1])) {
-  const [of = '', ...rest] = process.argv.slice(2), many = rest.find(a => /^many=\d+$/.test(a))?.slice(5), only = rest.filter(a => !a.startsWith('many=')), [folder, name] = of.replaceAll('\\', '/').split('/'), kind = kindOf(folder);
-  if (!kind || !NAME.test(name ?? '') || !fs.existsSync(path.join(root, folder, name))) { console.log(Object.values(KINDS).map(k => `npm run look -- ${k.folder}/<이름>`).join('\n')); process.exit(2); }
+  const [of = '', ...rest] = process.argv.slice(2), many = rest.find(a => /^many=\d+$/.test(a))?.slice(5), only = rest.filter(a => !a.startsWith('many=')), at = spot(of);
+  if (!at || !fs.existsSync(path.join(root, at.path))) { console.log(places().map(p => `npm run look -- ${p}`).join('\n')); process.exit(2); } const { kind, id: name } = at;
   try { const { files, sheets, said } = await look(kind, name, only, many); for (const f of files.slice(0, sheets)) console.log(path.relative(root, f)); if (files.length > sheets) console.log(`따로 크게: ${files.slice(sheets).map(f => path.relative(root, f)).join(', ')}`); for (const t of said) console.log(t); } catch (e) { console.log(e.message); process.exitCode = 1; }
   setTimeout(() => process.exit(), 1000).unref(); // a browser that hangs keeps its line open
 }

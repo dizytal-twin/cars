@@ -34,7 +34,7 @@ bpy(블렌더를 파이썬에서 부르는 것)는 판을 삼각형으로 나누
 
 도구가 쓰는 축은 파일의 축과 다르다: **x가 뒤, y가 위, z가 왼쪽이고 앞바퀴의 축이 x = 0이다.** 파일로 쓰기 직전에 `car.py`의 `turn()`이 파일의 축(왼쪽 x, 위 y, 앞 z, 원점은 차의 가운데)으로 바꾼다. 왼쪽 반만 만들고 오른쪽은 뒤집는다.
 
-본보기는 도토리라는 작은 해치백이다(`cars/dotori/make/`, 네 파일 640줄. 실제 차를 따라 자세히 지은 본은 `cars/daon/make/`다). 짜임을 본뜨고 모양은 새로 짓는다. 새로 쓰는 것은 셋뿐이다: 겉면의 점(`shape.py`), 판의 윤곽(`panels.py`), 부품의 자리(`parts.py`). 트럭처럼 평평한 판으로 된 차는 겉면 없이 `blocks.py`의 상자와 원통만으로 짓는다(`cars/dump/make/`).
+본보기는 도토리라는 작은 해치백이다(`cars/dizytal/dotori/make/`, 네 파일 640줄. 실제 차를 따라 자세히 지은 본은 `cars/exodus/x80/make/`다). 짜임을 본뜨고 모양은 새로 짓는다. 새로 쓰는 것은 셋뿐이다: 겉면의 점(`shape.py`), 판의 윤곽(`panels.py`), 부품의 자리(`parts.py`). 트럭처럼 평평한 판으로 된 차는 겉면 없이 `blocks.py`의 상자와 원통만으로 짓는다(`cars/dizytal/dump/make/`).
 
 ### 1. 실물 재기
 1. 제원표에서 길이, 폭(거울을 뺀 것과 넣은 것), 높이, 축간 거리, 윤거, 타이어 치수, 무게를 적는다. 이 숫자가 끝까지 자가 된다.
@@ -108,7 +108,7 @@ python domains/vehicles/_module/pipeline/made/look.py <차>.glb far.png level=2 
 ```
 
 4. 약속 검사: `node domains/vehicles/_module/test/contract/check.mjs <차>.glb`. 틀린 것마다 까닭이 나온다.
-5. 게임의 칠로 본다: `npm start` 뒤의 `/cars/look?car=<이름>`. 낮, 밤의 등, 문, 단계마다. `npm run look`이 같은 그림을 찍는다.
+5. 게임의 칠로 본다: `npm start` 뒤의 `/cars/look?car=<제조사>-<차>`. 낮, 밤의 등, 문, 단계마다. `npm run look`이 같은 그림을 찍는다.
 
 ## 자주 틀리는 것
 
@@ -147,7 +147,7 @@ python domains/vehicles/_module/pipeline/made/look.py <차>.glb far.png level=2 
 
 ## 어디까지가 공용인가
 
-`made/<차>/`(도토리는 `cars/dotori/make/`)만 그 차의 것이고 나머지는 어느 차에나 쓴다. 공용 도구에 차 하나의 숫자를 넣지 않는다.
+`made/<차>/`(도토리는 `cars/dizytal/dotori/make/`)만 그 차의 것이고 나머지는 어느 차에나 쓴다. 공용 도구에 차 하나의 숫자를 넣지 않는다.
 
 | 파일 | 하는 일 | bpy |
 |---|---|---|
@@ -155,7 +155,7 @@ python domains/vehicles/_module/pipeline/made/look.py <차>.glb far.png level=2 
 | `sheet.py` | 겉면에서 판을 오린다. 틈, 말린 모서리, 단계 | 쓴다 |
 | `bits.py` `wheels.py` `cabin.py` | 손잡이·거울·와이퍼·번호판 / 바퀴 / 실내 | |
 | `hull.py` | 가장 먼 단계 | |
-| `blocks.py` | 상자와 원통으로 짓는 차. 겉면을 그리기 전에 바퀴, 관절, 등을 시험할 때와 트럭. 본보기는 `cars/dump` | |
+| `blocks.py` | 상자와 원통으로 짓는 차. 겉면을 그리기 전에 바퀴, 관절, 등을 시험할 때와 트럭. 본보기는 `cars/dizytal/dump` | |
 | `cut.py` | 겉면을 한쪽에서 보며 윤곽을 그리고, 이웃한 판이 같은 점을 쓰게 나눈다 | |
 | `alter.py` | 부품을 이름 붙여 `make/parts.glb`로 내고, 손으로 고친 것을 읽어 온다 | |
 | `glb.py` `car.py` | 파일 쓰기, 합치기 | |

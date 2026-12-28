@@ -1,0 +1,155 @@
+{
+  "kind": "car",
+  "maker": "엑소더스",
+  "name": "X80",
+  "year": 2021,
+  "tags": ["large", "sedan"],
+  "says": "뒷바퀴로 굴리는 준대형 세단이다. 앞등과 뒷등이 위아래 두 줄로 나뉘어 있다.",
+  "was": ["daon"],
+  "made": {
+    "by": "YunhoKim21",
+    "url": "https://github.com/YunhoKim21",
+    "with": [
+      "Codex",
+      "Python",
+      "NumPy",
+      "C++",
+      "domains/vehicles/_module/pipeline/made",
+      "Claude Code"
+    ]
+  },
+  "licence": "CC-BY-4.0",
+  "source": [
+    {
+      "what": "치수",
+      "from": "2021년식 G80 2.5T 후륜형 제원표(호주). 전장, 전폭, 전고, 축간거리, 윤거, 앞뒤 오버행, 19인치 타이어와 휠, 브레이크 원판, 엔진의 힘과 배기량, 변속비, 공차중량(tare), 공기저항. 앞뒤 무게 배분은 제원표에 없어 어림이고, 조향각은 회전 지름 11.62 m에서 거꾸로 셈했다",
+      "url": "https://www.genesis.com/content/dam/genesis-p2/au/assets/models/g80/specs/documents/Genesis_New-G80_Specs-Table_2020.pdf"
+    },
+    {
+      "what": "모양",
+      "from": "앞 비스듬히와 뒤 비스듬히에서 찍은 사진 두 장(찍은 이 Mr.choppers, 2021 Genesis G80 2.5T AWD in Uyuni White, front right / rear right). 면과 윤곽의 점을 재는 데만 썼고 사진은 넣지 않았다",
+      "url": "https://commons.wikimedia.org/wiki/Category:Genesis_G80_(RG3)"
+    },
+    {
+      "what": "모양",
+      "from": "앞에서 본 사진. 그릴, 앞등, 흡기구를 쟀다",
+      "url": "https://www.cars.com/research/genesis-g80-2021/"
+    },
+    {
+      "what": "모양",
+      "from": "뒤에서 본 사진. 뒷등, 트렁크, 배기구를 쟀다",
+      "url": "https://autonxt.net/2021-genesis-g80-first-drive-review/"
+    },
+    {
+      "what": "모양",
+      "from": "똑바로 옆에서 본 사진. 옆모습의 윤곽과 문틈을 쟀다",
+      "url": "https://www.dubicars.com/new-cars/genesis/g80"
+    },
+    {
+      "what": "모양",
+      "from": "실내, 등의 속, 휠의 가까운 사진",
+      "url": "https://www.caranddriver.com/photos/g35454619/2021-genesis-g80-25t-awd-by-the-numbers-gallery/"
+    },
+    {
+      "what": "도구",
+      "from": "이 저장소의 made/ 도구. 처음 받은 차(#3)의 면은 쓰지 않고 겉면, 판의 윤곽, 등과 그릴, 휠, 실내를 사진에서 다시 재어 새로 지었다. 크기, 윤거, 타이어, 무게, 힘과 기어는 처음 차의 값을 제원표와 다시 맞춰 보고 그대로 두었다. 남의 3D 모델에서 가져온 면은 없다"
+    },
+    {
+      "what": "도구",
+      "from": "엔진 소리는 녹음이 아니라 직렬 4기통의 폭발 순서와 회전수에서 계산한 것(make/sound.py)"
+    },
+    {
+      "what": "도구",
+      "from": "psb0623이 이름을 다온에서 엑소더스 X80으로 바꿨다. 모양과 값은 그대로다"
+    }
+  ],
+  "changed": [],
+  "car": {
+    "driving": {
+      "powerKw": 224,
+      "torqueNm": 422,
+      "redline": 6500,
+      "idle": 750,
+      "gears": [
+        3.665,
+        2.396,
+        1.61,
+        1.19,
+        1,
+        0.826,
+        0.643,
+        0.556
+      ],
+      "reverse": 2.273,
+      "final": 3.909,
+      "drag": 0.27,
+      "frontShare": 0.535
+    },
+    "sounds": {
+      "engine-780-off.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-780-on.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-1600-off.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-1600-on.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-2600-off.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-2600-on.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-3800-off.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-3800-on.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-5000-off.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-5000-on.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-6300-off.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "engine-6300-on.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "exhaust-780.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "exhaust-1900.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "exhaust-3600.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      },
+      "exhaust-5800.ogg": {
+        "from": "직접",
+        "how": "직렬 4기통 2.5 터보의 폭발 순서에서 계산해 만든 소리(make/sound.py). 녹음이 아니다"
+      }
+    }
+  }
+}

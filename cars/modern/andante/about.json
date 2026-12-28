@@ -1,0 +1,199 @@
+{
+ "kind": "car",
+ "maker": "모던",
+ "name": "안단테",
+ "year": 2020,
+ "tags": ["compact", "sedan"],
+ "says": "앞바퀴로 굴리는 준중형 세단이다. 1.6리터 4기통 엔진을 얹었다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "현대 아반떼(CN7, 부분변경 전, 2020) 1.6 가솔린의 제원: 길이 4650, 폭 1825, 높이 1420, 축거 2720 mm",
+   "url": "https://www.carwiki.co.kr/model/10406_2020/%ED%98%84%EB%8C%80_%EC%95%84%EB%B0%98%EB%96%BC_CN7"
+  },
+  {
+   "what": "치수",
+   "from": "해외판 G1.6 Smartstream 123 PS CVT의 제원: 윤거, 힘(123 PS, 154 Nm), 배기량, 무게. 해외판은 길이 4675, 높이 1430 mm로 국내판과 다르다",
+   "url": "https://www.auto-data.net/en/hyundai-elantra-vii-cn7-g1.6-smartstream-123hp-cvt-40839"
+  },
+  {
+   "what": "치수",
+   "from": "해외판 1.6L Premium 2021의 제원(17인치 225/45 R17, 무게)",
+   "url": "https://paultan.org/research/hyundai/elantra/cn7/1.6l-premium-2021/"
+  },
+  {
+   "what": "치수",
+   "from": "2.0 IVT(2023)의 제원에서 앞뒤 내민 길이의 비, 회전 지름 10.8 m, 공기저항 0.28만 견주었다",
+   "url": "https://www.auto-data.net/en/hyundai-elantra-vii-cn7-facelift-2023-2.0-mpi-147hp-ivt-50582"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 앞 비스듬히(미국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_Limited_in_Quartz_White,_front_right.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 뒤 비스듬히(미국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_Limited_in_Quartz_White,_rear_left.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 옆(중국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:HYUNDAI_ELANTRA_CN7_China_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞등 가까이(중국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:HYUNDAI_ELANTRA_CN7_China_(5).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 바로 앞(중국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:HYUNDAI_ELANTRA_CN7_China_(6).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 바로 뒤(중국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:HYUNDAI_ELANTRA_CN7_China_(8).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 실내(중국판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:HYUNDAI_ELANTRA_CN7_China_(9).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(캐나다판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_Ultimate,_Front_Left,_11-29-2020.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히(캐나다판). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_Ultimate,_Rear_Right,_11-29-2020.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_CN7_black_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판 옆. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_CN7_grey.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판 바로 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_CN7_white_(6).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임은 cars/bjorn/320/make에서 본떴고, 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다. cars/yeoul과 cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다"
+  },
+  {
+   "what": "도구",
+   "from": "엔진 소리는 녹음이 아니라 엔진의 값(driving.motor)에서 npm run engine이 계산한 것. 기통 수와 배기량, 터보, 디젤은 제원이고 관의 길이는 어림이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 90.5,
+   "torqueNm": 154,
+   "redline": 6700,
+   "idle": 700,
+   "gears": [
+    2.68,
+    1.9,
+    1.4,
+    1.06,
+    0.82,
+    0.63,
+    0.5,
+    0.4
+   ],
+   "reverse": 2.55,
+   "final": 5.15,
+   "drag": 0.28,
+   "frontShare": 0.6,
+   "motor": {
+    "cylinders": 4,
+    "litres": 1.6,
+    "pipe": 1.9,
+    "tail": 0.7,
+    "intake": 0.6
+   }
+  },
+  "sounds": {
+   "engine-700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2080-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2080-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3640-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3640-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6370-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6370-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-700.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1190.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2080.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3640.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6370.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}

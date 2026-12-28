@@ -36,8 +36,8 @@
 P="uv run --no-project --python 3.13 --with numpy --with scipy --with pillow python domains/vehicles/_module/pipeline/made/photo.py"
 $P find .cache/ref "2021 Genesis G80" "Category:Genesis G80 (RG3)"
 $P crop .cache/ref/w21.jpg .cache/ref/lamp.png 1100 500 1600 800
-$P solve .cache/ref/readings.json car=cars/<이름>/<이름>.json
-$P beside .cache/ref/readings.json cars/<이름>/<이름>.glb .cache/ref/out
+$P solve .cache/ref/readings.json car=cars/<제조사>/<차>/<차>.json
+$P beside .cache/ref/readings.json cars/<제조사>/<차>/<차>.glb .cache/ref/out
 ```
 
 1. `find`는 위키미디어에서 공개된 사진을 모으고 `sheet.png` 한 장에 늘어놓는다. 영어 이름에 해를 붙이고, 분류 이름을 함께 준다. 무엇인지와 주소와 렌즈(35 mm 필름으로 친 초점거리)는 `list.txt`에 있다. 거기 없으면 브라우저로 찾아 같은 폴더에 `w90.jpg`처럼 넣는다. 등을 켠 사진과 정측면은 따로 찾아야 할 때가 많다.
@@ -61,12 +61,12 @@ $P beside .cache/ref/readings.json cars/<이름>/<이름>.glb .cache/ref/out
 ### 빈틈 찾기
 
 ```
-node domains/vehicles/_module/pipeline/gaps.mjs cars/<이름>/<이름>.glb level=0
+node domains/vehicles/_module/pipeline/gaps.mjs cars/<제조사>/<차>/<차>.glb level=0
 ```
 
 차를 85방향에서 4 mm 간격으로 훑어, 속이 들여다보이는 자리를 큰 것부터 말한다. `through`는 차를 지나 건너편이 보이는 것, `inside`는 숨어 있어야 할 것이 보이는 것이다. 자리(왼쪽 x, 위 y, 앞 z)와 어느 쪽에서 가장 잘 보이는지가 함께 나온다. `level=1` `level=2`와 `open=1`(문을 모두 연 모습)로도 돌린다.
 
-- 숫자의 크기보다 **맨 위의 다섯 자리**를 하나씩 그림으로 연다. 나래와 여울은 백만 줄에 500~1,500이고, 그릴 뒤가 깊은 차는 흠이 아니어도 몇천이 나온다.
+- 숫자의 크기보다 **맨 위의 다섯 자리**를 하나씩 그림으로 연다. R5와 320은 백만 줄에 500~1,500이고, 그릴 뒤가 깊은 차는 흠이 아니어도 몇천이 나온다.
 - 이음매를 따라 몇 줄씩 흩어진 것은 자의 눈금이다. 한 자리에서 여러 방향으로 보이는 것이 구멍이다.
 - 고치기 전의 숫자를 적어 둔다. 고친 뒤 그 자리가 사라졌는지, 다른 자리가 새로 생기지 않았는지 본다.
 
@@ -74,7 +74,7 @@ node domains/vehicles/_module/pipeline/gaps.mjs cars/<이름>/<이름>.glb level
 
 앞의 것이 틀렸으면 뒤의 것은 보아도 소용이 없다.
 
-1. **그늘을 먼저 굽는다.** 새로 지은 초안은 바퀴집과 실내가 바깥처럼 밝아서, 멀쩡한 창이 뿌옇게 보이고 틈이 얕아 보인다. 파일 속의 문이 닫힌 자리인지 보고 `node domains/vehicles/_module/pipeline/shade.mjs cars/<이름>/<이름>.glb`를 돌린 뒤에 본다(파일을 그 자리에서 고친다. 1~2분 걸리고, 차를 다시 지으면 다시 돌린다).
+1. **그늘을 먼저 굽는다.** 새로 지은 초안은 바퀴집과 실내가 바깥처럼 밝아서, 멀쩡한 창이 뿌옇게 보이고 틈이 얕아 보인다. 파일 속의 문이 닫힌 자리인지 보고 `node domains/vehicles/_module/pipeline/shade.mjs cars/<제조사>/<차>/<차>.glb`를 돌린 뒤에 본다(파일을 그 자리에서 고친다. 1~2분 걸리고, 차를 다시 지으면 다시 돌린다).
 2. 옆모습: 길이, 높이, 바퀴의 크기와 자리.
 3. 면: 회색과 얼룩말 무늬로. 그다음 검정이나 남색 칠.
 4. 창과 틈. 가까이서 한 번, 13 m 밖에서 한 번.
@@ -83,7 +83,7 @@ node domains/vehicles/_module/pipeline/gaps.mjs cars/<이름>/<이름>.glb level
 7. 단계: LOD1, 2, 3을 하나씩(아래).
 8. 본보기 옆에서, 그리고 몰면서. 바퀴의 어색함은 굴러야 보인다.
 
-고친 뒤에는 **고친 자리 하나만** 같은 데서 다시 찍어(`npm run look -- cars/<이름> close`) 앞의 그림과 견준다. 여러 자리의 평균이나 전체 그림으로는 작은 것이 묻힌다. 한 차에서 맞춘 값은 다른 색, 다른 자리(넓은 문과 좁은 필러)에서도 본다.
+고친 뒤에는 **고친 자리 하나만** 같은 데서 다시 찍어(`npm run look -- cars/<제조사>/<차> close`) 앞의 그림과 견준다. 여러 자리의 평균이나 전체 그림으로는 작은 것이 묻힌다. 한 차에서 맞춘 값은 다른 색, 다른 자리(넓은 문과 좁은 필러)에서도 본다.
 
 ## 까닭을 찾는 법
 
@@ -94,7 +94,7 @@ node domains/vehicles/_module/pipeline/gaps.mjs cars/<이름>/<이름>.glb level
 - **있어야 할 것이 안 보이면** 이 차례로 본다: 면이 파일에 있나(뒤집히지 않았나) → 색이 둘레와 다른가 → 다른 것이 앞을 가리나.
 - **숫자와 그림이 어긋나면 자를 먼저 의심한다.** 재는 쪽이 접힌 거울이나 안쪽 판까지 셌을 때가 많다.
 - **어림하지 말고 센다.** 어두운 칠의 넓이, 구멍의 수, 길이가 1이 아닌 법선, 부품마다의 삼각형. 몇 개를 보고 전체를 짐작하면 틀린다.
-- **전에는 됐는데 안 되면** 그사이 바뀐 것을 본다. 같은 스크립트로 본보기를 다시 지어 보면 내 차 탓인지 도구 탓인지 갈린다: `… python cars/dotori/make/make.py .cache/out`.
+- **전에는 됐는데 안 되면** 그사이 바뀐 것을 본다. 같은 스크립트로 본보기를 다시 지어 보면 내 차 탓인지 도구 탓인지 갈린다: `… python cars/dizytal/dotori/make/make.py .cache/out`.
 
 ## 보이는 것과 까닭
 
@@ -115,7 +115,7 @@ node domains/vehicles/_module/pipeline/gaps.mjs cars/<이름>/<이름>.glb level
 | 겉면을 고친 뒤 테두리나 몰딩이 떠 있다 | 그 부품은 옛 겉면에서 잰 것이다 | 겉면이 바뀌면 거기 붙은 것을 모두 다시 뽑는다 |
 | 문 아래쪽이나 등의 속에 짧고 검은 줄이 있다 | 틈의 선이 아니라 속판이 칠을 뚫고 나온 것이다. 겉면에만 굴곡을 더했다 | 겉면에 더한 굴곡을 속판에도 똑같이 준다. 그 자리의 단면을 재서 어느 쪽이 밖인지 가린다 |
 | 문이나 보닛을 여니 속이 새까맣다 | 빛은 열린 만큼 게임이 넣는다. 안감의 색이 플라스틱만큼 검다 | 천과 카펫은 0.06 안팎으로. 엔진룸은 판 하나로 덮지 말고 덮개와 통 몇 개를 저마다 다른 회색으로 |
-| 두 부품이 번갈아 번쩍인다. 검사가 "겹친 면"이라고 한다 | 두 면이 1.5 mm 안에 나란하다 | `node domains/vehicles/_module/pipeline/coplanar.mjs cars/<이름>/<이름>.glb gap=0.0015`가 어느 재질끼리 어디서(왼쪽 x, 위 y, 앞 z) 겹치는지 넓은 것부터 말한다 |
+| 두 부품이 번갈아 번쩍인다. 검사가 "겹친 면"이라고 한다 | 두 면이 1.5 mm 안에 나란하다 | `node domains/vehicles/_module/pipeline/coplanar.mjs cars/<제조사>/<차>/<차>.glb gap=0.0015`가 어느 재질끼리 어디서(왼쪽 x, 위 y, 앞 z) 겹치는지 넓은 것부터 말한다 |
 | 트렁크나 범퍼의 한 조각이 이웃의 것이 됐다 | 등의 띠가 그 판을 둘로 갈랐다. 나누는 도구(`cut.py`의 `tiled`)는 큰 조각만 남긴다 | 지을 때 나오는 `tiled: … is cut in two`를 읽고, 떨어진 조각에 따로 이름을 준다 |
 | 그릴이나 등의 띠 한가운데에 어두운 금이 있다 | 윤곽을 안으로 줄이며 차의 가운데 선까지 줄였다 | `buffer(-…)`가 아니라 `Sheets.narrowed`로 줄인다 |
 | 휠이 검은 덩어리로 보인다 | 맨 금속은 둘레의 어두운 땅만 비춘다 | 칠한 금속처럼 반쯤 흩어지게 한다(금속 0.55, 거칠기 0.36, 색 0.42 안팎) |
@@ -128,7 +128,7 @@ node domains/vehicles/_module/pipeline/gaps.mjs cars/<이름>/<이름>.glb level
 | 먼 단계의 모서리가 톱니처럼 벌어진다 | 칠, 등, 트렁크를 따로따로 줄여 함께 쓰던 모서리가 다르게 물러났다 | 한 윤곽선에서 다시 오린다. 줄여야 하면 한 덩어리로 놓고 줄인다. 앞뒤만이 아니라 비스듬한 네 방향에서 본다 |
 | 문을 여니 종잇장이다 | 겉판만 돌렸다 | 안판, 문틀, 트렁크 바닥을 함께. 뒷유리가 붙은 해치는 유리와 와이퍼까지 뚜껑에 |
 | 엔진 소리가 몇 초마다 똑같이 되풀이된다 | 이음매만 맞추고 크기의 오르내림은 보지 않았다 | 같은 소리를 조금 다른 빠르기로 한 벌 더 겹친다 |
-| 우리 차의 엔진 소리가 다른 차와 같다 | 엔진 소리를 넣지 않았다. 그때는 모두 같은 4기통이다 | `driving.motor`를 적고 `npm run engine -- cars/<이름>` |
+| 우리 차의 엔진 소리가 다른 차와 같다 | 엔진 소리를 넣지 않았다. 그때는 모두 같은 4기통이다 | `driving.motor`를 적고 `npm run engine -- cars/<제조사>/<차>` |
 | 공회전이 거의 안 들린다 | 엔진 녹음의 힘은 대부분 100 Hz 아래라 귀에는 작다 | `npm run sounds`가 귀의 민감도로 잰다. 가장 낮은 쪽은 덜어 낸다 |
 | 파일이 1.5 MB를 넘는다 | 삼각형은 한도 안인데 그물과 살이 점을 많이 쓴다 | 크기는 그늘을 구운 뒤에 본다(`shade.mjs`가 파일도 줄인다). 그래도 넘으면 그릴과 흡기구의 그물부터 줄인다 |
 
@@ -144,16 +144,16 @@ uv run --no-project --with pillow python -c "from PIL import Image, ImageChops a
 - `npm run look`은 단계마다 옆모습만 찍는다. LOD2와 LOD3은 위와 비스듬한 쪽에서도 본다. 지붕과 보닛의 얼룩은 옆에서 보이지 않는다.
 
 ```
-uv run --no-project --with scipy --with pillow python domains/vehicles/_module/pipeline/made/look.py cars/<이름>/<이름>.glb .cache/look/far.png level=2 above front back
+uv run --no-project --with scipy --with pillow python domains/vehicles/_module/pipeline/made/look.py cars/<제조사>/<차>/<차>.glb .cache/look/far.png level=2 above front back
 ```
 
 - 삼각형이 모자라면 **안 보이는 것부터** 뺀다: 바퀴의 안쪽, 바닥, 범퍼 뒤, 실내의 아래. 윤곽의 점은 마지막에 뺀다.
 
 ## 손으로 바꿀 길을 남긴다
 
-본모습 다음의 변형은 사람이 한다. 그 사람은 스크립트가 아니라 Blender를 열 수도 있다. 본은 `cars/daon/make/`와 `cars/yeoul/make/`다.
+본모습 다음의 변형은 사람이 한다. 그 사람은 스크립트가 아니라 Blender를 열 수도 있다. 본은 `cars/exodus/x80/make/`와 `cars/bjorn/320/make/`다.
 
-- 읽고 쓰는 도구는 `made/alter.py`다. 부르는 본은 `cars/yeoul/make/make.py`의 `altered`.
+- 읽고 쓰는 도구는 `made/alter.py`다. 부르는 본은 `cars/bjorn/320/make/make.py`의 `altered`.
 - 스크립트가 가장 고운 단계를 `make/parts.glb`로도 쓴다. 부품마다 이름을 붙이고(`grille`, `headlamp`, `bumper_front`), 왼쪽과 오른쪽이 같은 것은 왼쪽만 둔다.
 - 다시 돌리면 그 파일에서 **달라진 부품만** 차에 넣는다. 무엇이 달라졌다고 읽었는지 말해 준다. 점만 옮겼으면 먼 단계도 같은 만큼 움직이고, 면을 더하거나 지웠으면 그 부품을 줄여서 먼 단계를 만든다.
 - 뒤에 `fresh`를 붙이면 스크립트대로 새로 짓고 `parts.glb`도 새로 쓴다. 손으로 고친 것이 사라지므로 스크립트를 고친 뒤에만 쓴다.
@@ -162,7 +162,7 @@ uv run --no-project --with scipy --with pillow python domains/vehicles/_module/p
 
 ## 상자에 가까운 차
 
-트럭, 버스, 짐칸처럼 평평한 차는 그물을 짜지 않고 `made/blocks.py`로 짓는다. 옆 윤곽을 그려 두께만큼 뽑고 모서리를 굴린다. 본은 `cars/dump/make/make.py` 한 장이다. 그래도 바퀴 자리는 도려내야 한다. 도려내지 못하면 타이어의 바깥 면이 몸보다 3 cm쯤 나와야 바퀴로 보인다.
+트럭, 버스, 짐칸처럼 평평한 차는 그물을 짜지 않고 `made/blocks.py`로 짓는다. 옆 윤곽을 그려 두께만큼 뽑고 모서리를 굴린다. 본은 `cars/dizytal/dump/make/make.py` 한 장이다. 그래도 바퀴 자리는 도려내야 한다. 도려내지 못하면 타이어의 바깥 면이 몸보다 3 cm쯤 나와야 바퀴로 보인다.
 
 ## 멈추고 사람에게 물을 때
 
@@ -178,14 +178,14 @@ uv run --no-project --with scipy --with pillow python domains/vehicles/_module/p
 
 ## 알리는 법
 
-- 짧고 쉬운 말로. 볼 수 있게 되면 **주소와 볼 자리**를 먼저 말한다: "`/cars/look?car=<이름>`, 뒤 비스듬히. 트렁크 턱을 고쳤습니다."
+- 짧고 쉬운 말로. 볼 수 있게 되면 **주소와 볼 자리**를 먼저 말한다: "`/cars/look?car=<제조사>-<차>`, 뒤 비스듬히. 트렁크 턱을 고쳤습니다."
 - **본 것, 어림한 것, 모르는 것**을 갈라 말한다. "문은 열어 보았고, 무게는 어림이고, 휴대전화에서는 못 봤습니다."
 - 남은 흠은 먼저 말한다. 고치지 않기로 했으면 까닭도.
 - 언제 끝날지 약속하지 않는다. 무엇이 끝났고 무엇이 남았는지를 말한다.
 
 ## 배운 것을 남긴다
 
-`cars/<이름>/make/notes.md`에 한 줄씩 적는다. 차와 함께 간다.
+`cars/<제조사>/<차>/make/notes.md`에 한 줄씩 적는다. 차와 함께 간다.
 
 > - 한 일 → 틀린 것 → 하면 되는 것 (어떻게 알았나)
 > - 문 안쪽을 겉과 같은 크기로 만듦 → 닫았을 때 창 밑에 검은 줄 → 3% 작게 (단계 0을 닫고 옆에서)
