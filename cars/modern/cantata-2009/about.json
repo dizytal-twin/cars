@@ -1,0 +1,174 @@
+{
+ "kind": "car",
+ "maker": "모던",
+ "name": "칸타타",
+ "year": [
+  2009,
+  2012
+ ],
+ "tags": [
+  "midsize",
+  "sedan"
+ ],
+ "says": "앞바퀴로 굴리는 중형 세단이다. 2리터 4기통 엔진을 얹었다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "쏘나타(YF) 2.0 가솔린 자동의 제원: 길이 4820, 폭 1835, 높이 1470, 축간거리 2795, 앞뒤 윤거 1597 mm, 공기저항 0.28, 공차중량 1420 kg, 165 PS/6200 rpm, 198 Nm/4600 rpm, 6단 자동. 기어비, 마지막 감속비, 앞뒤 무게 나눔, 회전수의 한계, 관의 길이는 어림이다",
+   "url": "https://www.auto-data.net/en/hyundai-sonata-vi-yf-2.0-165hp-automatic-29531"
+  },
+  {
+   "what": "치수",
+   "from": "국내판의 길이, 폭, 높이, 축간거리를 다시 확인한 글",
+   "url": "https://autonology.co.kr/used-car/hyundai-yf-sonata-used-car-buying-guide"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Sleek_Silver_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 바로 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Sleek_Silver_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 옆. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Sleek_Silver_(28).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Sleek_Silver_(32).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 바로 뒤. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Sleek_Silver_(7).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤와 옆. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Sleek_Silver_(36).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Slick_Silver_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 옆. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Slick_Silver_(9).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내판, 부분변경 전, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Y20_YF_Slick_Silver_(13).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임은 cars/modern/andante-2010/make(psb0623, CC BY 4.0)에서 베껴 고쳤고, 그것은 cars/bjorn/320/make와 cars/exodus/x80/make(YunhoKim21, CC BY 4.0)를 본떴다. 겉면의 점과 윤곽은 이 차의 사진에서 새로 읽었다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 121,
+   "torqueNm": 198,
+   "redline": 6600,
+   "idle": 680,
+   "gears": [
+    4.21,
+    2.64,
+    1.8,
+    1.39,
+    1,
+    0.77
+   ],
+   "reverse": 3.38,
+   "final": 2.89,
+   "drag": 0.28,
+   "frontShare": 0.6,
+   "motor": {
+    "cylinders": 4,
+    "litres": 1.998,
+    "pipe": 3.05,
+    "tail": 1.02,
+    "intake": 0.48
+   }
+  },
+  "sounds": {
+   "engine-680-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-680-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1160-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1160-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2030-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2030-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3570-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3570-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6270-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6270-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-680.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1160.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2030.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3570.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6270.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
