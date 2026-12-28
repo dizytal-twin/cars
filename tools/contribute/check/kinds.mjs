@@ -1,5 +1,6 @@
 // The kinds of things somebody can make, one line each. The folder of a pull request, the list of the viewer and the check all read this table. A new kind is a line here, a check of its own (<kind>.mjs beside this file) and what is seen of it (../show/<kind>.mjs).
 //   folder    where its things stand: <folder>/<name>/, each with an about.json (about.mjs)
+//   makers    true: in the folder of its maker, <folder>/<maker>/<name>/ (domains/vehicles/_module/runtime/names.js); about.json then says maker, name and year
 //   ours      the samples: nobody changes those in a pull request, and nobody takes their names. The first one is what others are set beside
 //   word      what it is called in what we say       example: which about.json to copy
 //   look      the parts of which about.json has to say how they were changed, when it was made after something real
@@ -8,7 +9,7 @@
 //   pages     the pages of its folder (/cars/look): a thing with that name could not be told from them
 import fs from 'node:fs'; import path from 'node:path';
 const ALL = {
-  car: { folder: 'cars', word: '차', ours: ['dotori', 'dump', 'sedan'], example: 'cars/dotori/about.json', look: ['그릴', '앞등', '뒷등', '범퍼', '휠'], pages: ['index', 'look', 'drive'] },
+  car: { folder: 'cars', makers: true, word: '차', ours: ['dizytal/dotori', 'dizytal/dump', 'old/sedan'], example: 'cars/dizytal/dotori/about.json', look: ['그릴', '앞등', '뒷등', '범퍼', '휠'], pages: ['index', 'look', 'drive'] },
   play: { folder: 'plays', word: '놀이', ours: ['freeze'], example: 'plays/freeze/about.json', licences: ['MIT', 'CC0-1.0'], pages: ['index', 'play', 'trial'] },
   // building (건물) comes here
 };

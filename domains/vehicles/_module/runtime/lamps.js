@@ -53,6 +53,7 @@ export const madeSignals = [
   { role: -9, bit: LAMP.tail, side: 0, zone: ALL, colour: RED, day: .45, night: .55 }, { role: -9, bit: LAMP.brake, side: 0, zone: ALL, colour: RED, day: 3.7, night: 4.2 },
   { role: -10, bit: LAMP.reverse, side: 0, zone: ALL, colour: WHITE, day: 3.5, night: 2.9 }, { role: -2, bit: LAMP.reverse, side: 0, zone: ALL, colour: WHITE, day: 3.5, night: 2.9 }, ...[[LAMP.left, 1], [LAMP.right, -1]].map(([bit, side]) => ({ role: -1, bit, side, zone: ALL, colour: AMBER, day: 3.3, night: 2.5 })), // the last three: of a car that is given to us, with lamps apart
   { role: -11, bit: LAMP.tail, side: 0, zone: ALL, colour: RED, day: .1, night: .1 },
+  signals.find(s => s.role === -3), // a sign on the roof: what a variation wears is drawn with the skin of its car
 ];
 
 const SIDE = { lamp: 'front', tail: 'rear' };

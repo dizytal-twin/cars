@@ -1,0 +1,137 @@
+{
+ "kind": "car",
+ "maker": "옛 차",
+ "name": "세단",
+ "year": null,
+ "tags": ["midsize", "sedan"],
+ "made": {
+  "by": "dizytal-twin",
+  "url": "",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC0-1.0",
+ "source": [
+  {
+   "what": "모양",
+   "from": "중형 세단 한 대를 보고 크게 바꾼 것. 짓는 스크립트는 여기 없다"
+  }
+ ],
+ "changed": [
+  [
+   "그릴",
+   "넓은 그릴을 없앴다. 보닛 아래에 높이 34 mm의 가는 틈 하나, 범퍼에 아래가 넓은 사다리꼴 흡기구 하나. 그 안은 옛 한옥의 세살문처럼 세로 살을 촘촘히 세우고 가로 살 둘을 지르게 했다"
+  ],
+  [
+   "앞등",
+   "주간등의 빛이 등의 윗변을 따라가다 안쪽 끝에서 아래로 꺾인다(ㄱ 모양). 그 아래에 네모난 렌즈 셋. 창틀에서 보닛을 타고 등까지 이어지는 금속 띠는 없다"
+  ],
+  [
+   "뒷등",
+   "양쪽이 따로 떨어진 네모난 등. 가로 막대 셋이 위아래로 놓이고 가운데 막대가 끊겼다(주역의 불 괘). 양쪽을 잇는 빛의 띠와 트렁크 끝의 날개 등은 없다"
+  ],
+  [
+   "범퍼",
+   "앞은 틈과 흡기구를 둘러싼 면이 한 단 들어가 있다. 등 밑을 지나 바퀴로 가는 선이 모서리에서 아래로 꺾여(등의 빛과 같은 ㄱ) 곧게 선 가는 홈의 뒤를 세운다. 맨 아래는 위를 보는 턱으로 나오고 그 밑이 검다. 번호판은 틈과 흡기구 사이. 뒤는 트렁크 밑의 선반이 바퀴까지 이어지고 모서리에서 같은 ㄱ으로 꺾여 사다리꼴 검은 판의 끝에 닿는다. 그 양 끝에 길게 누운 반사기. 배기구 모양은 없다"
+  ],
+  [
+   "휠",
+   "허브에서 조금 기울어 나온 넓은 살 다섯이 림으로 가며 둘로 갈라진다. 앞면은 깎은 금속, 옆면과 모서리는 검은 칠"
+  ],
+  [
+   "그대로 둔 것",
+   "크기와 비율, 지붕의 선, 문과 창이 나뉘는 자리, 보닛과 옆면의 큰 굴곡은 잰 차를 따른다"
+  ]
+ ],
+ "car": {
+  "driving": {
+   "powerKw": 118,
+   "torqueNm": 196,
+   "redline": 6500,
+   "idle": 700,
+   "gears": [
+    4.16,
+    2.58,
+    1.77,
+    1.37,
+    1,
+    0.78
+   ],
+   "reverse": 3.5,
+   "final": 3.4,
+   "drag": 0.27,
+   "frontShare": 0.6,
+   "motor": {
+    "cylinders": 4,
+    "litres": 2,
+    "pipe": 2.1,
+    "tail": 0.9,
+    "intake": 0.45
+   }
+  },
+  "sounds": {
+   "engine-700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2060-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2060-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3570-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3570-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-700.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1190.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2060.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3570.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6180.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
