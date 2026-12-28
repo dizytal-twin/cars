@@ -1,0 +1,158 @@
+{
+ "kind": "car",
+ "maker": "모던",
+ "name": "스타카토",
+ "year": [
+  2007,
+  2017
+ ],
+ "tags": [
+  "people",
+  "van"
+ ],
+ "says": "뒷바퀴로 굴리는 12인승 승합차다. 2.5리터 4기통 디젤 엔진을 얹었고, 양쪽 뒷문은 뒤로 밀어 연다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "현대 그랜드 스타렉스(TQ, 2007)의 제원 목록: 길이 5125, 폭 1920, 높이 1925, 축거 3200, 앞 윤거 1685 mm",
+   "url": "https://auto.ru/catalog/cars/hyundai/grand_starex/specifications/"
+  },
+  {
+   "what": "치수",
+   "from": "국내 2007년식 승합 디젤의 매물 제원: 2497 cc, 174 PS, 41.0 kgf·m, 타이어 215/70 R16, 뒤 윤거 1660 mm",
+   "url": "https://m.bobaedream.co.kr/cyber/cview/475310"
+  },
+  {
+   "what": "치수",
+   "from": "호주판(iMax 2008)의 제원: 길이 5125, 윤거 1685/1660 mm",
+   "url": "https://www.carsales.com.au/research/hyundai/imax/2008/no-badge/"
+  },
+  {
+   "what": "치수",
+   "from": "호주판(iMax 2008 디젤)의 제원: 125 kW, 도는 지름 11.22 m, 빈 차 2249 kg. 이 차의 무게 2200 kg은 여기서 어림했다",
+   "url": "https://www.carexpert.com.au/hyundai/imax/2008/specs"
+  },
+  {
+   "what": "치수",
+   "from": "어림: 기어비와 최종 감속비, 공기저항, 앞뒤 무게의 비, 조향각. 찾지 못했다"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 국내의 부분변경 전 승합, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20100823_hyundai_grand_starex_1.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 3.0): 같은 차, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:20100823_hyundai_grand_starex_2.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 판을 오리고 합치고 옆으로 미는 문을 움직이는 스크립트의 짜임은 cars/science/festa/make(psb0623, CC BY 4.0)에서 가져와 고쳤다. 그 짜임은 cars/bjorn/320과 cars/exodus/x80(YunhoKim21, CC BY 4.0), cars/dizytal/dotori에서 왔다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
+  },
+  {
+   "what": "도구",
+   "from": "엔진 소리는 녹음이 아니라 엔진의 값(driving.motor)에서 npm run engine이 계산한 것. 기통 수와 배기량, 터보, 디젤은 제원이고 관의 길이는 어림이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 128,
+   "torqueNm": 402,
+   "redline": 4500,
+   "idle": 750,
+   "gears": [
+    3.93,
+    2.32,
+    1.4,
+    1,
+    0.76
+   ],
+   "reverse": 3.45,
+   "final": 3.7,
+   "drag": 0.35,
+   "frontShare": 0.54,
+   "motor": {
+    "cylinders": 4,
+    "litres": 2.5,
+    "diesel": true,
+    "turbo": true,
+    "pipe": 3,
+    "tail": 1.5,
+    "intake": 0.75
+   }
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1910-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1910-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2860-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2860-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1910.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2860.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-4280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
