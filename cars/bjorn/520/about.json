@@ -1,0 +1,238 @@
+{
+ "kind": "car",
+ "maker": "비에른",
+ "name": "520",
+ "year": [
+  2017,
+  2020
+ ],
+ "tags": [
+  "large",
+  "sedan"
+ ],
+ "says": "뒷바퀴로 굴리는 준대형 세단이다. 2.0리터 4기통 디젤 터보 엔진을 세로로 얹었다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "Python",
+   "NumPy",
+   "SciPy",
+   "Shapely",
+   "bpy",
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "BMW 520d(G30) 세단. 전장 4936, 전폭 1868, 전고 1479, 축간거리 2975 mm",
+   "url": "https://www.press.bmwgroup.com/greece/article/attachment/T0204167EL/295635"
+  },
+  {
+   "what": "치수",
+   "from": "같은 차의 다른 표. 윤거 1605 / 1630 mm, 190마력, 400 Nm, 공차중량 1615 kg",
+   "url": "https://www.carfolio.com/bmw-520d-498344"
+  },
+  {
+   "what": "치수",
+   "from": "국내판 520d(2017)의 출력 190마력, 토크 40.8 kgf·m",
+   "url": "https://auto.danawa.com/auto/?Work=model&Model=3422&Tab=spec"
+  },
+  {
+   "what": "치수",
+   "from": "국내판 520d M 스포츠의 타이어. 앞 245/45R18, 뒤 275/40R18",
+   "url": "https://www.clien.net/service/board/cm_car/10440113"
+  },
+  {
+   "what": "치수",
+   "from": "8단 자동변속기의 1단, 8단, 후진 변속비와 종감속비 2.929(520d EfficientDynamics)",
+   "url": "https://www.press.bmwgroup.com/slovenia/article/attachment/T0205368SL/297082"
+  },
+  {
+   "what": "치수",
+   "from": "공기저항 0.24, 회전 지름 12.05 m",
+   "url": "https://www.auto-data.net/en/bmw-5-series-sedan-g30-520d-190hp-steptronic-26326"
+  },
+  {
+   "what": "치수",
+   "from": "어림: 무게 1700 kg(1615 kg에 국내 사양의 장비를 더한 것), 2~7단 변속비(같은 변속기를 쓰는 다른 차의 값), 국내판의 종감속비가 위의 표와 같다고 본 것, 앞 무게 배분 0.51, 엔진이 가장 빨리 도는 수와 아이들, 앞바퀴가 꺾이는 각(회전 지름에서 셈)"
+  },
+  {
+   "what": "모양",
+   "from": "국내에서 찍은 520d M 스포츠의 앞 왼쪽. 자리와 휠의 본. 앞등만 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_520d_M_Sport_Alpine_White_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 뒤 왼쪽. 자리와 휠의 본. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_520d_M_Sport_Alpine_White_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "국내에서 찍은 520d M 스포츠의 앞 오른쪽. 자리와 휠의 본. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_520d_M_Sport_Black_Sapphire_Metallic_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 뒤 오른쪽. 연료 뚜껑의 자리. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_520d_M_Sport_Black_Sapphire_Metallic_(2).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "국내에서 찍은 530i M 스포츠의 앞. 얼굴의 자리와 앞등. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_530i_xDrive_M_Sport_Carbon_Black_(21).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 앞 왼쪽. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_530i_xDrive_M_Sport_Carbon_Black_(8).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 뒤 왼쪽. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_530i_xDrive_M_Sport_Carbon_Black_(12).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 옆. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_G30_530i_xDrive_M_Sport_Carbon_Black_(13).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "530i M 스포츠의 앞, 등을 켠 것. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_530i_M_Sport_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 옆. 문과 창의 자리. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_530i_M_Sport_(17).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 뒤, 등을 켠 것. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_530i_M_Sport_(45).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "520d xDrive M 스포츠의 앞 왼쪽. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2018_BMW_520d_xDrive_M_Sport_Automatic_2.0_Front.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "같은 차의 뒤 왼쪽. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2018_BMW_520d_xDrive_M_Sport_Automatic_2.0_Rear.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "520d M 스포츠의 앞 오른쪽. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:BMW_520d_G30_M_Sport_Package_Bluestone_Metallic_01.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "530i M 스포츠의 실내. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_530i_M_Sport_(26).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/stern/e/make에서 가져왔고(psb0623, CC BY 4.0), 그것은 cars/modern/cantata/make(psb0623, CC BY 4.0)와 cars/bjorn/320/make(YunhoKim21, CC BY 4.0)를 본떴다. 표 자리의 원판을 그리는 함수는 cars/bjorn/320/make/parts.py의 것이다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 140,
+   "torqueNm": 400,
+   "redline": 5200,
+   "idle": 750,
+   "gears": [
+    5,
+    3.2,
+    2.143,
+    1.72,
+    1.314,
+    1,
+    0.822,
+    0.64
+   ],
+   "reverse": 3.456,
+   "final": 2.929,
+   "drag": 0.24,
+   "frontShare": 0.51,
+   "motor": {
+    "cylinders": 4,
+    "bank": 0,
+    "litres": 2,
+    "diesel": true,
+    "turbo": true,
+    "pipe": 3.6,
+    "tail": 0.95,
+    "intake": 0.7
+   }
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2000-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2000-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3150-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3150-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4940-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4940-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2000.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3150.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-4940.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
