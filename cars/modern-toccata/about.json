@@ -1,0 +1,165 @@
+{
+ "kind": "car",
+ "name": "모던 토카타",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "현대 투싼 4세대(NX4, 부분변경 전, 국내판) 1.6 가솔린 터보: 길이 4630, 폭 1865, 높이 1665(루프랙), 축거 2755 mm, 180마력, 27.0 kgf·m, 7단 DCT",
+   "url": "https://www.autoview.co.kr/ko-kr/articles/71631"
+  },
+  {
+   "what": "치수",
+   "from": "어림한 값: 무게 1540 kg, 3단부터의 기어비, 종감속비와 후진, 공기저항 .33, 앞바퀴의 몫 .60, 최대 회전 6500, 공회전 750, 바퀴가 꺾이는 각 37도, 배기 관의 길이. 윤거 앞 1615 뒤 1622 mm는 같은 차체의 해외판 값이다"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(국내 전시차 1.6T 인스퍼레이션, 19인치). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_Inspiration_1.6T_NX4_Amazon_Gray_Metallic_(3).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히(같은 차). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_Inspiration_1.6T_NX4_Amazon_Gray_Metallic_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(거리). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_NX4_Phantom_Black_Pearl_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히(가까이). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_NX4_grey_4.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히(하이브리드. 겉면만 견주었고 휠과 아래 범퍼는 따르지 않았다). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_Hybrid_Adventure_NX4_HEV_Creamy_White_Pearl_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 4.0): 앞 비스듬히(멀리서). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4)_Washington_DC_Metro_Area,_USA.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 4.0): 위에서 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4)_Washington_DC_Metro_Area,_USA_(12).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Tucson_Preferred,_Rear_Left,_05-24-2021.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 옆(가까이. 휠은 따르지 않았다). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_4x2_GLS_Diesel_2022.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 겉면을 푸는 차례, 판을 오리는 차례, 문 안과 실내의 틀, 합치는 차례는 cars/science-evening/make/에서, 접힌 면을 더하는 법은 cars/modern-andante/make/panels.py에서 베껴 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이며, 그 바탕의 일부는 YunhoKim21의 cars/yeoul과 cars/daon(CC BY 4.0)에서 왔다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 132.4,
+   "torqueNm": 265,
+   "redline": 6500,
+   "idle": 750,
+   "gears": [
+    3.929,
+    2.318,
+    1.505,
+    1.08,
+    0.851,
+    0.68,
+    0.578
+   ],
+   "reverse": 4.5,
+   "final": 4.07,
+   "drag": 0.33,
+   "frontShare": 0.6,
+   "motor": {
+    "cylinders": 4,
+    "litres": 1.6,
+    "turbo": true,
+    "pipe": 2.9,
+    "tail": 0.62,
+    "intake": 0.38
+   }
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2160-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2160-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3650-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3650-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2160.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3650.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6180.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
