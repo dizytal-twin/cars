@@ -1,0 +1,142 @@
+{
+ "kind": "car",
+ "maker": "람브루스코",
+ "name": "템페스타",
+ "year": [
+  2014,
+  2019
+ ],
+ "tags": [
+  "coupe"
+ ],
+ "says": "엔진을 좌석 뒤에 얹고 네 바퀴를 굴리는 2인승 쿠페다. 5.2리터 자연흡기 V10 엔진이 뒤 덮개 밑에 있고, 앞 덮개 밑은 짐칸이다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "람보르기니 우라칸 LP 610-4(2014)의 제조사 보도 자료 전문: 길이 4459, 폭 1924(거울까지 2236), 높이 1165, 축거 2620, 윤거 1668/1620 mm, 마른 무게 1422 kg, 앞뒤 무게 42:58, 타이어 245/30 R20과 305/30 R20, 힘(8250 rpm에서 449 kW, 6500 rpm에서 560 Nm), 90도 V10 5204 cc",
+   "url": "https://www.pistonheads.com/news/general-pistonheads/lamborghini-huracan--full-press-pack/29540"
+  },
+  {
+   "what": "치수",
+   "from": "달릴 때의 무게 1553 kg: 검색 결과에 나온 제원에서. 무게중심의 높이, 기어비, 종감속비, 공기저항, 회전 한계 8500, 토크 곡선의 중간은 찾지 못해 어림이다",
+   "url": "https://wikipedia.com/wiki/Lamborghini_Huracan"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_ABA-ZFCSJ_Hurac%C3%A1n_LP_610-4_(No.45)_(22052910170).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_ABA-ZFCSJ_Hurac%C3%A1n_LP_610-4_(No.45)_(22052910173).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 4.0): 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_Lamborghini_Huracan.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 4.0): 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_Lamborghini_Huracan_1.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC0): 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_ABA-ZFCSJ_Hurac%C3%A1n_LP_610-4_(No.40)_(24052609352).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 3.0): 앞 비스듬히(전시장). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2014-03-04_Geneva_Motor_Show_1375_(cropped).JPG"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY 3.0): 정면 가까이(전시장). 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2014-03-04_Geneva_Motor_Show_1376.JPG"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임과 도우미 함수(panels.py, parts.py, make.py의 일부)는 cars/gauss/y/make에서 베껴 고쳤고, 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다. cars/gauss/y는 psb0623이 만들었고 CC BY 4.0이다"
+  },
+  {
+   "what": "도구",
+   "from": "엔진 소리는 녹음이 아니라 엔진의 값(driving.motor)에서 npm run engine이 계산한 것. 기통 수, 뱅크 각, 배기량은 제원이고 관의 길이는 어림이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "sounds": {
+   "engine-900-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-900-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1530-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1530-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2660-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2660-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4640-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4640-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-8080-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-8080-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-900.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1530.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2660.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-4640.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-8080.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
