@@ -1,0 +1,35 @@
+{
+ "kind": "car",
+ "maker": "디지털",
+ "name": "도토리",
+ "year": 2026,
+ "made": { "by": "dizytal-twin", "url": "", "with": ["domains/vehicles/_module/pipeline/made", "Claude Code"] },
+ "licence": "CC0-1.0",
+ "source": [
+  { "what": "상상", "from": "본뜬 차가 없음. 크기와 무게, 모터의 힘은 길이 3.6 m쯤인 도심용 전기차라면 이쯤이리라고 어림한 값" },
+  { "what": "도구", "from": "이 저장소의 made/ 도구(그물, 겉면, 오리기, 거울, 손잡이, 와이퍼, 번호판, 실내). 그물의 점과 판의 윤곽, 등, 휠은 새로 썼다" }
+ ],
+ "changed": [
+  ["그릴", "없음. 전기차라 막힌 얼굴이고 범퍼 아래에 끝이 둥근 가로 입 하나와 검은 살"],
+  ["앞등", "도토리 모양. 깍정이의 가장자리를 따라 난 가는 활이 주간등이고 열매 속에 은색 테를 두른 둥근 하향등, 아래 끝에 작은 상향등"],
+  ["뒷등", "같은 도토리 모양. 깍정이와 열매의 테두리가 미등과 제동등, 가운데가 방향지시등과 후진등. 지붕 끝 날개의 뒷모서리에 가운데에서 밖으로 흐르는 가는 지시등"],
+  ["범퍼", "앞은 코 전체가 한 판이고 밑에 검은 턱, 뒤는 해치 아래의 낮은 판과 검은 밑단, 가로로 긴 반사기"],
+  ["휠", "밝은 회색 판에 꽃잎 모양 구멍 다섯이 난 막힌 휠"]
+ ],
+ "car": {
+  "driving": { "electric": true, "powerKw": 70, "torqueNm": 200, "redline": 11000, "idle": 1, "gears": [1], "reverse": 1, "final": 9.3, "drag": 0.31, "frontShare": 0.55,
+   "motor": { "poles": 6, "teeth": 31, "hum": [262, 330, 523] } },
+  "sounds": {
+   "motor-700-off.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-700-on.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-2000-off.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-2000-on.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-3300-off.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-3300-on.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-6270-off.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-6270-on.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-9900-off.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" },
+   "motor-9900-on.ogg": { "from": "직접", "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다" }
+  }
+ }
+}

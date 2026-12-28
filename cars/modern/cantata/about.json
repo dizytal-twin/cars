@@ -1,0 +1,196 @@
+{
+ "kind": "car",
+ "maker": "모던",
+ "name": "칸타타",
+ "year": 2019,
+ "tags": ["midsize", "sedan"],
+ "says": "앞바퀴로 굴리는 중형 세단이다. 2리터 4기통 엔진을 얹었다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "Python",
+   "NumPy",
+   "SciPy",
+   "Shapely",
+   "bpy",
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "쏘나타(DN8) 2.0 가솔린, 2019년 국내판. 전장 4900, 전폭 1860, 전고 1445, 축간거리 2840 mm, 배기량, 최고 출력 160 PS/6500 rpm, 최대 토크 20.0 kgf·m/4800 rpm",
+   "url": "https://www.hyundai.com/kr/ko/brand/brandstory/model/sonata-history/2019-sonata"
+  },
+  {
+   "what": "치수",
+   "from": "17인치 차의 공차중량 1,420 kg",
+   "url": "https://ino1.com/car/sonata-dn8/"
+  },
+  {
+   "what": "치수",
+   "from": "공기저항 0.27, 회전 지름 10.9 m. 겉이 같은 2.5 가솔린의 표에서 가져왔다. 앞바퀴의 가장 큰 꺾임은 여기서 셈했다",
+   "url": "https://www.auto-data.net/en/hyundai-sonata-viii-dn8-2.5-gdi-191hp-automatic-36843"
+  },
+  {
+   "what": "치수",
+   "from": "앞뒤 오버행 37.2 / 43.9 in(약 945 / 1115 mm)",
+   "url": "https://gardnerweb.com/articles/2020-hyundai-sonata-the-style-returns"
+  },
+  {
+   "what": "치수",
+   "from": "윤거 1623 / 1630 mm(17인치). 나무위키의 쏘나타 8세대 문서. 다른 표에는 1633 / 1640으로 적힌 것도 있어 확정하지 못했다"
+  },
+  {
+   "what": "치수",
+   "from": "변속비와 앞뒤 무게 배분은 어림이다. 제원표에서 찾지 못해 현대의 가로 놓인 6단 자동(A6MF 계열)에 흔한 값을 적었다"
+  },
+  {
+   "what": "모양",
+   "from": "앞 왼쪽 비스듬히. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:0_Hyundai_Sonata_(DN8)_3.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞 오른쪽 비스듬히. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:0_Hyundai_Sonata_(DN8)_7.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 왼쪽 비스듬히. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:0_Hyundai_Sonata_(DN8)_4.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 왼쪽. 자리를 재는 데 썼다. 배기구가 보이지 않는 뒷범퍼는 이 차를 따랐다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_DN8_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 왼쪽. 17인치 휠의 짜임을 쟀다. 이 차에 덧댄 배기구 장식은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_DN8_Nocturne_Gray_Metallic_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 오른쪽. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_2.0_CVVL_DN8_Creamy_White_Pearl_(5).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞등의 가까운 사진. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_DN8_black_(4).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "밤에 켠 앞등과 지시등의 자리. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_DN8_Police_(30).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞 왼쪽 비스듬히, 미국판 SE. 면과 옆모습만 쟀다. 앞 옆면의 주황 표지등과 16인치 휠은 국내판에 없어 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Sonata_SE,_front_left,_12-08-2022.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/bjorn/320/make를 본떴다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다. cars/yeoul과 cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다"
+  },
+  {
+   "what": "도구",
+   "from": "엔진 소리는 녹음이 아니라 엔진의 값(driving.motor)에서 npm run engine이 계산한 것. 기통 수와 배기량, 터보, 디젤은 제원이고 관의 길이는 어림이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 118,
+   "torqueNm": 196,
+   "redline": 6500,
+   "idle": 700,
+   "gears": [
+    4.4,
+    2.726,
+    1.834,
+    1.392,
+    1,
+    0.774
+   ],
+   "reverse": 3.44,
+   "final": 3.383,
+   "drag": 0.27,
+   "frontShare": 0.6,
+   "motor": {
+    "cylinders": 4,
+    "litres": 2,
+    "pipe": 2.8,
+    "open": 0.1,
+    "tail": 1.15,
+    "intake": 0.34
+   }
+  },
+  "sounds": {
+   "engine-700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1190-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2060-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2060-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3570-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3570-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-700.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1190.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2060.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3570.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6180.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
