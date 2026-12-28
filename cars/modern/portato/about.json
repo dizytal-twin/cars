@@ -1,6 +1,13 @@
 {
  "kind": "car",
- "name": "모던 포르타토",
+ "maker": "모던",
+ "name": "포르타토",
+ "year": 2012,
+ "tags": [
+  "goods",
+  "truck"
+ ],
+ "says": "뒷바퀴로 굴리는 1톤 트럭이다. 2.5리터 4기통 디젤 엔진을 얹었다. 짐칸의 문짝 셋이 열린다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -78,7 +85,7 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 움직이는 짐칸을 적는 법은 cars/dump를, 겉면과 판을 나누는 짜임은 cars/daon을 보고 배웠고 줄을 베끼지는 않았다. cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다"
+   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 움직이는 짐칸을 적는 법은 cars/dizytal/dump를, 겉면과 판을 나누는 짜임은 cars/exodus/x80을 보고 배웠고 줄을 베끼지는 않았다. cars/exodus/x80은 YunhoKim21이 만들었고 CC BY 4.0이다"
   },
   {
    "what": "상상",

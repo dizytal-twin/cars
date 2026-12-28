@@ -1,9 +1,9 @@
-"""Makes the truck:   uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern-portato/make/make.py [folder]
-Writes modern-portato.glb and modern-portato.json (into cars/modern-portato when no folder is given). skin.py: how a sheet is laid on a surface; cab.py: the cab; fit.py: what is set into it; bed.py: frame, bed, wheels. Then: shade.mjs, npm run engine, npm run check."""
+"""Makes the truck:   uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern/portato/make/make.py [folder]
+Writes portato.glb and portato.json (into cars/modern/portato when no folder is given). skin.py: how a sheet is laid on a surface; cab.py: the cab; fit.py: what is set into it; bed.py: frame, bed, wheels. Then: shade.mjs, npm run engine, npm run check."""
 import sys
 import time
 from pathlib import Path
-HERE = Path(__file__).resolve().parent; sys.path[:0] = [str(HERE), str(HERE.parents[2] / 'domains/vehicles/_module/pipeline/made')]
+HERE = Path(__file__).resolve().parent; sys.path[:0] = [str(HERE), str(HERE.parents[3] / 'domains/vehicles/_module/pipeline/made')]
 import numpy as np
 import skin  # noqa: F401  first: it brings bpy
 import blocks
@@ -66,4 +66,4 @@ def info():
 if __name__ == '__main__':
     blocks.hull.hull = last.last                         # a last level of its own
     I = info(); moving = [dict(name='cabin', at=[0, 0, 0], of=['cabin']), dict(I['steering'], name='steering', of=['steering']), *[dict(d, of=[d['name']]) for d in I['doors']]]
-    print(blocks.save(sys.argv[1] if len(sys.argv) > 1 else HERE.parent, 'modern-portato', I, body, {'wheel_FL': lambda k: bed.wheel(k, .327, .195, .1935), 'wheel_RL': lambda k: bed.wheel(k, .302, .344, .1680, True)}, moving, PIECES, by='psb0623', licence='CC-BY-4.0'))
+    print(blocks.save(sys.argv[1] if len(sys.argv) > 1 else HERE.parent, 'portato', I, body, {'wheel_FL': lambda k: bed.wheel(k, .327, .195, .1935), 'wheel_RL': lambda k: bed.wheel(k, .302, .344, .1680, True)}, moving, PIECES, by='psb0623', licence='CC-BY-4.0'))
