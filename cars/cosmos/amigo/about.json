@@ -1,0 +1,162 @@
+{
+ "kind": "car",
+ "maker": "코스모스",
+ "name": "아미고",
+ "year": [
+  2003,
+  2021
+ ],
+ "tags": [
+  "city",
+  "van"
+ ],
+ "says": "앞자리 밑에 엔진을 둔 5인승 경승합차다. 0.8리터 3기통 LPG 엔진으로 뒷바퀴를 굴린다. 옆의 뒷문 둘은 밀어서 열고 뒷문은 위로 연다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "GM대우 뉴 다마스 코치 5인승의 제원: 길이 3485, 폭 1400, 높이 1920, 축거 1840 mm, 공차중량 905 kg, LPG",
+   "url": "https://auto.danawa.com/auto/spec?Lineup=42651&Model=2049"
+  },
+  {
+   "what": "치수",
+   "from": "윤거 앞 1220, 뒤 1210 mm, 타이어 155/80 R12(한 곳에서만 보았다)",
+   "url": "https://namu.wiki/w/한국GM%20다마스"
+  },
+  {
+   "what": "치수",
+   "from": "796 cc 직렬 3기통 LPG, 코치 41마력(한 곳에서만 보았다). 토크와 기어비는 찾지 못해 어림이다(make/notes.md)",
+   "url": "https://kimcarblog.com/한국gm-다마스-제원-및-가격-알아보기/"
+  },
+  {
+   "what": "모양",
+   "from": "사진: 한국 번호판의 다마스 II, 앞 비스듬히와 뒤 비스듬히(같은 차). 보기만 했고 넣지 않았다",
+   "url": "https://www.auto-data.net/en/daewoo-damas-ii-0.8-38hp-16308"
+  },
+  {
+   "what": "모양",
+   "from": "사진: 한국의 뒤 연식, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://kimcarblog.com/한국gm-다마스-제원-및-가격-알아보기/"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 바로 옆. 우즈베키스탄에서 만든 같은 차체. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Damas._Islom_sivilizatsiyasi_markazi.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 앞 비스듬히. 우즈베키스탄에서 만든 같은 차체. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Damas_vans_in_Bukhara.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 뒤 비스듬히. 우즈베키스탄에서 만든 같은 차체. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Damas_in_the_ambulance_service._Bukhara,_Uzbekistan.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 면 위에 판을 까는 skin.py와 판과 부품을 나누는 짜임은 cars/modern/portato/make에서, 미는 문의 관절을 적는 법은 cars/science/festa/make에서 가져와 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이다"
+  },
+  {
+   "what": "상상",
+   "from": "사진에 나오지 않는 것: 실내, 바닥 밑, 문이 밀려 나가는 거리. 어림이다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 30,
+   "torqueNm": 59,
+   "idle": 900,
+   "redline": 6000,
+   "gears": [
+    3.43,
+    2.11,
+    1.38,
+    1,
+    0.82
+   ],
+   "reverse": 3.6,
+   "final": 5.13,
+   "drag": 0.45,
+   "frontShare": 0.53,
+   "motor": {
+    "cylinders": 3,
+    "litres": 0.796,
+    "pipe": 2.1,
+    "tail": 0.75,
+    "intake": 0.35
+   }
+  },
+  "sounds": {
+   "engine-900-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-900-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1530-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1530-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2370-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2370-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3680-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3680-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-5700-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-5700-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-900.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1530.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2370.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3680.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-5700.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
