@@ -1,6 +1,16 @@
 {
  "kind": "car",
- "name": "모던 안단테 2010",
+ "maker": "모던",
+ "name": "안단테",
+ "year": [
+  2010,
+  2013
+ ],
+ "tags": [
+  "compact",
+  "sedan"
+ ],
+ "says": "앞바퀴로 굴리는 준중형 세단이다. 1.6리터 4기통 엔진을 얹었다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -103,7 +113,7 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임은 cars/modern-andante/make(psb0623, CC BY 4.0)에서 베껴 고쳤고, 그것은 cars/yeoul/make와 cars/daon/make(YunhoKim21, CC BY 4.0)를 본떴다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임은 cars/modern/andante/make(psb0623, CC BY 4.0)에서 베껴 고쳤고, 그것은 cars/bjorn/320/make와 cars/exodus/x80/make(YunhoKim21, CC BY 4.0)를 본떴다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
   }
  ],
  "changed": [],

@@ -161,7 +161,7 @@ def main(folder, fresh=False, own=None, shade=True):
     rolled = {f'wheel_{h}L': [[dict(p, pieces=None) for p in car.joined(rims[h][k])] for k in (0, 1)] for h in 'FR'}; (a0, b0), (a1, b1) = parted(L[0]), parted(L[1]); a2 = L[2] + [p for w in W for p in car.placed([w], rims[w['look'][6]][2])]
     far = hull.hull(points, a2, W, glb.ROLE); told = glb.save(str(Path(folder) / (NAME + '.glb')), 'made-' + NAME, [a0, a1, car.joined(a2), car.joined(far)], info, rolled, [dict(j, levels=[p, q]) for j, p, q in zip(hinged, b0, b1)], BY, LICENCE)
     print(told, size, round(time.time() - t, 1), 's')
-    if shade: subprocess.run(['node', 'domains/vehicles/_module/pipeline/shade.mjs', str((Path(folder) / (NAME + '.glb')).resolve())], check=True, cwd=here.parents[2]); print('shaded', round(time.time() - t, 1), 's')  # how much light gets into the cabin, the wheel wells and the gaps: without it the glass looks misty and has holes where one sees through both panes
+    if shade: subprocess.run(['node', 'domains/vehicles/_module/pipeline/shade.mjs', str((Path(folder) / (NAME + '.glb')).resolve())], check=True, cwd=here.parents[3]); print('shaded', round(time.time() - t, 1), 's')  # how much light gets into the cabin, the wheel wells and the gaps: without it the glass looks misty and has holes where one sees through both panes
     for k, A in enumerate((L[0], L[1], a2)): count = {}; [count.__setitem__((p.get('name', ''), p['role']), count.get((p.get('name', ''), p['role']), 0) + len(p['F'])) for p in A]; print('LOD', k, sum(count.values()), sorted(((v, *n) for n, v in count.items()), reverse=True)[:40])
 
 
