@@ -1,4 +1,4 @@
-"""What is not cut from the skin: mirrors, wipers, plates, wheels, the wheel houses and the pan, what an open door or hatch shows, and what is seen through the windows. How it is put together follows cars/science-evening/make/parts.py.
+"""What is not cut from the skin: mirrors, wipers, plates, wheels, the wheel houses and the pan, what an open door or hatch shows, and what is seen through the windows. How it is put together follows cars/science/evening/make/parts.py.
 Parts are [{ role, P, N, F, name }] in the measuring frame (x back from the front axle, y up, z left); `name` says what a part belongs to (made/car.py piece). Places are metres of the real car."""
 import numpy as np
 from shape import HUB, RADIUS, ROUND, TYRE
@@ -136,7 +136,7 @@ def lining(K, chart, g, rest, top, floor):
 
 
 def beneath(S, by=.008):
-    """keeps what lies behind the lip of the hatch inside the car. The lip is a sharp edge: a sheet laid square behind the face under it comes out through the top, one laid below the top comes out through that face (cars/modern-andante/make/parts.py)"""
+    """keeps what lies behind the lip of the hatch inside the car. The lip is a sharp edge: a sheet laid square behind the face under it comes out through the top, one laid below the top comes out through that face (cars/modern/andante/make/parts.py)"""
     b, r = S.body.P.reshape(-1, 3), S.ring.P.reshape(-1, 3); b, r = b[(b[:, 0] > 3.30) & (b[:, 1] > .98)], r[(r[:, 0] > 3.45) & (r[:, 1] > .84)]; top, back = LinearNDInterpolator(b[:, [0, 2]], b[:, 1]), LinearNDInterpolator(r[:, [2, 1]], r[:, 0])
     def within(P):
         P = P.copy(); k = np.nonzero((P[:, 0] > 3.40) & (P[:, 1] > .85) & (P[:, 2] < .72))[0]

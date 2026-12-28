@@ -1,4 +1,4 @@
-"""Which line on the skin bounds which panel, and the sheets cut along them for each level (made/cut.py, made/sheet.py). How the regions are tiled, agreed and cut follows cars/science-evening/make/panels.py; the lines are this car's.
+"""Which line on the skin bounds which panel, and the sheets cut along them for each level (made/cut.py, made/sheet.py). How the regions are tiled, agreed and cut follows cars/science/evening/make/panels.py; the lines are this car's.
 
 Every outline is drawn once and laid on the two charts of the skin. All levels are cut along these same outlines; a coarser one only takes fewer points on them.
 The places were read from photographs: a line of a photograph is laid on the skin through the camera that took it, and what came out is drawn here with straight sides and arcs only, as the car is."""

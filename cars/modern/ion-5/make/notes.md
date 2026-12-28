@@ -26,10 +26,10 @@
 ## 숫자의 근거
 - 160 kW, 350 Nm: 처음 나올 때의 롱레인지 2WD. 나중 해에는 168 kW이고, 제조사의 역사 글에는 125 kW로 적혀 있다(스탠다드의 값으로 보인다).
 - 공기저항 0.288, 무게 1,920 kg. 감속비 10.65, 최고 회전수 15,000, 앞 무게 비율 0.49, 조향 38도는 **어림**.
-- 모터 소리의 극 쌍과 이의 수, 울림(`motor`)은 모두 **어림**이다. `cars/ev`와 다르게 골랐다. 녹음이 아니라 셈한 소리다.
+- 모터 소리의 극 쌍과 이의 수, 울림(`motor`)은 모두 **어림**이다. `cars/old/ev`와 다르게 골랐다. 녹음이 아니라 셈한 소리다.
 
 ## 다시 짓기
-`uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern-ion-5/make/make.py fresh`, 이어서 `npm run engine -- cars/modern-ion-5`. `fresh`를 빼면 `make/parts.glb`에 있는 부품(손으로 고친 것)을 쓰므로 스크립트를 고친 것이 0단계에 나타나지 않는다.
+`uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern/ion-5/make/make.py fresh`, 이어서 `npm run engine -- cars/modern/ion-5`. `fresh`를 빼면 `make/parts.glb`에 있는 부품(손으로 고친 것)을 쓰므로 스크립트를 고친 것이 0단계에 나타나지 않는다.
 
 ## 끝난 때의 숫자
 | | 지은 것 | 제원 |

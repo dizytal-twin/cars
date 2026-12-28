@@ -1,6 +1,13 @@
 {
  "kind": "car",
- "name": "모던 이온 5",
+ "maker": "모던",
+ "name": "이온 5",
+ "year": 2021,
+ "tags": [
+  "compact-suv",
+  "suv"
+ ],
+ "says": "뒷바퀴로 굴리는 준중형 SUV다. 전기 모터로 달린다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -68,11 +75,11 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임(부품, 휠, 실내, 합치기)은 cars/science-evening/make, 안쪽 판을 겉면 아래로 누르는 법(beneath)은 cars/modern-andante/make에서 가져와 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이다"
+   "from": "이 저장소의 made/ 도구로 새로 지었다(make/). 만드는 스크립트의 짜임(부품, 휠, 실내, 합치기)은 cars/science/evening/make, 안쪽 판을 겉면 아래로 누르는 법(beneath)은 cars/modern/andante/make에서 가져와 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이다"
   },
   {
    "what": "도구",
-   "from": "겉면을 조절점이 적은 곡선으로 맞추는 짜임은 cars/daon/make와 cars/yeoul/make에서 본떴다. YunhoKim21이 만들었고 CC BY 4.0이다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
+   "from": "겉면을 조절점이 적은 곡선으로 맞추는 짜임은 cars/exodus/x80/make와 cars/bjorn/320/make에서 본떴다. YunhoKim21이 만들었고 CC BY 4.0이다. 겉면의 점과 윤곽은 모두 이 차의 사진에서 새로 읽었다"
   }
  ],
  "changed": [],
