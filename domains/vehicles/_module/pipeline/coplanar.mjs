@@ -23,6 +23,6 @@ if (process.argv[1]?.endsWith('coplanar.mjs')) for (const f of files) { const g 
   for (const name of ['body', 'body.LOD1', 'body.LOD2']) { const F = fights(triangles(g, name), gap), at = {}; for (const p of F.pairs) { const k = `${[p.role, p.on.role].sort().join(' + ')} (${[p.c.x, p.c.y, p.c.z].map(v => (Math.round(v * 5) / 5).toFixed(1)).join(', ')})`; at[k] = (at[k] ?? 0) + p.area; }
     console.log(`${name.replace('body.', '').replace('body', 'LOD0')} ${(F.total * 1e4).toFixed(0)} cm2`); for (const [k, v] of Object.entries(at).sort((x, y) => y[1] - x[1]).slice(0, 8)) console.log(`  ${(v * 1e4).toFixed(0).padStart(5)} cm2  ${k}`); } }
 if (process.argv[1]?.endsWith('coplanar.mjs') && !files.length) { const {list:V,file} = fleet(selected());
-  for (const [id, k] of Object.entries(V.kinds)) { if (!k.model || k.class === 'board' || only.length && !only.includes(id)) continue; const g = readGlb(file(k.model)), rows = [];
+  for (const [id, k] of Object.entries(V.kinds)) { if (!k.model || k.of || k.class === 'board' || only.length && !only.includes(id)) continue; const g = readGlb(file(k.model)), rows = [];
     for (const name of ['body', 'body.LOD1', 'body.LOD2', 'body.LOD3']) { const T = triangles(g, name), f = fights(T, gap); rows.push(`${name.replace('body', 'LOD0').replace('LOD0.', '')} ${(f.total * 1e4).toFixed(0)} cm2 (${Object.entries(f.by).sort((x, y) => y[1] - x[1]).slice(0, 4).map(([r, v]) => `${r} ${(v * 1e4).toFixed(0)}`).join(', ')})`); }
     console.log(id.padEnd(10), `틈 ${gap * 1000} mm 안에 겹친 면:`, rows.join(' | ')); } }
