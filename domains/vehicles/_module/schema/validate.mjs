@@ -11,6 +11,7 @@ export const roles = Object.values(wheelRoles), roleOf = name => wheelRoles[name
 export const doorRoles = {door_FL:'frontLeftDoor',door_FR:'frontRightDoor',door_RL:'rearLeftDoor',door_RR:'rearRightDoor',hood:'hood',trunk:'trunk'};
 const driving = validator(new URL('./vehicle.schema.json', import.meta.url));
 export function validate(a, dir, required = []) {
+  if (a.kind === 'variation') return variation(a, dir);
   if (a.kind !== 'vehicle' || !a.files.model) throw Error('missing vehicle model ' + a.id);
   if (!/^(CC0-1\.0|CC-BY-[34]\.0)$/.test(a.source.license) || !a.source.licenseUrl)
     throw Error('unsupported vehicle license ' + a.id);
@@ -82,4 +83,12 @@ function doors(a, measured, baked, nodes) {
     if (!names.has('door_' + s.door)) throw Error('seat without its door ' + s.name);
     if (Math.abs(s.hip[0]) > half || (s.hip[0] > 0) !== (s.side === 'left') || !(s.hip[1] > s.floor && s.hip[1] < measured.size.height - .6)) throw Error('invalid seat ' + s.name);
   }
+}
+
+// What a variation wears over its car (docs/variations.md): a body in four levels, of which any may be empty, and parts on the doors of that car.
+function variation(a, dir) {
+  if (!/^(CC0-1\.0|CC-BY-[34]\.0)$/.test(a.source.license) || !a.source.licenseUrl) throw Error('unsupported vehicle license ' + a.id);
+  const {json} = readGlb(path.join(dir, a.files.model.path)), top = json.nodes[json.scenes[json.scene ?? 0].nodes[0]], body = json.nodes.find(n => n.name === 'body'), {of, name, class: use} = a.data.config ?? {};
+  if (!json.asset.copyright || !top.extras?.variation?.shape || !of || !name || !use) throw Error('invalid variation ' + a.id);
+  if (body?.extensions?.MSFT_lod?.ids?.length !== 3 || top.children.some(i => json.nodes[i] !== body && !Object.hasOwn(doorRoles, json.nodes[i].name))) throw Error('invalid variation parts ' + a.id);
 }
