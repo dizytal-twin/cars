@@ -1,0 +1,122 @@
+{
+ "kind": "car",
+ "maker": "옛 차",
+ "name": "준중형 SUV",
+ "year": 2015,
+ "tags": ["compact-suv", "suv"],
+ "made": {
+  "by": "dizytal-twin",
+  "url": "",
+  "with": [
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "모델",
+   "from": "공개된 모델을 옮긴 것",
+   "title": "2015 Hyundai Tucson",
+   "author": "razor24",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/2015-hyundai-tucson-7674a3bd168a451daf73fc0a33d39589"
+  },
+  {
+   "what": "도구",
+   "from": "바꾼 것: 엠블럼과 차 이름 글자를 뺌, 고르게 줄여 실제 차의 길이·높이에 맞춤, 바퀴를 넷으로 나눔, 단계별로 줄인 모양(LOD0~3)을 만듦, 재질을 역할별로 바꿈, 한국 번호판을 붙임"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 137,
+   "torqueNm": 400,
+   "redline": 4500,
+   "idle": 750,
+   "gears": [
+    4.65,
+    2.83,
+    1.84,
+    1.39,
+    1,
+    0.77
+   ],
+   "reverse": 3.4,
+   "final": 3.2,
+   "drag": 0.33,
+   "frontShare": 0.59,
+   "motor": {
+    "cylinders": 4,
+    "litres": 2,
+    "diesel": true,
+    "turbo": true,
+    "pipe": 1.8,
+    "open": 0.2,
+    "tail": 0.62,
+    "intake": 0.42
+   }
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1910-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1910-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2860-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2860-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-4280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1910.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2860.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-4280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}

@@ -68,11 +68,17 @@ export async function importFleet(dir, domains, revision = '1') {
   return refs;
 }
 
-/** the cars of all regions: what a region does not name itself comes from here (core/site/everywhere.mjs), so that the same cars stand and drive wherever a page began */ const EVERYWHERE = path.resolve(import.meta.dirname,'../everywhere.json');
-/** a new revision counts for all regions at once. A kind that is new comes with the share its site gives it; the share of one that is there is not touched */
+/** the cars of all regions: what a region does not name itself comes from here (core/site/everywhere.mjs), so that the same cars stand and drive wherever a page began */ export const EVERYWHERE = path.resolve(import.meta.dirname,'../everywhere.json');
+/** a new revision counts for all regions at once. A kind that is new comes with the share its site gives it; the share of one that is there is not touched. of: a variation, the kind it is made of (variations.mjs) */
 export function everywhere(file,kinds) {
-  const list = read(file); for (const [id,{asset,share}] of Object.entries(kinds)) list.kinds[id] = {...list.kinds[id],asset,share:list.kinds[id]?.share ?? share};
+  const list = read(file); for (const [id,{of,asset,share}] of Object.entries(kinds)) list.kinds[id] = {...of && {of},...list.kinds[id],asset,share:list.kinds[id]?.share ?? share};
   if (!fs.readFileSync(file).equals(jsonBytes(list))) writeAtomic(file,jsonBytes(list));
+}
+/** what the book of cars says of a kind, and the kinds it was before its folder got another name (runtime/book.js): from about.json of the car, `was` naming the folders; and what it is (`tags`, runtime/tags.js). Words are not part of a revision: nothing is made anew for them. What about.json leaves out stays as it is -> whether something was written */
+export function words(file,id,{says,was,tags}) {
+  const list = read(file), kind = list.kinds[id]; if (!kind) throw Error(`${id}: 목록에 없는 차입니다. 차를 먼저 받으세요`);
+  if (tags) kind.tags = tags; if (says) kind.says = says; if (was?.length) kind.was = was.map(w => 'car-' + w);
+  const now = jsonBytes(list); if (fs.readFileSync(file).equals(now)) return false; writeAtomic(file,now); return true;
 }
 // Import only the requested kinds and keep every other site's selection fixed. A site without a list of its own stays without: only the list for all regions gets the new revision. common: the list for all regions; none for a store of its own (a test, a trial)
 export async function storeFleet(dir,domains,site,ids,list,{common = path.resolve(domains) === path.resolve(own) ? EVERYWHERE : null} = {}) {
