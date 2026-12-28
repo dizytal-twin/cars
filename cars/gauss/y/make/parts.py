@@ -1,4 +1,4 @@
-"""What is not cut from the skin: the slats in the mouth, mirrors, wipers, plates, wheels, the wheel houses and the pan, what an open door or hatch shows, and what is seen through the windows. The way it is put together comes from cars/science-evening/make/parts.py.
+"""What is not cut from the skin: the slats in the mouth, mirrors, wipers, plates, wheels, the wheel houses and the pan, what an open door or hatch shows, and what is seen through the windows. The way it is put together comes from cars/science/evening/make/parts.py.
 Parts are [{ role, P, N, F, name }] in the measuring frame (x back from the front axle, y up, z left); `name` says what a part belongs to (made/car.py piece). Places are metres of the real car."""
 import numpy as np
 from shape import HUB, RADIUS, TYRE

@@ -1,7 +1,7 @@
 """Which line on the skin bounds which panel, and the sheets cut along them for each level (cut.py, made/sheet.py).
 
 Every outline is drawn once and laid on the two charts of the skin. All levels are cut along these same outlines; a coarser one only takes fewer points on them.
-The places were read from photographs of the car: a line of a photograph is laid on the skin through the camera that took it. The way this file is put together, bent(), fair(), wider(), across() and most of build() come from cars/science-evening/make/panels.py."""
+The places were read from photographs of the car: a line of a photograph is laid on the skin through the camera that took it. The way this file is put together, bent(), fair(), wider(), across() and most of build() come from cars/science/evening/make/panels.py."""
 import numpy as np
 from shape import COLUMNS, HUB, LAST, STATIONS  # first: it knows where made/ is
 import shapely

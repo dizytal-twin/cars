@@ -1,6 +1,13 @@
 {
  "kind": "car",
- "name": "가우스 Y",
+ "maker": "가우스",
+ "name": "Y",
+ "year": 2020,
+ "tags": [
+  "midsize-suv",
+  "suv"
+ ],
+ "says": "뒷바퀴로 굴리는 중형 SUV다. 전기 모터로 달린다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -102,7 +109,7 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). panels.py, parts.py, make.py의 짜임은 cars/science-evening/make/(psb0623, CC BY 4.0)에서 가져와 이 차에 맞게 고쳤고, 그것은 cars/daon/make/(YunhoKim21, CC BY 4.0)의 짜임을 본떴다"
+   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). panels.py, parts.py, make.py의 짜임은 cars/science/evening/make/(psb0623, CC BY 4.0)에서 가져와 이 차에 맞게 고쳤고, 그것은 cars/exodus/x80/make/(YunhoKim21, CC BY 4.0)의 짜임을 본떴다"
   }
  ],
  "changed": [],

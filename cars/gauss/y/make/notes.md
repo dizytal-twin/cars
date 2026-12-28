@@ -1,8 +1,8 @@
 # 가우스 Y를 손으로 고치기
 
-1. **열기**: Blender에서 File > Import > glTF 2.0으로 `cars/gauss-y/make/parts.glb`를 연다. 부품이 이름대로 따로 들어 있다. 왼쪽과 오른쪽에 같이 있는 것은 왼쪽 반만 들어 있다.
+1. **열기**: Blender에서 File > Import > glTF 2.0으로 `cars/gauss/y/make/parts.glb`를 연다. 부품이 이름대로 따로 들어 있다. 왼쪽과 오른쪽에 같이 있는 것은 왼쪽 반만 들어 있다.
 2. **바꾸기**: 부품을 고친 뒤 File > Export > glTF 2.0(`.glb`, Compression은 끄고)로 같은 파일에 덮어쓴다. 부품의 이름은 그대로 둔다.
-3. **돌리기**: `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/gauss-y/make/make.py`. 끝에 `shade=0`을 붙이면 그늘을 빼고 빨리 짓는다. 이어서 `npm run engine`, `npm run sounds`, `npm run check`, `npm run look -- cars/gauss-y`.
+3. **돌리기**: `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/gauss/y/make/make.py`. 끝에 `shade=0`을 붙이면 그늘을 빼고 빨리 짓는다. 이어서 `npm run engine`, `npm run sounds`, `npm run check`, `npm run look -- cars/gauss/y`.
 
 스크립트를 고친 뒤에는 `make.py fresh`로 돌린다. `parts.glb`를 새로 쓰므로 손으로 고친 것은 사라진다.
 
