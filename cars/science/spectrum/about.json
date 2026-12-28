@@ -1,6 +1,13 @@
 {
  "kind": "car",
- "name": "사이언스 스펙트럼",
+ "maker": "사이언스",
+ "name": "스펙트럼",
+ "year": 2021,
+ "tags": [
+  "compact-suv",
+  "suv"
+ ],
+ "says": "앞바퀴로 굴리는 준중형 SUV다. 1.6리터 4기통 터보 엔진을 얹었다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -63,7 +70,7 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). 짜임은 cars/science-evening/make/와 cars/science-festa/make/에서 가져왔다(둘 다 psb0623, CC BY 4.0). 그 둘은 cars/yeoul/make/와 cars/daon/make/를 본떴다(YunhoKim21, CC BY 4.0)"
+   "from": "이 저장소의 made/ 도구로 처음부터 새로 지었다(make/). 짜임은 cars/science/evening/make/와 cars/science/festa/make/에서 가져왔다(둘 다 psb0623, CC BY 4.0). 그 둘은 cars/bjorn/320/make/와 cars/exodus/x80/make/를 본떴다(YunhoKim21, CC BY 4.0)"
   }
  ],
  "changed": [],
