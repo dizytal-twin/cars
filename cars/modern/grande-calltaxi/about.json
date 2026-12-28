@@ -1,0 +1,76 @@
+{
+ "kind": "car",
+ "maker": "모던",
+ "name": "그란데 콜택시",
+ "year": 2023,
+ "tags": ["call-taxi"],
+ "says": "모던 그란데로 만든 콜택시다. 옆면에 주황색 띠와 콜택시 이름이 있다.",
+ "made": {
+  "by": "dizytal-twin",
+  "url": "",
+  "with": [
+   "Claude Code",
+   "npm run vary"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "상상",
+   "from": "흰 택시의 앞뒤 문에 주황 띠를 두르고 지어낸 콜택시의 이름을 적었다. 실제 콜택시의 상표나 전화번호는 넣지 않았다"
+  }
+ ],
+ "car": {
+  "of": "modern/grande",
+  "use": "taxi",
+  "colours": [
+   [
+    "#e4e5e1",
+    0.7,
+    0.15
+   ],
+   [
+    "#b3b7ba",
+    0.3,
+    0.85
+   ]
+  ],
+  "wears": [
+   {
+    "sign": "TAXI"
+   },
+   {
+    "paint": [
+     [
+      -1.02,
+      0.6
+     ],
+     [
+      0.92,
+      0.6
+     ],
+     [
+      0.92,
+      0.74
+     ],
+     [
+      -1.02,
+      0.74
+     ]
+    ],
+    "from": "side",
+    "colour": "#e8791c"
+   },
+   {
+    "words": "디지털콜",
+    "from": "side",
+    "at": [
+     0.36,
+     0.67
+    ],
+    "high": 0.085,
+    "colour": "#ffffff"
+   }
+  ]
+ }
+}

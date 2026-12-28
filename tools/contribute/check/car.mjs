@@ -1,18 +1,18 @@
 // What is asked of a car, beside the common things (examine.mjs) and the contract (domains/vehicles/_module/docs/contract.md; its own checker is called as it is).
-//   shape(name)               the files of its folder: need, mine(file), most(file) bytes, all bytes
+//   shape(name, about)        the files of its folder: need, mine(file), most(file) bytes, all bytes
 //   await examine(car, tell)  tell: { bad(rule, what, fix), warn(...), facts, fine, has(...rules) }
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawnSync } from 'node:child_process';
 import { readGlb, imageSize } from '../../../core/kit/binary.mjs'; import { validate } from '../../../domains/vehicles/_module/schema/validate.mjs'; import { vehicleCandidate } from '../../../domains/vehicles/_module/pipeline/register.mjs';
 import { faultsOf } from '../../../domains/vehicles/_module/schema/values.mjs'; import { looksOf } from '../../../domains/vehicles/_module/runtime/wheels.js'; import { takesOf } from '../../../domains/vehicles/_module/schema/sounds.mjs'; import { filesOf } from '../../../domains/vehicles/_module/runtime/takes.js';
-import { KINDS } from './kinds.mjs'; import { read, root } from './folder.mjs'; import { stamped } from './stamp.mjs'; import { creditOf, words, LICENCES } from './about.mjs';
-const CONTRACT = 'domains/vehicles/_module/docs/contract.md', VALUES = 'domains/vehicles/_module/docs/values.md', CHECKER = path.join(root, 'domains/vehicles/_module/test/contract/check.mjs'), MB = 2 ** 20, SAMPLE = `cars/${KINDS.car.ours[0]}/${KINDS.car.ours[0]}.json`;
+import { KINDS } from './kinds.mjs'; import { read, root } from './folder.mjs'; import { stamped } from './stamp.mjs'; import { creditOf, words, LICENCES } from './about.mjs'; import { examine as worn, isOf, shape as variation } from './variation.mjs';
+const CONTRACT = 'domains/vehicles/_module/docs/contract.md', VALUES = 'domains/vehicles/_module/docs/values.md', CHECKER = path.join(root, 'domains/vehicles/_module/test/contract/check.mjs'), MB = 2 ** 20, SAMPLE = `cars/${KINDS.car.ours[0]}/${KINDS.car.ours[0].split('/')[1]}.json`;
 /** the triangles a level may have: the numbers of the contract's checker, read from it so that there is one of them */
 export const BUDGET = (() => { const m = /BUDGET = \[([\d,\s]+)\]/.exec(fs.readFileSync(CHECKER, 'utf8')); if (!m) throw Error('약속의 검사기에서 삼각형 예산을 못 읽음'); return m[1].split(',').map(Number); })(), NEAR = 150000;
 /** what the contract asks of a car that is made new (its table of levels); the checker lets cars that were brought in have more */
 const ASKED = (() => { const T = fs.readFileSync(path.join(root, CONTRACT), 'utf8'), L = [0, 1, 2, 3].map(i => +(new RegExp(`^\\| LOD${i} \\|[^|]*\\| ([\\d,]+)`, 'm').exec(T)?.[1] ?? '').replaceAll(',', '')); if (L.some(n => !n)) throw Error('약속의 "단계와 예산" 표를 못 읽음'); return L; })();
 /** bytes: about twice what our own sedan has. Who drives past it on a phone loads it all */ const SIZE = { car: 1.5 * MB, near: 4 * MB, lamp: 1.2 * MB, parts: 12 * MB, folder: 10 * MB /* without make/, which the game does not load */ };
 const num = (v, a, b) => typeof v === 'number' && v >= a && v <= b, r3 = v => v.map(x => +x.toFixed(3));
-const ENGINE = `about.json의 car.driving(엔진과 기어)에 적습니다. <이름>.json에 driving이 있으면 그것을 봅니다. 칸마다의 뜻은 ${VALUES}의 "힘"에 있습니다. 같은 급의 실제 차 제원에서 가져오세요(마력 × 0.7355 = kW). 전기차의 본: { "electric": true, "powerKw": 160, "torqueNm": 350, "redline": 15000, "idle": 1, "gears": [1], "reverse": 1, "final": 10.65, "drag": 0.29, "frontShare": 0.5 }.`;
+const ENGINE = `about.json의 car.driving(엔진과 기어)에 적습니다. <차>.json에 driving이 있으면 그것을 봅니다. 칸마다의 뜻은 ${VALUES}의 "힘"에 있습니다. 같은 급의 실제 차 제원에서 가져오세요(마력 × 0.7355 = kW). 전기차의 본: { "electric": true, "powerKw": 160, "torqueNm": 350, "redline": 15000, "idle": 1, "gears": [1], "reverse": 1, "final": 10.65, "drag": 0.29, "frontShare": 0.5 }.`;
 /** how a finding of the contract's checker is put right */
 const ADVICE = [
   [/가장 낮은 점/, '모든 단계의 원점을 바퀴가 땅에 닿는 높이로 옮기세요. 타이어의 맨 아래가 y = 0이어야 합니다.'],
@@ -25,7 +25,7 @@ const ADVICE = [
   [/_LOD|MSFT_lod/, `body 노드의 extensions.MSFT_lod.ids에 body.LOD1, body.LOD2, body.LOD3 노드 셋을 적으세요. ${CONTRACT}의 "단계와 예산".`],
   [/역할 .*모름/, `재질의 extras.role을 약속에 있는 역할로 적으세요. ${CONTRACT}의 "재질은 역할" 표.`],
   [/삼각형 \d+ >/, '그 단계를 같은 윤곽선에서 더 성기게 다시 뽑으세요. 완성한 메시를 줄이지 마세요. 작은 부품(볼트, 그릴의 살, 안쪽 면)부터 LOD1에서 뺍니다.'],
-  [/의 빛이 .*에서 나오/, '빛은 그 등의 켜지는 면에서 나와야 합니다. 역할을 준 등(low, reverse 따위)은 게임이 면에서 스스로 찾고, light_<이름> 등은 json의 glare[].at과 ahead.at을 위의 자리로 고치세요. 등을 옮겼으면 이 값도 다시 잽니다: node domains/vehicles/_module/pipeline/shining.mjs cars/<이름>/<이름>.glb'],
+  [/의 빛이 .*에서 나오/, '빛은 그 등의 켜지는 면에서 나와야 합니다. 역할을 준 등(low, reverse 따위)은 게임이 면에서 스스로 찾고, light_<이름> 등은 json의 glare[].at과 ahead.at을 위의 자리로 고치세요. 등을 옮겼으면 이 값도 다시 잽니다: node domains/vehicles/_module/pipeline/shining.mjs cars/<제조사>/<차>/<차>.glb'],
   [/겹친 면/, '두 부품의 면이 1.5 mm 안에 나란히 있어 번쩍거립니다. 하나를 3 mm 띄우거나 아래 깔린 면을 지우세요.'],
   [/법선/, '넓이가 0인 삼각형이나 겹친 점에서 나온 0인 법선입니다. 넓이가 없는 삼각형을 지우고 법선을 다시 계산해 길이를 1로 맞추세요. 그대로 두면 그 자리가 새까맣게 그려집니다.'],
   [/부분의 번호|부분 번호/, `메시 조각의 extras.pieces [[번호, 삼각형 수], …]의 합이 삼각형 수와 같아야 합니다. ${CONTRACT}의 "떨어질 수 있는 부분".`],
@@ -52,14 +52,14 @@ const REHEARSAL = [
 export const lighter = '삼각형을 줄이고, 한 점을 여러 삼각형이 나눠 쓰게(인덱스) 하고, 쓰지 않는 정점 속성과 그림을 빼세요. 그림이 있으면 그것이 대개 가장 큽니다.';
 const TAKE = /^sounds\/[a-z0-9-]+\.ogg$/;
 /** what the car is made from: its parts by their names, for whoever alters it by hand (make/parts.glb), and the skins it was cut from. The game never reads them */ const MADE = /^make\/[\w./-]+\.glb$/;
-export function shape(name) { const own = new Set([`${name}.glb`, `${name}.json`, `${name}-near.glb`, `${name}-near.json`, 'head.glb', 'tail.glb']); return { need: [name + '.glb', name + '.json'], mine: f => own.has(f) || TAKE.test(f), most: f => TAKE.test(f) ? Infinity /* takesOf says it, in the words of a recording */ : f === name + '-near.glb' ? SIZE.near : MADE.test(f) ? SIZE.parts : /^(head|tail)\.glb$/.test(f) ? SIZE.lamp : SIZE.car, all: SIZE.folder }; }
-export async function examine({ name, dir, about, files: there = [], path: place }, tell) {
-  const { bad, warn, facts } = tell, [info, noInfo] = read(path.join(dir, name + '.json'));
+export function shape(name, about) { if (isOf(about)) return variation(name); const own = new Set([`${name}.glb`, `${name}.json`, `${name}-near.glb`, `${name}-near.json`, 'head.glb', 'tail.glb']); return { need: [name + '.glb', name + '.json'], mine: f => own.has(f) || TAKE.test(f), most: f => TAKE.test(f) ? Infinity /* takesOf says it, in the words of a recording */ : f === name + '-near.glb' ? SIZE.near : MADE.test(f) ? SIZE.parts : /^(head|tail)\.glb$/.test(f) ? SIZE.lamp : SIZE.car, all: SIZE.folder }; }
+export async function examine({ name, id, in: called, dir, about, files: there = [], path: place }, tell) {
+  if (isOf(about)) return worn({ name, id, in: called, dir, about, files: there, path: place }, tell); /* a car made of another one here */ const { bad, warn, facts } = tell, [info, noInfo] = read(path.join(dir, name + '.json'));
   if (noInfo && noInfo !== '없음') bad('values', `${name}.json을 읽을 수 없습니다: ${noInfo}`, 'JSON의 꼴을 고치세요.');
   const glb = path.join(dir, name + '.glb'); if (!info || !fs.existsSync(glb)) return;
   let g; try { g = readGlb(glb); } catch (e) { bad('glb', `${name}.glb을 읽을 수 없습니다: ${e.message.split(' ' + glb)[0]}`, 'glTF 2.0 바이너리(.glb) 하나로 내보내세요. 그림과 자료는 파일 안에 넣습니다.'); return; }
-  const J = g.json; words({ name, about }, JSON.stringify({ ...J, asset: { ...J.asset, extras: undefined, copyright: undefined } }) + JSON.stringify(info), tell); pictures(g, bad, warn);
-  for (const { name: f, link } of there) if (MADE.test(f) && !link) try { const P = readGlb(path.join(dir, f)); words({ name, about }, JSON.stringify({ ...P.json, asset: undefined }), tell); pictures(P, bad, warn); } catch (e) { bad('glb', `${f}을 읽을 수 없습니다: ${e.message.split(' ' + dir)[0]}`, 'glTF 2.0 바이너리(.glb) 하나로 내보내세요.'); }
+  const J = g.json; words({ in: called, about }, JSON.stringify({ ...J, asset: { ...J.asset, extras: undefined, copyright: undefined } }) + JSON.stringify(info), tell); pictures(g, bad, warn);
+  for (const { name: f, link } of there) if (MADE.test(f) && !link) try { const P = readGlb(path.join(dir, f)); words({ in: called, about }, JSON.stringify({ ...P.json, asset: undefined }), tell); pictures(P, bad, warn); } catch (e) { bad('glb', `${f}을 읽을 수 없습니다: ${e.message.split(' ' + dir)[0]}`, 'glTF 2.0 바이너리(.glb) 하나로 내보내세요.'); }
   for (const m of J.materials ?? []) { if ((m.extras?.role ?? m.name) !== 'paint' || m.pbrMetallicRoughness?.baseColorTexture) continue; const f = m.pbrMetallicRoughness?.baseColorFactor?.slice(0, 3); if (f?.some(v => v < .9)) warn('paint', `칠(paint)의 바탕이 흰색이 아닙니다: ${f.map(v => +v.toFixed(2)).join(', ')}`, '게임은 이 바탕에 차의 색을 곱하므로 색이 그만큼 어둡거나 물듭니다. baseColorFactor를 1, 1, 1로 두고, 어떤 색으로 나올지는 게임에 맡기세요. 늘 같은 색이어야 하는 자리는 역할을 body로 합니다.'); }
   // the values, before anybody stumbles over them
   const s = info.size ?? {}, need = [['size.length', s.length, 1.5, 16], ['size.width', s.width, .8, 4], ['size.height', s.height, .8, 5], ['wheelbase', info.wheelbase, 1, 12], ['mass', info.mass, 300, 70000], ['steer', info.steer, 15, 60]]; let broken = false;
@@ -77,8 +77,8 @@ export async function examine({ name, dir, about, files: there = [], path: place
   const p = spawnSync(process.execPath, [CHECKER, glb], { cwd: root, encoding: 'utf8', env: { ...process.env, GOOSE_SITE: fs.existsSync(path.join(root, 'site.json')) ? root : process.env.GOOSE_SITE ?? path.join(root, 'sites/kaist') } }), out = p.stdout + ''; let told = told0.length;
   for (const m of out.matchAll(/^ {2}틀림 [^:]*: (.*)$/gm)) { if (told0.some(f => m[1].startsWith(f.what))) continue; /* said above, in the same words */ told++; bad('contract', m[1], ADVICE.find(([re]) => re.test(m[1]))?.[1] ?? `${CONTRACT}에서 이 말을 찾아보세요.`); }
   for (const m of out.matchAll(/^ {2}경고 [^:]*: (.*)$/gm)) warn('contract', m[1], ADVICE.find(([re]) => re.test(m[1]))?.[1] ?? '고치는 편이 낫습니다. 그대로도 보낼 수 있습니다.');
-  if (p.status && !told) bad('contract', '약속의 검사기가 끝까지 가지 못했습니다: ' + (p.stderr.match(/^\w*Error.*$/m)?.[0] ?? '까닭을 모름'), `파일의 꼴이 본보기와 크게 다릅니다. cars/dotori/dotori.glb과 노드 이름, 메시, 재질을 견주어 보세요. ${CONTRACT}`); facts.contract = out.split('\n').find(l => l.startsWith(name + ':'))?.slice(name.length + 2);
-  facts.line = `삼각형 ${facts.triangles.join('/')}${facts.near ? `, 바로 앞 ${facts.near}` : ''}, ${(facts.bytes / MB).toFixed(1)} MB`; if (about && LICENCES[about.licence] && !tell.has('values', 'glb', 'doors', 'contract', 'triangles')) rehearse(dir, name, about, info, bad);
+  if (p.status && !told) bad('contract', '약속의 검사기가 끝까지 가지 못했습니다: ' + (p.stderr.match(/^\w*Error.*$/m)?.[0] ?? '까닭을 모름'), `파일의 꼴이 본보기와 크게 다릅니다. cars/dizytal/dotori/dotori.glb과 노드 이름, 메시, 재질을 견주어 보세요. ${CONTRACT}`); facts.contract = out.split('\n').find(l => l.startsWith(name + ':'))?.slice(name.length + 2);
+  facts.line = `삼각형 ${facts.triangles.join('/')}${facts.near ? `, 바로 앞 ${facts.near}` : ''}, ${(facts.bytes / MB).toFixed(1)} MB`; if (about && LICENCES[about.licence] && !tell.has('values', 'glb', 'doors', 'contract', 'triangles')) rehearse(dir, name, id, about, info, bad);
 }
 function pictures(g, bad, warn) {
   const L = g.json.images ?? []; if (L.length > 2) bad('pictures', `그림이 ${L.length}장입니다. 색 한 장과 노멀 한 장까지입니다`, '한 장으로 합치거나, 색을 재질의 값(baseColorFactor)으로 옮기세요. 우리 세단에는 그림이 한 장도 없습니다.');
@@ -122,7 +122,7 @@ function hinges(g, info, bad, warn) {
 /** the sounds it brings (docs/values.md 26 to 29) */
 function recordings(dir, info, about, there, bad, warn) {
   const names = filesOf(info); if (names.length) takesOf(info, { read: f => { try { return fs.readFileSync(path.join(dir, 'sounds', f)); } catch { return null; } }, said: about?.car?.sounds }, (what, fix) => bad('sounds', what, fix));
-  for (const { name: f } of there) if (TAKE.test(f) && !names.includes(f.slice(7))) warn('sounds', `${f}: 쓰지 않는 소리입니다`, '<이름>.json의 sounds나 engine에 적거나 지우세요.');
+  for (const { name: f } of there) if (TAKE.test(f) && !names.includes(f.slice(7))) warn('sounds', `${f}: 쓰지 않는 소리입니다`, '<차>.json의 sounds나 engine에 적거나 지우세요.');
 }
 /** the level right in front of the eye */
 function near(dir, name, info, bad, warn, facts) {
@@ -132,10 +132,10 @@ function near(dir, name, info, bad, warn, facts) {
   facts.near = all; if (all > NEAR) bad('near', `바로 앞 단계의 삼각형이 ${all}개입니다. 등까지 ${NEAR}개까지입니다`, '틈 속의 띠, 안 보이는 안쪽 면, 촘촘한 등의 결부터 줄이세요.');
 }
 /** the registration in the game, played through here with the same code */
-function rehearse(dir, name, about, info, bad) {
+function rehearse(dir, name, id, about, info, bad) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'car-check-')); try {
     const bytes = stamped(fs.readFileSync(path.join(dir, name + '.glb')), about), file = path.join(tmp, 'model.glb'), json = path.join(tmp, 'measurements.json'); fs.writeFileSync(file, bytes); fs.writeFileSync(json, JSON.stringify(info));
-    const { asset } = vehicleCandidate({ id: 'vehicles/car-' + name, revision: '1', inputs: { glb: { file, sha256: '0'.repeat(64) }, measurements: { file: json }, definition: { class: 'car', name: about.name, size: info.size, mass: info.mass, source: creditOf(about) } } });
+    const { asset } = vehicleCandidate({ id: 'vehicles/car-' + id, revision: '1', inputs: { glb: { file, sha256: '0'.repeat(64) }, measurements: { file: json }, definition: { class: 'car', name: about.name, size: info.size, mass: info.mass, source: creditOf(about) } } });
     asset.files = { model: { path: 'model.glb' }, measurements: { path: 'measurements.json' } }; validate(asset, tmp, info.doors?.length ? ['driving', 'doors'] : ['driving']);
   } catch (e) { const said = String(e.message).split('\n')[0], hit = REHEARSAL.map(([re, f]) => { const m = re.exec(said); return m && f(m); }).find(Boolean); bad('register', hit?.[0] ?? '게임에 등록하는 검사에서 걸립니다: ' + said, hit?.[1] ?? `domains/vehicles/_module/schema/validate.mjs가 낸 말입니다. ${CONTRACT}의 값과 견주어 보세요.`); }
   finally { fs.rmSync(tmp, { recursive: true, force: true }); }

@@ -1,0 +1,111 @@
+// What a variation wears over its car (docs/variations.md), worked out from the skin of that car: a small file of its own, <name>.glb, that is drawn over the car with the same matrices. The car itself is neither changed nor baked again, nor loaded a second time.
+//   const V = await vary({ base: <bytes of the car's GLB>, name, of, wears, files: { 'make/bar.glb': bytes }, credit })     -> { bytes, triangles: [4 levels], lost: [{ i, text, share }], marks }
+//   marksOf(bytes)    what a finished one was worked out from     marksFor({ base, wears, files })    what it should be: the same, or the car or the list has changed since
+// Paint and words are cut out of the painted faces of the car, level by level, and lie a little above them: on a door they open with it, and a gap between two sheets stays a gap. A later line of the list lies over an earlier one: it is cut out of it, so that nothing lies twice in one place.
+import fs from 'node:fs'; import { createHash } from 'node:crypto'; import opentype from 'opentype.js'; import { ShapeUtils, Vector2 } from 'three'; import { MeshoptSimplifier } from 'three/examples/jsm/libs/meshopt_simplifier.module.js';
+import { GlbOut, readGlb } from '../../../../core/kit/binary.mjs'; import { cut } from './panels.mjs'; import { FROM, ON, SIGN, sidesOf } from '../schema/variation.mjs';
+/** m above the skin, level by level: from as far as that level is seen the card can still tell the two apart */ const ABOVE = [.0025, .006, .02, .05];
+/** m: what is narrower than this in the coarser levels is not seen there, and is left out */ const LEAST = [0, .012, .04, .22];
+/** m: how far a corner may move where triangles are joined again that the cutting has split */ const JOIN = [.0004, .0015, .006, .03];
+/** straight pieces a curve of a letter is made of */ const FINE = [4, 1], FACING = .35, HIDDEN = .04, GRID = .02;
+const sha = (...b) => { const h = createHash('sha256'); for (const x of b) h.update(x); return h.digest('hex').slice(0, 24); }, dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], unit = v => { const l = Math.hypot(...v) || 1; return v.map(x => x / l); };
+const linear = hex => [1, 3, 5].map(i => { const v = parseInt(hex.slice(i, i + 2), 16) / 255; return +(v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4).toFixed(4); });
+const area = O => { let s = 0; for (let i = 0; i < O.length; i++) { const a = O[i], b = O[(i + 1) % O.length]; s += a[0] * b[1] - b[0] * a[1]; } return s / 2; }, boxOf = P => [Math.min(...P.map(q => q[0])), Math.min(...P.map(q => q[1])), Math.max(...P.map(q => q[0])), Math.max(...P.map(q => q[1]))], meet = (a, b) => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
+
+// ---- letters: Gothic A1 Bold (OFL), as outlines round 0, 0, one high for a Korean syllable
+let font; const FONT = new URL('../../../../core/kit/forge/fonts/GothicA1-Bold.ttf', import.meta.url), open = () => font ??= (b => opentype.parse(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength)))(fs.readFileSync(FONT));
+/** -> [{ O: [[u, v] ...], ink: true | false: a hole }], the ink first; high: m, of a capital or a syllable; read along +u */
+export function outlines(text, high, fine) {
+  const F = open(), em = high / (/[가-힣]/.test(text) ? .86 : .72), out = []; let at = 0;
+  for (const c of text) { const g = F.charToGlyph(c); if (!g.index && c !== ' ') throw Error(`글꼴에 없는 글자입니다: ${c}`); let ring = null, p = [0, 0]; const R = [];
+    for (const m of g.getPath(0, 0, 1).commands) { const q = [m.x, -m.y]; if (m.type === 'M') R.push(ring = [q]); else if (m.type === 'L') ring.push(q); else if (m.type !== 'Z') { const L = m.type === 'Q' ? [p, [m.x1, -m.y1], q] : [p, [m.x1, -m.y1], [m.x2, -m.y2], q]; for (let i = 1; i <= fine; i++) { let P = L; const t = i / fine; while (P.length > 1) P = P.slice(1).map((b, k) => P[k].map((v, j) => v + (b[j] - v) * t)); ring.push(P[0]); } } if (m.type !== 'Z') p = q; }
+    const S = R.map(q => q.filter((a, i) => { const b = q[(i + 1) % q.length]; return Math.hypot(a[0] - b[0], a[1] - b[1]) > 1e-4; })).filter(q => q.length > 2 && Math.abs(area(q)) > 1e-7), sign = Math.sign(area(S.reduce((a, b) => Math.abs(area(b)) > Math.abs(area(a)) ? b : a, S[0] ?? [[0, 0]])));
+    const L = S.map(q => ({ O: q.map(([x, y]) => [(at + x) * em, y * em]), ink: Math.sign(area(q)) === sign })); out.push(...L.filter(q => q.ink), ...L.filter(q => !q.ink)); at += g.advanceWidth / F.unitsPerEm; }
+  if (!out.length) return out; const [x0, y0, x1, y1] = boxOf(out.flatMap(q => q.O)), u = (x0 + x1) / 2, v = (y0 + y1) / 2; return out.map(q => ({ ...q, O: q.O.map(([a, b]) => [a - u, b - v]) }));
+}
+
+// ---- the skin of the car
+const LEVELS = [0, 1, 2, 3], nodeAt = (J, name, i) => J.nodes.find(n => n.name === (i ? `${name}.LOD${i}` : name)), roleOf = m => m?.extras?.role ?? m?.name;
+/** of a node of a level: its triangles in the car's frame, by role */
+function facesOf(g, name, i) {
+  const J = g.json, n = nodeAt(J, name, i), at = nodeAt(J, name, 0)?.translation ?? [0, 0, 0]; if (n?.mesh == null) return [];
+  return J.meshes[n.mesh].primitives.map(p => { const pos = Float32Array.from(g.read(p.attributes.POSITION)), nor = p.attributes.NORMAL == null ? null : g.read(p.attributes.NORMAL), O = p.attributes._OPEN, wide = O == null ? 0 : { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4 }[J.accessors[O].type], open = O == null ? null : g.read(O), uv = new Float32Array(pos.length / 3 * 2); for (let k = 0; k < pos.length; k++) pos[k] += at[k % 3]; for (let k = 0; k < uv.length / 2; k++) uv[k * 2] = open ? open[k * wide] : 1; return { role: roleOf(J.materials[p.material]), pos, nor, uv /* how much light gets there, carried through the cutting as if it were a place on a picture */, idx: p.indices == null ? Uint32Array.from({ length: pos.length / 3 }, (_, k) => k) : g.read(p.indices, true) }; });
+}
+const corners = (p, t) => [0, 1, 2].map(k => { const i = p.idx[t + k] * 3; return [p.pos[i], p.pos[i + 1], p.pos[i + 2]]; });
+/** what a finished one was made from: the shape of the car it lies on, and the list. A shade baked into the car later changes neither */
+export function marksFor({ base, wears, files = {} }) {
+  const g = Buffer.isBuffer(base) ? readGlb(base) : base, parts = []; for (const name of ON) for (const i of LEVELS) { const n = nodeAt(g.json, name, i); if (n?.mesh == null) continue; parts.push(JSON.stringify([name, i, n.translation ?? 0])); for (const p of g.json.meshes[n.mesh].primitives) { const P = g.read(p.attributes.POSITION), idx = p.indices == null ? null : g.read(p.indices, true), n = idx?.length ?? P.length / 3; let x = 0, y = 0, z = 0; for (let k = 0; k < n; k++) { const q = (idx ? idx[k] : k) * 3; x += P[q]; y += P[q + 1]; z += P[q + 2] * (1 + k % 7); } parts.push(JSON.stringify([roleOf(g.json.materials[p.material]), n, ...[x, y, z].map(v => Math.round(v * 10))])); } }
+  return { shape: sha(...parts.sort()), wears: sha(JSON.stringify(wears), ...Object.keys(files).sort().flatMap(k => [k, files[k]])) };
+}
+export const marksOf = bytes => { const { json } = readGlb(bytes); return json.nodes[json.scenes[0].nodes[0]].extras?.variation ?? {}; };
+
+/** collects what is worn: by level, by the part it hangs on, by its material */
+class Rack {
+  sets = LEVELS.map(() => new Map()); looks = new Map();
+  look(role, colour, rough) { const k = [role, colour, rough].join(); if (!this.looks.has(k)) this.looks.set(k, { role, colour: linear(colour), rough }); return k; }
+  put(level, on, look, a, b, c, n = null, open = [1, 1, 1]) { const S = this.sets[level], P = S.get(on) ?? S.set(on, new Map()).get(on), G = P.get(look) ?? P.set(look, { at: new Map(), pos: [], nor: [], open: [], idx: [] }).get(look), flat = n ?? Array(3).fill(unit(cross(sub(b, a), sub(c, a))));
+    const I = [a, b, c].map((p, k) => { const key = [...p.map(v => Math.round(v * 2e4)), ...flat[k].map(v => Math.round(v * 200))].join(); let i = G.at.get(key); if (i === undefined) { G.at.set(key, i = G.pos.length / 3); G.pos.push(...p); G.nor.push(...flat[k]); G.open.push(open[k]); } return i; }); if (new Set(I).size === 3) G.idx.push(...I); }
+  quad(level, on, look, a, b, c, d) { this.put(level, on, look, a, b, c); this.put(level, on, look, a, c, d); }
+  /** a box from corner to corner, its upright edges and rims cut by e */
+  box(level, on, look, [x0, y0, z0], [x1, y1, z1], e = 0) {
+    const ring = (y, d) => e ? [[x0 + d + e, y, z0 + d], [x1 - d - e, y, z0 + d], [x1 - d, y, z0 + d + e], [x1 - d, y, z1 - d - e], [x1 - d - e, y, z1 - d], [x0 + d + e, y, z1 - d], [x0 + d, y, z1 - d - e], [x0 + d, y, z0 + d + e]] : [[x0, y, z0], [x1, y, z0], [x1, y, z1], [x0, y, z1]], L = e ? [ring(y0, e), ring(y0 + e, 0), ring(y1 - e, 0), ring(y1, e)] : [ring(y0, 0), ring(y1, 0)], n = L[0].length;
+    for (let j = 0; j + 1 < L.length; j++) for (let i = 0; i < n; i++) { const k = (i + 1) % n; this.quad(level, on, look, L[j][k], L[j][i], L[j + 1][i], L[j + 1][k]); } for (let i = 1; i + 1 < n; i++) this.put(level, on, look, L.at(-1)[0], L.at(-1)[i + 1], L.at(-1)[i]);
+  }
+  /** what the cutting has split is joined again, as far as nobody sees it */
+  join(level) { for (const P of this.sets[level].values()) for (const G of P.values()) { if (!G.cut) continue; const I = Uint32Array.from(G.idx), [idx] = MeshoptSimplifier.simplify(I, Float32Array.from(G.pos), 3, 0, JOIN[level], ['ErrorAbsolute']); G.idx = [...idx]; const to = new Map(), N = { pos: [], nor: [], open: [] }; G.idx = G.idx.map(i => { let j = to.get(i); if (j === undefined) { to.set(i, j = to.size); N.pos.push(...G.pos.slice(i * 3, i * 3 + 3)); N.nor.push(...G.nor.slice(i * 3, i * 3 + 3)); N.open.push(G.open[i]); } return j; }); Object.assign(G, N); } }
+  triangles(level) { let n = 0; for (const P of this.sets[level].values()) for (const G of P.values()) n += G.idx.length / 3; return n; }
+}
+
+/** what is painted and written, cut out of the painted faces of one level. -> how much of each line found paint under it, in m2, and how much it wants */
+function painted(rack, g, level, items) {
+  const skins = []; for (const on of ON) for (const p of facesOf(g, on, level)) if (p.role === 'paint' || level === 3 && p.role === 'far') skins.push({ on, p });
+  const found = new Map();
+  for (const side of Object.keys(FROM)) { const { flat, way } = FROM[side], mine = items.filter(q => q.side === side && Math.min(...[2, 3].map(k => q.box[k] - q.box[k - 2])) >= LEAST[level] && (level < 2 || !q.text || q.high >= .25)); if (!mine.length) continue;
+    const all = [0, 1, 2, 3].map(k => (k < 2 ? Math.min : Math.max)(...mine.map(q => q.box[k]))), W = Math.ceil((all[2] - all[0]) / GRID) + 1, H = Math.ceil((all[3] - all[1]) / GRID) + 1, top = new Float32Array(W * H).fill(-Infinity), faces = [];
+    for (const { on, p } of skins) for (let t = 0; t < p.idx.length; t += 3) { const T = corners(p, t), n = unit(cross(sub(T[1], T[0]), sub(T[2], T[0]))); if (dot(n, way) < FACING) continue; const F = T.map(flat), b = boxOf(F); if (!meet(b, all)) continue; faces.push({ on, p, t, F, T, b });
+      const d = T.map(q => dot(q, way)), [A, B, C] = F, all2 = (B[0] - A[0]) * (C[1] - A[1]) - (C[0] - A[0]) * (B[1] - A[1]); if (Math.abs(all2) < 1e-12) continue; // the outermost sheet, seen from this side
+      for (let j = Math.max(0, Math.floor((b[1] - all[1]) / GRID)); j < H && all[1] + j * GRID <= b[3]; j++) for (let i = Math.max(0, Math.floor((b[0] - all[0]) / GRID)); i < W && all[0] + i * GRID <= b[2]; i++) { const x = all[0] + i * GRID, y = all[1] + j * GRID, u = ((x - A[0]) * (C[1] - A[1]) - (C[0] - A[0]) * (y - A[1])) / all2, v = ((B[0] - A[0]) * (y - A[1]) - (x - A[0]) * (B[1] - A[1])) / all2; if (u >= -.01 && v >= -.01 && u + v <= 1.01) top[j * W + i] = Math.max(top[j * W + i], d[0] + (d[1] - d[0]) * u + (d[2] - d[0]) * v); } }
+    /** does it lie under another painted sheet there: the pillar behind a door, the rim a lid shuts on */ const under = ({ T, F }) => { const m = [0, 1].map(k => (F[0][k] + F[1][k] + F[2][k]) / 3), d = T.reduce((s, q) => s + dot(q, way) / 3, 0), i = Math.round((m[0] - all[0]) / GRID), j = Math.round((m[1] - all[1]) / GRID); return i >= 0 && j >= 0 && i < W && j < H && top[j * W + i] - d > HIDDEN; };
+    const groups = new Map(); for (const f of faces) { if (level < 3 && under(f)) continue; const L = groups.get(f.on) ?? groups.set(f.on, []).get(f.on); L.push(f); }
+    for (const [on, L] of groups) {
+      const pos = [], nor = [], uv = []; for (const { p, t, T } of L) { const n = unit(cross(sub(T[1], T[0]), sub(T[2], T[0]))); for (let k = 0; k < 3; k++) { const i = p.idx[t + k]; pos.push(...T[k]); nor.push(...p.nor ? [p.nor[i * 3], p.nor[i * 3 + 1], p.nor[i * 3 + 2]] : n); uv.push(p.uv[i * 2], 0); } }
+      let pieces = [{ p: { pos: Float32Array.from(pos), nor: Float32Array.from(nor), uv: Float32Array.from(uv), idx: Uint32Array.from({ length: pos.length / 3 }, (_, k) => k) }, of: null, was: null }];
+      for (const item of mine) { for (const { O, ink } of item.cuts(level)) { const box = boxOf(O), next = []; for (const q of pieces) { if (!ink && q.of !== item) { next.push(q); continue; }
+        const near = [], far = []; for (let t = 0; t < q.p.idx.length; t += 3) (meet(boxOf(corners(q.p, t).map(flat)), box) ? near : far).push(q.p.idx[t], q.p.idx[t + 1], q.p.idx[t + 2]); if (!near.length) { next.push(q); continue; }
+        const { within, rest } = cut({ ...q.p, idx: Uint32Array.from(near) }, O, flat, () => true); if (far.length) next.push({ ...q, p: { ...q.p, idx: Uint32Array.from(far) } }); if (rest) next.push({ ...q, p: rest }); if (within) next.push(ink ? { p: within, of: item, was: q.of === item ? q.was : q.of } : { p: within, of: q.was, was: null }); } pieces = next; }
+        let has = 0; for (const q of pieces) if (q.of === item) for (let t = 0; t < q.p.idx.length; t += 3) has += Math.abs(area(corners(q.p, t).map(flat))); found.set(item, (found.get(item) ?? 0) + has); }
+      for (const { p, of } of pieces) if (of) { const look = rack.look('trim', of.colour, .3); for (let t = 0; t < p.idx.length; t += 3) { const I = [0, 1, 2].map(k => p.idx[t + k]), N = I.map(i => unit([p.nor[i * 3], p.nor[i * 3 + 1], p.nor[i * 3 + 2]])), P = I.map((i, k) => [0, 1, 2].map(j => p.pos[i * 3 + j] + N[k][j] * ABOVE[level])); rack.put(level, on, look, ...P, N, I.map(i => p.uv[i * 2])); } rack.sets[level].get(on)?.get(look) && (rack.sets[level].get(on).get(look).cut = true); }
+    } }
+  return found;
+}
+
+/** how high the roof is there (the outermost face seen from above) */
+function roof(g, x, z) { let top = -Infinity; for (const on of ['body', 'trunk', 'hood']) for (const p of facesOf(g, on, 0)) if (p.role !== 'clear') for (let t = 0; t < p.idx.length; t += 3) { const [A, B, C] = corners(p, t), all = (B[0] - A[0]) * (C[2] - A[2]) - (C[0] - A[0]) * (B[2] - A[2]); if (Math.abs(all) < 1e-12) continue; const u = ((x - A[0]) * (C[2] - A[2]) - (C[0] - A[0]) * (z - A[2])) / all, v = ((B[0] - A[0]) * (z - A[2]) - (x - A[0]) * (B[2] - A[2])) / all; if (u >= 0 && v >= 0 && u + v <= 1) top = Math.max(top, A[1] + (B[1] - A[1]) * u + (C[1] - A[1]) * v); } return top; }
+/** a lit case on the roof, written on in front and behind */
+function signed(rack, g, w) {
+  const { z, size: [W, D, H], colour, ink } = { ...SIGN, ...w }, X = [-W / 2 + .03, 0, W / 2 - .03], Y = X.flatMap(x => [z - D / 2, z + D / 2].map(q => roof(g, x, q))).filter(Number.isFinite); if (!Y.length) throw Error(`지붕이 없는 자리입니다: z ${z}`);
+  const low = Math.min(...Y) - .006, foot = Math.max(...Y) + .016, dark = rack.look('trim', '#26282b', .6), lit = rack.look('sign', colour, .35), black = rack.look('trim', ink, .5), fit = Math.min(H * .62, H * .62 * (W * .84) / (b => b[2] - b[0])(boxOf(outlines(w.sign, H * .62, 1).flatMap(q => q.O))));
+  for (const i of LEVELS) { const e = i ? 0 : 1; if (i < 2) rack.box(i, 'body', dark, [-W / 2 + .02, low, z - D / 2 - .008], [W / 2 - .02, foot, z + D / 2 + .008], e * .006); rack.box(i, 'body', lit, [-W / 2, i < 2 ? foot : low - (i > 2 ? .09 : 0) /* the roof of the last level is a few cm lower */, z - D / 2], [W / 2, foot + H, z + D / 2], e * .014); if (i > 1) continue;
+    const L = outlines(w.sign, fit, FINE[i]), ink = L.filter(q => q.ink), holes = L.filter(q => !q.ink), inside = (O, [u, v]) => { let c = false; for (let a = 0, b = O.length - 1; a < O.length; b = a++) { const [x, y] = O[a], [X, Y] = O[b]; if (y > v !== Y > v && u < (X - x) * (v - y) / (Y - y) + x) c = !c; } return c; }, V = O => O.map(q => new Vector2(...q));
+    for (const { O } of ink) { const H1 = holes.filter(h => inside(O, h.O[0])).map(h => h.O), all = [O, ...H1].flat(); for (const T of ShapeUtils.triangulateShape(V(O), H1.map(V))) for (const s of [1, -1]) { const P = T.map(k => [all[k][0] * s, foot + H / 2 + all[k][1], z + s * (D / 2 + .003)]), n = cross(sub(P[1], P[0]), sub(P[2], P[0])); rack.put(i, 'body', black, ...n[2] * s > 0 ? P : [P[0], P[2], P[1]]); } } }
+}
+/** a part somebody made himself: nodes LOD0, LOD1, LOD2 of its file (without LOD1 the finest is taken, without LOD2 a box of its mean colour), roles as on a car (docs/contract.md) */
+function brought(rack, g, w, bytes) {
+  const M = readGlb(bytes), J = M.json, on = w.on ?? 'body', at = w.at ?? [0, Math.max(...[-.2, 0, .2].map(x => roof(g, x, w.z ?? 0))), w.z ?? 0], node = i => J.nodes.find(n => n.name === 'LOD' + i && n.mesh != null); if (!node(0)) throw Error(`${w.model}: LOD0이라는 노드에 메시가 없습니다`); if (!at.every(Number.isFinite)) throw Error(`${w.model}: 지붕이 없는 자리입니다`);
+  const low = [9, 9, 9], high = [-9, -9, -9], mean = [0, 0, 0]; let all = 0;
+  for (const i of [0, 1, 2]) { const n = node(i) ?? (i < 2 ? node(0) : null); if (!n) continue; for (const p of J.meshes[n.mesh].primitives) { const m = J.materials?.[p.material] ?? {}, [r, green, b] = m.pbrMetallicRoughness?.baseColorFactor ?? [1, 1, 1], k = JSON.stringify([m.name, i]), P = M.read(p.attributes.POSITION), N = p.attributes.NORMAL == null ? null : M.read(p.attributes.NORMAL), I = p.indices == null ? null : M.read(p.indices, true), count = I?.length ?? P.length / 3; rack.looks.set(w.model + k, { role: roleOf(m) ?? 'trim', colour: [r, green, b], rough: m.pbrMetallicRoughness?.roughnessFactor ?? .5, metal: m.pbrMetallicRoughness?.metallicFactor ?? 0 });
+    for (let t = 0; t < count; t += 3) { const q = [0, 1, 2].map(k => I ? I[t + k] : t + k), T = q.map(k => [0, 1, 2].map(j => P[k * 3 + j] + (n.translation?.[j] ?? 0) + at[j])); rack.put(i, on, w.model + k, ...T, N && q.map(k => unit([N[k * 3], N[k * 3 + 1], N[k * 3 + 2]]))); if (!i) { const s = Math.hypot(...cross(sub(T[1], T[0]), sub(T[2], T[0]))); all += s; [r, green, b].forEach((v, j) => { mean[j] += v * s; }); for (const v of T) for (const j of [0, 1, 2]) { low[j] = Math.min(low[j], v[j]); high[j] = Math.max(high[j], v[j]); } } } } }
+  const far = w.model + '-far'; rack.looks.set(far, { role: 'trim', colour: mean.map(v => +(v / all).toFixed(4)), rough: .6 }); for (const i of [2, 3]) if (Math.min(...[0, 1, 2].map(j => high[j] - low[j]).sort((a, b) => b - a).slice(0, 2)) >= LEAST[i] && !(i === 2 && node(2))) rack.box(i, i < 2 ? on : 'body', far, low, high);
+}
+
+export async function vary({ base, name, of, wears, files = {}, credit = {} }) {
+  await MeshoptSimplifier.ready; const g = Buffer.isBuffer(base) ? readGlb(base) : base, rack = new Rack(), items = [];
+  wears.forEach((w, i) => { for (const side of w.from ? sidesOf(w.from) : []) { const { across, up } = FROM[side], turn = (w.turn ?? 0) * Math.PI / 180, c = Math.cos(turn), s = Math.sin(turn), laid = L => L.map(({ O, ink }) => ({ ink, O: O.map(([u, v]) => { const x = u * c - v * s, y = u * s + v * c; return [w.at[0] + x * across[0] + y * up[0], w.at[1] + x * across[1] + y * up[1]]; }) })), done = {}, cuts = w.paint ? () => [{ O: w.paint, ink: true }] : level => done[FINE[Math.min(1, level)]] ??= laid(outlines(w.words, w.high, FINE[Math.min(1, level)]));
+    items.push({ i, side, colour: w.colour, text: w.words, high: w.high, cuts, box: boxOf(cuts(0).flatMap(q => q.O)), wants: cuts(0).reduce((sum, { O, ink }) => sum + Math.abs(area(O)) * (ink ? 1 : -1), 0) }); } });
+  const found = painted(rack, g, 0, items); for (const i of [1, 2, 3]) painted(rack, g, i, items); for (const i of LEVELS) rack.join(i); for (const w of wears) if (w.sign) signed(rack, g, w); else if (w.model) brought(rack, g, w, files[w.model]);
+  const lost = items.map(q => ({ i: q.i, side: q.side, text: q.text ?? null, share: 1 - (found.get(q) ?? 0) / q.wants })), marks = marksFor({ base: g, wears, files }), out = new GlbOut({ copyright: [credit.author, credit.licence].filter(Boolean).join(', ') || 'CC-BY-4.0', generator: 'variation', extras: { source: credit } }), mats = new Map([...rack.looks].map(([k, m], i) => [k, out.material({ name: `${m.role}-${i}`, pbrMetallicRoughness: { baseColorFactor: [...m.colour, 1], metallicFactor: m.metal ?? 0, roughnessFactor: m.rough }, extras: { role: m.role } })]));
+  const triangles = LEVELS.map(i => rack.triangles(i)), top = out.node({ name: 'worn-' + name, extras: { variation: { of, ...marks }, triangles } }), mesh = (on, i, at) => { const P = rack.sets[i].get(on); if (!P?.size) return null; return out.mesh(i ? `${on}.LOD${i}` : on, [...P].map(([k, G]) => ({ material: mats.get(k), index: Uint32Array.from(G.idx), attributes: { POSITION: [Float32Array.from(G.pos, (v, j) => v - at[j % 3]), 'VEC3'], NORMAL: [Float32Array.from(G.nor), 'VEC3'], _OPEN: [Float32Array.from(G.open), 'SCALAR'] } }))); };
+  for (const on of ON) { const was = nodeAt(g.json, on, 0), at = on === 'body' ? [0, 0, 0] : was?.translation ?? [0, 0, 0], M = LEVELS.map(i => mesh(on, i, at)); if (on !== 'body' && M.every(m => m === null)) continue; const node = (i, more = {}) => ({ name: i ? `${on}.LOD${i}` : on, ...(M[i] === null ? {} : { mesh: M[i] }), ...more });
+    const ids = (on === 'body' ? [1, 2, 3] : [1]).map(i => out.node(node(i), null)); out.node(node(0, { ...(on === 'body' ? {} : { translation: at, ...(was.rotation ? { rotation: was.rotation } : {}), extras: { joint: was.extras?.joint ?? true } }), extensions: { MSFT_lod: { ids } } }), top); }
+  out.use('MSFT_lod'); return { bytes: out.buffer(), triangles, lost, marks };
+}
