@@ -71,10 +71,10 @@
 
 ## 손으로 고치는 법
 
-1. Blender에서 File → Import → glTF 2.0로 `cars/stern-e/make/parts.glb`를 연다. 부품이 이름으로 나뉘어 있다.
+1. Blender에서 File → Import → glTF 2.0로 `cars/stern/e/make/parts.glb`를 연다. 부품이 이름으로 나뉘어 있다.
 2. 고친 뒤 같은 이름으로 glTF Binary(.glb)로 내보낸다.
 3. 저장소 맨 위 폴더에서
-   `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/stern-e/make/make.py`
-   그다음 `npm run engine -- cars/stern-e`(짓는 것이 `engine`을 지우므로 꼭 다시 한다), `npm run check -- cars/stern-e`, `npm run look -- cars/stern-e`.
+   `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/stern/e/make/make.py`
+   그다음 `npm run engine -- cars/stern/e`(짓는 것이 `engine`을 지우므로 꼭 다시 한다), `npm run check -- cars/stern/e`, `npm run look -- cars/stern/e`.
 
 스크립트를 고쳤으면 `make.py` 뒤에 `fresh`를 붙인다. `parts.glb`를 새로 쓰므로 손으로 고친 것은 사라진다. `shade=0`은 그늘을 굽지 않고 빨리 볼 때만 쓴다.

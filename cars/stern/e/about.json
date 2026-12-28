@@ -1,6 +1,13 @@
 {
  "kind": "car",
- "name": "슈테른 series E",
+ "maker": "슈테른",
+ "name": "series E",
+ "year": 2020,
+ "tags": [
+  "large",
+  "sedan"
+ ],
+ "says": "뒷바퀴로 굴리는 준대형 세단이다. 2.0리터 4기통 터보 엔진을 얹었다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -87,7 +94,7 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/modern-cantata/make에서 가져왔고(psb0623, CC BY 4.0), 그것은 cars/yeoul/make를 본떴다. cars/yeoul과 cars/daon은 YunhoKim21이 만들었고 CC BY 4.0이다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다"
+   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/modern/cantata/make에서 가져왔고(psb0623, CC BY 4.0), 그것은 cars/bjorn/320/make를 본떴다. cars/bjorn/320과 cars/exodus/x80은 YunhoKim21이 만들었고 CC BY 4.0이다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다"
   }
  ],
  "changed": [],
