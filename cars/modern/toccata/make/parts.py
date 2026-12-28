@@ -1,6 +1,6 @@
 """What is not cut from the skin: the cells of the grille, mirrors, rails, handles, wipers, plates, wheels, the wheel houses and the pan, what an open door or hatch shows, and what is seen through the windows.
 Parts are [{ role, P, N, F, name }] in the measuring frame (x back from the front axle, y up, z left); `name` says what a part belongs to (made/car.py piece). Places are metres of the real car.
-blade, mirror, flat, under, lining, opened, bay, panels_of, dim and inside are laid out as in cars/science-evening/make/parts.py (about.json)."""
+blade, mirror, flat, under, lining, opened, bay, panels_of, dim and inside are laid out as in cars/science/evening/make/parts.py (about.json)."""
 import numpy as np
 from shape import HUB, LIP, RADIUS, TYRE
 import bits

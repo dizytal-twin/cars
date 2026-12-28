@@ -1,7 +1,7 @@
-"""Makes the car:   uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern-toccata/make/make.py [folder] [fresh]
-Writes modern-toccata.glb and modern-toccata.json (into cars/modern-toccata when no folder is given). shape.py is the skin, panels.py what is cut from it, parts.py everything else; the tools are in domains/vehicles/_module/pipeline/made.
+"""Makes the car:   uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern/toccata/make/make.py [folder] [fresh]
+Writes toccata.glb and toccata.json (into cars/modern/toccata when no folder is given). shape.py is the skin, panels.py what is cut from it, parts.py everything else; the tools are in domains/vehicles/_module/pipeline/made.
 parts.glb beside this file holds the parts by name, to be changed by hand (notes.md); what was changed in it takes the place of what the scripts make, on every level. fresh: what is in it does not count, it is written anew; always after a change of the scripts. parts=<file>: another file in its place. shade=0 leaves out the last step (the light that gets to each corner past the rest of the car, pipeline/shade.mjs), for a quick look at the shape.
-The order of the work comes from cars/science-evening/make/make.py (about.json). The sound of the engine is made afterwards: npm run engine -- cars/modern-toccata, then npm run sounds."""
+The order of the work comes from cars/science/evening/make/make.py (about.json). The sound of the engine is made afterwards: npm run engine -- cars/modern/toccata, then npm run sounds."""
 import json
 import subprocess
 import sys
@@ -18,7 +18,7 @@ import parts
 from cut import X, Y, View
 from sheet import Sheets
 
-NAME, BY, LICENCE = 'modern-toccata', 'psb0623', 'CC-BY-4.0'
+NAME, BY, LICENCE = 'toccata', 'psb0623', 'CC-BY-4.0'
 PIECES = dict(car.PIECES, glass_R='trunk'); car.ORDER = list(PIECES)
 # finishes of this car that the kit does not have; the game takes them for black plastic (AS) or for a lamp. Clear parts of a lamp that is dark look like bright plastic
 CLEAR, SEEN = (.10, .10, .11), (.20, .20, .205)
@@ -174,7 +174,7 @@ def main(folder, fresh=False, own=None, shade=True):
     rolled = {f'wheel_{h}L': [[dict(p, pieces=None) for p in car.joined(rims[h][k])] for k in (0, 1)] for h in 'FR'}; (a0, b0), (a1, b1) = parted(L[0]), parted(L[1]); a2 = L[2] + [p for w in W for p in car.placed([w], rims[w['look'][6]][2])]
     far = hull.hull(points, a2, W, glb.ROLE); told = glb.save(str(Path(folder) / (NAME + '.glb')), 'made-' + NAME, [a0, a1, car.joined(a2), car.joined(far)], info, rolled, [dict(j, levels=[p, q]) for j, p, q in zip(hinged, b0, b1)], BY, LICENCE)
     print(told, size, round(time.time() - t, 1), 's')
-    if shade: subprocess.run(['node', 'domains/vehicles/_module/pipeline/shade.mjs', str((Path(folder) / (NAME + '.glb')).resolve())], check=True, cwd=here.parents[2]); unsized(Path(folder) / (NAME + '.glb')); print('shaded', round(time.time() - t, 1), 's')  # how much light gets into the cabin, the wheel wells and the gaps: without it the glass looks misty and has holes where one sees through both panes
+    if shade: subprocess.run(['node', 'domains/vehicles/_module/pipeline/shade.mjs', str((Path(folder) / (NAME + '.glb')).resolve())], check=True, cwd=here.parents[3]); unsized(Path(folder) / (NAME + '.glb')); print('shaded', round(time.time() - t, 1), 's')  # how much light gets into the cabin, the wheel wells and the gaps: without it the glass looks misty and has holes where one sees through both panes
     for k, A in enumerate((L[0], L[1], a2)): count = {}; [count.__setitem__((p.get('name', ''), p['role']), count.get((p.get('name', ''), p['role']), 0) + len(p['F'])) for p in A]; print('LOD', k, sum(count.values()), sorted(((v, *n) for n, v in count.items()), reverse=True)[:40])
 
 

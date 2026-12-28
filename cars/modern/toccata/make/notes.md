@@ -1,8 +1,8 @@
 # 모던 토카타를 손으로 고치기
 
-1. **열기**: Blender에서 File > Import > glTF 2.0으로 `cars/modern-toccata/make/parts.glb`를 연다. 부품이 이름대로 따로 들어 있다. 왼쪽과 오른쪽에 같이 있는 것은 왼쪽 반만 들어 있다.
+1. **열기**: Blender에서 File > Import > glTF 2.0으로 `cars/modern/toccata/make/parts.glb`를 연다. 부품이 이름대로 따로 들어 있다. 왼쪽과 오른쪽에 같이 있는 것은 왼쪽 반만 들어 있다.
 2. **바꾸기**: 부품을 고친 뒤 File > Export > glTF 2.0(`.glb`, Compression은 끄고)로 같은 파일에 덮어쓴다. 부품의 이름은 그대로 둔다.
-3. **돌리기**: `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern-toccata/make/make.py`. 끝에 `shade=0`을 붙이면 그늘을 빼고 빨리 짓는다. 이어서 `npm run engine`, `npm run sounds`, `npm run check`, `npm run look -- cars/modern-toccata`. 엔진 소리는 지을 때마다 다시 만들어야 한다.
+3. **돌리기**: `uv run --no-project --python 3.13 --with bpy==5.3.1 --with scipy --with shapely python cars/modern/toccata/make/make.py`. 끝에 `shade=0`을 붙이면 그늘을 빼고 빨리 짓는다. 이어서 `npm run engine`, `npm run sounds`, `npm run check`, `npm run look -- cars/modern/toccata`. 엔진 소리는 지을 때마다 다시 만들어야 한다.
 
 스크립트를 고친 뒤에는 `make.py fresh`로 돌린다. `parts.glb`를 새로 쓰므로 손으로 고친 것은 사라진다.
 
@@ -35,7 +35,7 @@
 - 스포일러 입술 아래에서는 겉면이 다시 앞으로 돌아 들어간다. 종이에 편 자리(`U`)도 그대로 따라가면 접혀서 삼각형이 찢어진다. 그래서 입술부터는 앞뒤 자리가 늘 뒤로만 가게 다시 폈다(`shape.surface`).
 - 등띠 바로 위에서 철판이 반지름 5 mm쯤으로 말린다. 그 줄을 따라 점을 한 줄 둔다. 없으면 빛이 톱니처럼 끊긴다.
 - 휠의 테두리와 안쪽 통은 같은 점에서 만난다. 4 mm만 떨어져도 그 사이로 타이어의 뒷면과 길이 보인다.
-- `make.py`와 실내, 선 두 줄을 두는 법은 `cars/science-evening/make/`와 `cars/modern-andante/make/`에서 가져와 고쳤다.
+- `make.py`와 실내, 선 두 줄을 두는 법은 `cars/science/evening/make/`와 `cars/modern/andante/make/`에서 가져와 고쳤다.
 
 ## 아직 다른 곳과 어림
 

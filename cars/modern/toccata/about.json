@@ -1,6 +1,13 @@
 {
  "kind": "car",
- "name": "모던 토카타",
+ "maker": "모던",
+ "name": "토카타",
+ "year": 2020,
+ "tags": [
+  "compact-suv",
+  "suv"
+ ],
+ "says": "앞바퀴로 굴리는 준중형 SUV다. 1.6리터 4기통 터보 엔진을 얹었다.",
  "made": {
   "by": "psb0623",
   "url": "https://github.com/psb0623",
@@ -67,7 +74,7 @@
   },
   {
    "what": "도구",
-   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 겉면을 푸는 차례, 판을 오리는 차례, 문 안과 실내의 틀, 합치는 차례는 cars/science-evening/make/에서, 접힌 면을 더하는 법은 cars/modern-andante/make/panels.py에서 베껴 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이며, 그 바탕의 일부는 YunhoKim21의 cars/yeoul과 cars/daon(CC BY 4.0)에서 왔다"
+   "from": "이 저장소의 made/ 도구로 겉면부터 새로 지었다(make/). 겉면을 푸는 차례, 판을 오리는 차례, 문 안과 실내의 틀, 합치는 차례는 cars/science/evening/make/에서, 접힌 면을 더하는 법은 cars/modern/andante/make/panels.py에서 베껴 고쳤다. 둘 다 psb0623이 만들었고 CC BY 4.0이며, 그 바탕의 일부는 YunhoKim21의 cars/bjorn/320과 cars/exodus/x80(CC BY 4.0)에서 왔다"
   }
  ],
  "changed": [],

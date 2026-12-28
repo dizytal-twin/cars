@@ -2,7 +2,7 @@
 
 Every outline is drawn once and laid on the two charts of the skin. All levels are cut along these same outlines; a coarser one only takes fewer points on them.
 The places were read from photographs: a line of a photograph is laid on the skin through the camera that took it, and where several show the same line the middle of them was taken.
-bent, fair, Crease and the order in which build() works come from cars/science-evening/make/panels.py, the faces of the doors are done as in cars/modern-andante/make/panels.py (about.json)."""
+bent, fair, Crease and the order in which build() works come from cars/science/evening/make/panels.py, the faces of the doors are done as in cars/modern/andante/make/panels.py (about.json)."""
 import numpy as np
 from shape import COLUMNS, HUB, LIP, STATIONS  # first: it knows where made/ is
 import shapely

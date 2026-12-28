@@ -3,7 +3,7 @@
 Axes while making (the same as in made/): x back from the front axle, y up, z to the left of the car, metres.
 The numbers were read from nine photographs whose cameras were solved for together (addresses in about.json): notes.md says how well.
 points() asks the surface, not the cage, to go through them: the cage is solved for (least squares) and drawn as straight as that allows.
-The way it is laid out and solved comes from cars/science-evening/make/shape.py (about.json)."""
+The way it is laid out and solved comes from cars/science/evening/make/shape.py (about.json)."""
 import sys
 from pathlib import Path
 import numpy as np
