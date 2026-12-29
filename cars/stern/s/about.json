@@ -1,0 +1,168 @@
+{
+ "kind": "car",
+ "maker": "슈테른",
+ "name": "Series S",
+ "year": 2019,
+ "tags": [
+  "full",
+  "sedan"
+ ],
+ "says": "앞뒤 차축 사이가 긴 대형 세단이다. 3.0리터 V형 6기통 트윈 터보 엔진과 9단 자동변속기로 네 바퀴를 굴린다.",
+ "made": {
+  "by": "YunhoKim21",
+  "url": "https://github.com/YunhoKim21",
+  "with": [
+   "Python",
+   "NumPy",
+   "SciPy",
+   "Shapely",
+   "bpy",
+   "domains/vehicles/_module/pipeline/made",
+   "Codex"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "Mercedes-Benz USA, 2019 Mercedes-Benz S 450 & S 450 4MATIC Sedan Specifications. 미국형 롱 휠베이스 사륜구동 모델. 전장 5255, 전폭 1899, 전고 1494, 축간거리 3165 mm. 타이어 245/50 R18, 공차중량 약 2125 kg.",
+   "url": "https://media.mbusa.com/news/2019-mercedes-benz-s-450-s-450-4matic-sedan-specifications"
+  },
+  {
+   "what": "치수",
+   "from": "Mercedes-Benz USA, 2019 S-Class Sedan Quick Reference Guide. V6 3.0 트윈터보, 362 hp, 369 lb-ft, 9단 자동.",
+   "url": "https://media.mbusa.com/storage/media/api/1/releases/845a90bd4f6c8d805112f8681c1503e8-quick-reference-guide-2019-s-class-sedan.pdf"
+  },
+  {
+   "what": "치수",
+   "from": "9단 변속기의 단별 기어비. 종감속비, 조향각, 공기저항, 앞바퀴 하중 비율과 엔진 음향용 관 길이는 근사값이다.",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_9G-Tronic_transmission"
+  },
+  {
+   "what": "모양",
+   "from": "2019년형 S 클래스 사진에서 앞 사선과 하단 흡기구의 위치와 윤곽을 참고했다. 사진은 포함하지 않았다.",
+   "url": "https://www.cargurus.com/Cars/l-Used-2019-Mercedes-Benz-S-Class-S-450-4MATIC-AWD-t82849"
+  },
+  {
+   "what": "모양",
+   "from": "2019년형 S 클래스 사진에서 오른쪽 사선과 차체 비례의 위치와 윤곽을 참고했다. 사진은 포함하지 않았다.",
+   "url": "https://www.classic.com/veh/2019-mercedes-benz-s450-4matic-wddug6eb8ka442263-n1k3Bwp/"
+  },
+  {
+   "what": "모양",
+   "from": "2019년형 S 클래스 사진에서 정면 그릴, 세 줄 주간등의 위치와 윤곽을 참고했다. 사진은 포함하지 않았다.",
+   "url": "https://www.capitalone.com/cars/vehicle-details/2019/Mercedes-Benz/S-Class/450/WDDUG6GB8KA449128"
+  },
+  {
+   "what": "모양",
+   "from": "2019년형 S 클래스 사진에서 옆 창틀, 문, 바퀴의 위치와 윤곽을 참고했다. 사진은 포함하지 않았다.",
+   "url": "https://oto.com.vn/mua-ban-xe-mercedes-benz-s450-hcm/xe-mau-trang-con-rat-moi-va-dep-aidxc22670656"
+  },
+  {
+   "what": "모양",
+   "from": "2019년형 S 클래스 사진에서 뒤 사선과 지붕의 위치와 윤곽을 참고했다. 사진은 포함하지 않았다.",
+   "url": "https://www.cars.com/articles/how-much-does-it-cost-to-fill-up-a-2019-mercedes-benz-s-class-1420756973176/"
+  },
+  {
+   "what": "모양",
+   "from": "2019년형 S 클래스 사진에서 뒤 정면, 램프와 트렁크의 위치와 윤곽을 참고했다. 사진은 포함하지 않았다.",
+   "url": "https://www.truecar.com/overview/mercedes-benz/s-class/2019/"
+  },
+  {
+   "what": "도구",
+   "from": "Series E, cars/stern/e/make의 psb0623 제작 코드(CC BY 4.0)를 수정했다. 차체 기준선과 분할선, 앞뒤 등과 그릴, 창, 휠, 실내, 제원과 조립을 변경했다. 원 코드의 선행 작업은 psb0623의 cars/modern/cantata, YunhoKim21의 cars/bjorn/320 및 cars/exodus/x80(CC BY 4.0)이다. 공통 도구는 이 저장소의 made/와 engine/이다.",
+   "url": "https://github.com/dizytal-twin/cars/tree/727dfb3468b7e48b2df8aba456d9df818bc9babf/cars/stern/e/make"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 270,
+   "torqueNm": 500,
+   "redline": 6400,
+   "idle": 680,
+   "gears": [
+    5.35,
+    3.24,
+    2.25,
+    1.64,
+    1.21,
+    1,
+    0.865,
+    0.717,
+    0.601
+   ],
+   "reverse": 4.8,
+   "final": 2.82,
+   "drag": 0.24,
+   "frontShare": 0.52,
+   "motor": {
+    "cylinders": 6,
+    "bank": 60,
+    "litres": 3,
+    "turbo": true,
+    "pipe": 3.76,
+    "tail": 1.12,
+    "intake": 0.65
+   }
+  },
+  "sounds": {
+   "pull-680.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-930.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-1750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-2390.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-3280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-4490.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "pull-6140.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "trail-680.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "trail-1060.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "trail-1640.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "trail-2550.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "trail-3960.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "trail-6140.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
