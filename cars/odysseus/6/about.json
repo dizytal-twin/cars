@@ -1,0 +1,187 @@
+{
+ "kind": "car",
+ "maker": "오디세우스",
+ "name": "6",
+ "year": [
+  2018,
+  2023
+ ],
+ "tags": [
+  "large",
+  "sedan"
+ ],
+ "says": "네 바퀴로 굴리는 준대형 세단이다. 2.0리터 4기통 터보 엔진을 얹었다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "국내판 아우디 A6 45 TFSI 콰트로(C8)를 소개한 글: 네 바퀴 굴림, 2.0 4기통 터보, 7단 S트로닉, 252마력, 37.7 kgf·m",
+   "url": "https://www.autoview.co.kr/ko-kr/articles/69083"
+  },
+  {
+   "what": "치수",
+   "from": "해외판 45 TFSI 콰트로 울트라의 제원: 높이 1457, 축거 2924, 윤거 1630/1617, 내민 길이 920/1095 mm, 무게 1705 kg, 공기저항 0.27",
+   "url": "https://www.auto-data.net/en/audi-a6-limousine-c8-45-tfsi-265hp-mild-hybrid-quattro-ultra-s-tronic-44035"
+  },
+  {
+   "what": "치수",
+   "from": "만든 회사의 자료(45 TFSI S트로닉, 앞바퀴 굴림): 길이 4939~4964, 폭 1886, 거울을 넣은 폭 2110 mm, 기어비, 브레이크 원판, 회전 지름 12.1 m",
+   "url": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/827/file_en/bbd0345a3337c92c23ff91229cf57df36894c7a3/eTD-Audi-A6-Sedan-45-TFSI-S_tronic-195kW-MHEV_240320.pdf"
+  },
+  {
+   "what": "치수",
+   "from": "45 TFSI 콰트로 2020의 제원(타이어 245/45 R19)",
+   "url": "https://carexpert.com.au/audi/a6/2020-45-tfsi-quattro-mhev-9a2bf419"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 옆. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Mythos_Black_Metallic_(23).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 앞. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Mythos_Black_Metallic_(19).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 뒤. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Mythos_Black_Metallic_(25).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 뒤 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Florett_Silver_Metallic_(3).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 앞 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Florett_Silver_Metallic_(18).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 비스듬히, 면의 결. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Mythos_Black_Metallic_(15).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 비스듬히, 면의 결. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Mythos_Black_Metallic_(30).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Florett_Silver_Metallic_(14).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "사진(위키미디어 공용, CC BY-SA 4.0): 국내 번호판의 차, 비스듬히. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Audi_A6_45_TFSI_Quattro_S_Line_C8_Florett_Silver_Metallic_(16).jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/stern/e/make에서 가져왔고(psb0623, CC BY 4.0), 그것은 cars/modern/cantata/make(psb0623, CC BY 4.0)와 cars/bjorn/320/make(YunhoKim21, CC BY 4.0)를 본떴다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 185,
+   "torqueNm": 370,
+   "redline": 6500,
+   "idle": 750,
+   "gears": [
+    3.188,
+    2.19,
+    1.517,
+    1.057,
+    0.738,
+    0.557,
+    0.433
+   ],
+   "reverse": 2.75,
+   "final": 4.41,
+   "drag": 0.27,
+   "frontShare": 0.55,
+   "motor": {
+    "cylinders": 4,
+    "bank": 0,
+    "litres": 2,
+    "turbo": true,
+    "pipe": 3.2,
+    "tail": 0.9,
+    "intake": 0.55
+   }
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2160-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2160-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3650-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3650-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-6180-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2160.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3650.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-6180.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
