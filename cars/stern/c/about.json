@@ -1,0 +1,196 @@
+{
+ "kind": "car",
+ "maker": "슈테른",
+ "name": "series C",
+ "year": [
+  2014,
+  2018
+ ],
+ "tags": [
+  "midsize",
+  "sedan"
+ ],
+ "says": "뒷바퀴로 굴리는 중형 세단이다. 2.0리터 4기통 터보 엔진을 얹었다.",
+ "made": {
+  "by": "psb0623",
+  "url": "https://github.com/psb0623",
+  "with": [
+   "Python",
+   "NumPy",
+   "SciPy",
+   "Shapely",
+   "bpy",
+   "domains/vehicles/_module/pipeline/made",
+   "Claude Code"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "치수",
+   "from": "벤츠 C클래스(W205) C 200, 2014~2018. 전장 4686, 전폭 1810, 전고 1442, 축간거리 2840, 윤거 1588 / 1570 mm(16인치 휠), 회전 지름 11.22 m, 최고 출력 135 kW(5500 rpm), 토크 300 Nm(1200~4000 rpm), 7단 자동",
+   "url": "https://www.auto-data.net/en/mercedes-benz-c-class-w205-c-200-184hp-7g-tronic-plus-18868"
+  },
+  {
+   "what": "치수",
+   "from": "7단 자동변속기(722.9)의 변속비와 후진비",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_7G-Tronic_transmission"
+  },
+  {
+   "what": "치수",
+   "from": "어림: 무게 1465 kg(표마다 1390~1465로 다르다), 종감속비 3.07, 공기저항 0.26, 앞 무게 배분 0.53, 엔진이 가장 빨리 도는 수와 아이들, 앞바퀴가 꺾이는 각(회전 지름에서 셈), 18인치 휠의 윤거와 타이어 크기, 배기관의 길이"
+  },
+  {
+   "what": "모양",
+   "from": "앞 왼쪽, C 200 아방가르드와 18인치 두 색 휠. 범퍼와 휠은 이 차를 따랐다. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_Mercedes-Benz_C_200_(W_205)_sedan_(2015-06-15)_01.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤 왼쪽, 같은 차. 자리를 재는 데 썼다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2014_Mercedes-Benz_C_200_(W_205)_sedan_(2015-06-15)_02.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞, C 200 아방가르드. 자리를 재는 데 썼다. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_Avantgarde_(W_205)_%E2%80%93_Frontansicht,_26._April_2014,_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞, C 220 아방가르드. 자리를 재는 데 썼다. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_220_BlueTEC_Avantgarde_(W_205)_%E2%80%93_Frontansicht,_20._Juni_2014,_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤, 같은 차. 자리를 재는 데 썼다. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_220_BlueTEC_Avantgarde_(W_205)_%E2%80%93_Heckansicht,_20._Juni_2014,_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "옆, C 220 익스클루시브. 옆모습의 자리만 쟀고, 그릴과 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_220_BlueTEC_Exclusive_(W_205)_%E2%80%93_Seitenansicht,_12._Juli_2014,_D%C3%BCsseldorf.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "C 350 e의 앞. 그릴과 앞등의 자리만 쟀다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2016_Mercedes-Benz_C350e_(1).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "C 350 e의 뒤. 뒷등과 트렁크의 자리만 쟀다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2016_Mercedes-Benz_C350e_(3).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "위에서 본 뒤, C 200. 위에서 본 폭과 지붕을 쟀다. 휠은 따르지 않았다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_(W205,_2017)_(54857908924).jpg"
+  },
+  {
+   "what": "모양",
+   "from": "앞, C 200과 같은 휠. 휠을 견주었다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_C_200_(W_205)_sedan_(2018-08-31)_01.jpg"
+  },
+  {
+   "what": "모양",
+   "from": "뒤, 같은 차. 휠을 견주었다. 보기만 했고 넣지 않았다",
+   "url": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_C_200_(W_205)_sedan_(2018-08-31)_02.jpg"
+  },
+  {
+   "what": "도구",
+   "from": "이 저장소의 made/ 도구. 겉면, 판의 윤곽, 등, 그릴, 휠은 위의 사진에서 자리를 재어 새로 지었다. 스크립트의 짜임은 cars/stern/e/make에서 가져왔고(psb0623, CC BY 4.0), 그것은 cars/modern/cantata/make를, 그것은 다시 cars/bjorn/320/make를 본떴다. cars/bjorn/320과 cars/exodus/x80은 YunhoKim21이 만들었고 CC BY 4.0이다. 다른 차의 면이나 남의 3D 모델은 쓰지 않았다"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 135,
+   "torqueNm": 300,
+   "redline": 6200,
+   "idle": 750,
+   "gears": [
+    4.377,
+    2.859,
+    1.921,
+    1.368,
+    1,
+    0.82,
+    0.728
+   ],
+   "reverse": 3.416,
+   "final": 3.07,
+   "drag": 0.26,
+   "frontShare": 0.53,
+   "motor": {
+    "cylinders": 4,
+    "bank": 0,
+    "litres": 2,
+    "turbo": true,
+    "pipe": 3,
+    "tail": 0.78,
+    "intake": 0.52
+   }
+  },
+  "sounds": {
+   "engine-750-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-750-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-1280-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2120-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-2120-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3540-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-3540-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-5890-off.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "engine-5890-on.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-750.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-1280.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-2120.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-3540.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   },
+   "exhaust-5890.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다"
+   }
+  }
+ }
+}
