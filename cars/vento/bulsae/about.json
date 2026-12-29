@@ -1,0 +1,150 @@
+{
+ "kind": "car",
+ "maker": "벤토",
+ "name": "불새 24",
+ "year": 2024,
+ "tags": [
+  "racing",
+  "open-wheel",
+  "hybrid"
+ ],
+ "says": "1.6리터 V형 6기통 터보 엔진과 전기 모터를 사용하는 1인승 경주차다. 직선에서 뒷날개 윗판을 열어 공기 저항을 줄일 수 있다.",
+ "made": {
+  "by": "YunhoKim21",
+  "url": "https://github.com/YunhoKim21",
+  "with": [
+   "Python",
+   "NumPy",
+   "SciPy",
+   "domains/vehicles/_module/pipeline/made",
+   "Codex"
+  ]
+ },
+ "licence": "CC-BY-4.0",
+ "source": [
+  {
+   "what": "모양",
+   "from": "Formula 1, 2024년 2월 Ferrari SF-24 공개 사진. 노즈, 앞뒤 날개, 냉각 흡입구와 차체 비례, 빨강과 흰색, 노란색 배색을 참고했다. 모든 표면을 코드로 만들었고 로고와 사진은 넣지 않았다.",
+   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-every-angle-of-ferraris-new-f1-car-the-sf-24.2F8iYdweWceCIg2g9CZJK3"
+  },
+  {
+   "what": "모양",
+   "from": "Formula 1 기술 해설. 사이드포드 앞쪽의 깊은 파임과 뒤로 내려가는 차체의 형상을 참고했다.",
+   "url": "https://www.formula1.com/en/latest/article/tech-analysis-whats-new-on-ferraris-sf-24-with-the-2024-challenger-a-big.5xRmOCcG6nZT70IxSXpPPR"
+  },
+  {
+   "what": "치수",
+   "from": "2024년형 1.6리터 90도 V6 터보 및 8단 변속기. 게임용 무게 798 kg, 전장과 윤거는 공개 사진과 차축 간 거리 3.60 m를 기준으로 근사했다.",
+   "url": "https://sport.sky.it/formula-1/2024/02/13/ferrari-2024-f1-scheda-tecnica"
+  },
+  {
+   "what": "도구",
+   "from": "YunhoKim21의 첫 불새(CC BY 4.0)에서 주행 설정과 가변 날개 제어, 최원거리 단순화 방법을 가져와 새 치수에 맞췄다. 기존 차의 메시와 텍스처는 사용하지 않았다. 출력과 기어비, 관 길이, 공력과 접지력은 게임용 추정값이다.",
+   "url": "https://github.com/dizytal-twin/cars/pull/4"
+  }
+ ],
+ "changed": [],
+ "car": {
+  "driving": {
+   "powerKw": 735,
+   "torqueNm": 680,
+   "redline": 13500,
+   "idle": 1500,
+   "gears": [
+    4.8,
+    3.65,
+    2.94,
+    2.48,
+    2.16,
+    1.93,
+    1.74,
+    1.58
+   ],
+   "reverse": 10,
+   "final": 3.3,
+   "drag": 0.98,
+   "frontShare": 0.45,
+   "centre": [
+    0,
+    0.23,
+    -0.3925
+   ],
+   "down": {
+    "area": 3.4,
+    "front": 0.44
+   },
+   "grip": {
+    "dry": 1.65,
+    "loose": 0.5
+   },
+   "motor": {
+    "cylinders": 6,
+    "bank": 90,
+    "litres": 1.6,
+    "turbo": true,
+    "pipe": 1.05,
+    "tail": 0.29,
+    "intake": 0.34,
+    "open": 0.95
+   }
+  },
+  "sounds": {
+   "pull-1500.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-2040.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-2780.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-3780.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-5140.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-7000.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-9520.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "pull-12960.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "trail-1500.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "trail-2310.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "trail-3550.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "trail-5470.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "trail-8420.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   },
+   "trail-12960.ogg": {
+    "from": "직접",
+    "how": "엔진의 값(driving.motor)에서 계산해 만든 소리. 녹음이 아니다. 기름 엔진은 engine-sim(AngeTheGreat, MIT)으로 가스와 피스톤을 풀었다. 시동 모터만 4500 rpm으로 설정했다."
+   }
+  }
+ }
+}
